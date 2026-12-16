@@ -320,6 +320,19 @@ header.g .sub{opacity:.88;font-size:15px;margin-top:4px}
   <div class="card"><h3>Typical day by season (MW)</h3><svg class="chart" id="gseas" height="280"></svg><div class="key" id="gskey"></div></div>
   <div class="card"><h3>Monthly peak (MW)</h3><svg class="chart" id="gmpk" height="280"></svg><p class="note" id="gmnote"></p></div>
  </div>
+ <div id="gHourBox" hidden style="margin-top:16px">
+  <h3 style="font-size:22px;margin:8px 0 4px">A real year, hour by hour (2025)</h3>
+  <p class="lead" id="hLead" style="margin-bottom:10px"></p>
+  <div class="two">
+   <div class="card"><h3>Load duration curve</h3><svg class="chart" id="hLdc" height="280"></svg><div class="key" id="hLdcKey"></div><p class="note">All 8,760 hours sorted from highest to lowest. The left edge is the peak that firm capacity must cover; the gap between the lines is how much wind and solar helped in that hour band.</p></div>
+   <div class="card"><h3 id="hMapH">When the 100 highest hours fall</h3><svg class="chart" id="hMap" height="280"></svg><p class="note" id="hMapN">Month by hour of day. Darker cells hold more of the year's 100 highest hours.</p></div>
+  </div>
+  <div class="two" style="margin-top:16px">
+   <div class="card"><h3>Peak and ramps</h3><div class="scroll"><table class="stack" id="hStats"><tbody></tbody></table></div></div>
+   <div class="card"><h3>Shaving the peak with storage</h3><div class="scroll"><table class="stack" id="hShave"><thead><tr><th class="n">Cut</th><th class="n">MW</th><th class="n">Largest episode (MWh)</th><th class="n">Longest run (h)</th><th class="n">Hours/yr above</th></tr></thead><tbody></tbody></table></div><p class="note" id="hShaveN">How much storage it takes to hold load below a lower ceiling all year, assuming the battery refills between episodes. The longest run sets the battery duration.</p></div>
+  </div>
+  <p class="note" id="hSrc"></p>
+ </div>
  <div class="two" style="margin-top:16px">
   <div class="card"><h3>Who uses the power: 2024 sales by customer class</h3><div class="hbar" id="gsector"></div>
    <div class="scroll"><table class="stack" id="gsect"><thead><tr><th>Class</th><th class="n">Sales (TWh)</th><th class="n">Share</th><th class="n">Customers</th></tr></thead><tbody></tbody></table></div>
@@ -535,6 +548,34 @@ function renderReview(rv,me){
 }
 let PK_CUR=null;const PK_LOADS_CLEANED=me=>PK_CUR&&PK_CUR.loads&&PK_CUR.loads[me.load]&&PK_CUR.loads[me.load].cleaned;
 
+
+// ======================= 8760 (real year) =======================
+function renderHours(pk,me){
+ const H=pk.h8760&&me.load&&pk.h8760[me.load];$('#gHourBox').hidden=!H;if(!H)return;
+ const net=!!H.net_ldc,area=me.load.includes(':')?me.load.split(':')[1]+' zone of '+me.load.split(':')[0]:me.load+' balancing area';
+ $('#hLead').textContent=`For the ${area}: peak ${fmt(H.peak)} MW on ${H.peak_when}`+(net?`; after subtracting wind and solar, the net peak was ${fmt(H.net_peak)} MW on ${H.net_peak_when}.`:'. Wind and solar are reported for the whole balancing area, so this zone shows gross load only.');
+ const draw=()=>{const sv=$('#hLdc'),w=sv.clientWidth||520,h=280,pl=50,pb=26,pt=10,ymax=Math.ceil(H.ldc[0]*1.05/1000)*1000,ymin=Math.floor(Math.min(...(net?H.net_ldc:H.ldc))*0.9/1000)*1000;
+  const X=i=>pl+(w-pl-10)*i/100,Y=v=>pt+(h-pt-pb)*(1-(v-ymin)/(ymax-ymin));let o='';
+  for(let k=0;k<=4;k++){const v=ymin+(ymax-ymin)*k/4,y=Y(v);o+=`<line x1="${pl}" x2="${w-10}" y1="${y}" y2="${y}" stroke="currentColor" stroke-opacity=".12"/><text x="${pl-6}" y="${y+4}" text-anchor="end" font-size="11" fill="currentColor" opacity=".7">${fmt(v)}</text>`}
+  for(const p of [0,25,50,75,100])o+=`<text x="${X(p)}" y="${h-6}" text-anchor="middle" font-size="11" fill="currentColor" opacity=".7">${p}%</text>`;
+  const pl_=(a,c,dash)=>`<polyline fill="none" stroke="${c}" stroke-width="2.6" ${dash?'stroke-dasharray="6 4"':''} points="${a.map((v,i)=>X(i)+','+Y(v)).join(' ')}"/>`;
+  o+=pl_(H.ldc,'var(--sce)');if(net)o+=pl_(H.net_ldc,'#d9531e',1);sv.setAttribute('viewBox',`0 0 ${w} ${h}`);sv.innerHTML=o;
+  const M=net?H.net_top100:H.top100,mv=$('#hMap'),mw=mv.clientWidth||520,cw=(mw-40)/24,ch=(280-30)/12,mx=Math.max(...M.flat(),1);let m='';const MON=['J','F','M','A','M','J','J','A','S','O','N','D'];
+  M.forEach((row,r)=>{m+=`<text x="12" y="${8+r*ch+ch*0.7}" font-size="11" fill="currentColor" opacity=".7">${MON[r]}</text>`;row.forEach((v,c)=>{m+=`<rect x="${30+c*cw}" y="${4+r*ch}" width="${cw-1}" height="${ch-1}" rx="2" fill="${v?`color-mix(in srgb,#d9531e ${Math.round(20+80*v/mx)}%,transparent)`:'light-dark(#eef1ee,#1f2c33)'}"><title>${MON[r]} ${c}:00 local: ${v} of the top 100</title></rect>`})});
+  for(const c of [0,6,12,18])m+=`<text x="${30+c*cw}" y="276" font-size="11" fill="currentColor" opacity=".7">${c===0?'12a':c===12?'12p':c<12?c+'a':(c-12)+'p'}</text>`;
+  mv.setAttribute('viewBox',`0 0 ${mw} 280`);mv.innerHTML=m};
+ draw();new ResizeObserver(draw).observe($('#hLdc'));
+ $('#hLdcKey').innerHTML=`<span><b style="background:var(--sce)"></b>Load</span>`+(net?`<span><b style="background:#d9531e"></b>Net load (load minus wind and solar)</span>`:'');
+ $('#hMapH').textContent=net?'When the 100 highest net-load hours fall':'When the 100 highest-load hours fall';
+ const R=[['Peak',`${fmt(H.peak)} MW, ${H.peak_when}`],['Average load',`${fmt(H.mean)} MW (load factor ${Math.round(H.lf*100)}%)`]];
+ if(net)R.push(['Net peak (minus wind and solar)',`${fmt(H.net_peak)} MW, ${H.net_peak_when}`],['Wind + solar output in the 100 top-load hours',`${fmt(H.vre_at_top100_mean)} MW on average (vs ${fmt(H.vre_mean)} MW all year)`],['Wind / solar share of energy',`${Math.round(H.wind_share*100)}% / ${Math.round(H.solar_share*100)}%`]);
+ R.push([net?'Net-load ramp, 1 hour':'Load ramp, 1 hour',`${fmt(H.ramp1)} MW (99.9th percentile)`],[net?'Net-load ramp, 3 hours':'Load ramp, 3 hours',`${fmt(H.ramp3)} MW (99.9th percentile)`]);
+ $('#hStats tbody').innerHTML=R.map(([a,b])=>`<tr><td>${a}</td><td>${b}</td></tr>`).join('');
+ $('#hShaveN').textContent=`How much storage it takes to hold ${net?'net load (load minus wind and solar)':'load'} below a lower ceiling all year, assuming the battery refills between episodes. The longest run sets the battery duration.`;
+ $('#hShave tbody').innerHTML=H.shave.map(([c,mw,e,run,hr])=>`<tr><td class="n">${c}%</td><td class="n">${fmt(mw)}</td><td class="n">${fmt(e)}</td><td class="n">${run}</td><td class="n">${hr}</td></tr>`).join('');
+ $('#hSrc').textContent=`${pk.h8760_src}. Hours that were negative, above twice the typical hour, or one-hour glitches were treated as missing and filled (${H.missing_pct}% of hours). Times are local, hour ending.`;
+}
+
 // ======================= GENERIC (automated) VIEW =======================
 const TYPEC={'INVESTOR OWNED':'#2f6db5','MUNICIPAL':'#b8860b','COOPERATIVE':'#5f9e48','POLITICAL SUBDIVISION':'#8a6a45','FEDERAL':'#7d5ba6','STATE':'#7d5ba6','COMMUNITY CHOICE AGGREGATOR':'#c27ba0'};
 const tc=t=>TYPEC[t]||'#8a8f98';
@@ -549,7 +590,7 @@ async function buildGen(st,id){
  if(rv&&rv.load&&pk.loads[rv.load])me.load=rv.load;
  const lp=me.load?pk.loads[me.load]:null;
  $('#gSub').innerHTML=`${esc(tidy(me.type||''))} · ${esc(me.ba||tidy(me.ctrl||''))} ${rv?`<span class="auto" style="background:#e0b84b">Reviewed ${esc(rv.reviewed)}</span>`:'<span class="auto">Automated, not yet reviewed</span>'}`;
- renderReview(rv,me);
+ renderReview(rv,me);renderHours(pk,me);
  const S=me.sales||{},tot=S.tot_mwh||((S.res_mwh||0)+(S.com_mwh||0)+(S.ind_mwh||0)+(S.tra_mwh||0));
  const K=[[me.cust?fmt(me.cust):'n/a','customers (EIA-861 2024)'],[tot?(tot/1e6).toFixed(1)+' TWh':'n/a','2024 sales incl. delivery'],[me.peak?fmt(me.peak)+' MW':'n/a','summer peak (EIA via HIFLD, 2020)'],[esc(me.ba||'n/a'),'balancing authority (EIA-861)']];
  if(lp)K.push([fmt(lp.annual_peak)+' MW',`${me.load.includes(':')?'area':'balancing authority'} peak, 2025 (EIA-930)`]);

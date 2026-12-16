@@ -94,3 +94,6 @@ Still open for every review
 - Added to every state pack (atlas_national.py add_tlines) and drawn with a Transmission lines switch.
   At state view only 230 kV and up show; 115-161 kV appear when zoomed in. Highways restyled to grays.
 - Federal substation locations are no longer public (DHS, 2023); not included.
+- 8760 module built (2026-12-15): 136 areas, 39 solar/wind shape files. Cleaning: negative, >2x median, and one-hour glitches
+  (EIA column typo "Solar witho..." handled). Ramps reported at the 99.9th percentile. Shown on every utility page as
+  "A real year, hour by hour (2025)". Next: hourly firming mode using site shapes; explanation page; projections.

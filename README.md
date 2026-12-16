@@ -28,6 +28,7 @@ a large flat load with solar, wind and batteries.
 | `site/data/reviews/ST.json` | One hand-checked review per state; add a file and list it in `index.json` to publish a new one. |
 | `atlas_national.py` | Downloads national data and builds `site/data/packs/`. Cleans EIA-930 spike errors (any month above 2x the median month). |
 | `tlines.py`, `run_tlines.bat` | Fetches the archived HIFLD Open transmission-line layer, keeps 115 kV and up (voltage and owner only), writes `data/tlines115.json`. Run before `run_packs.bat`. |
+| `build8760.py`, `run_8760.bat` | 2025 hour-by-hour statistics from EIA-930 for every balancing area and zone: load and net-load duration curves, top-100 hours, ramps (99.9th percentile), peak-shaving storage table; plus hourly solar/wind shapes in `site/data/shapes/`. |
 | `gridatlas.py`, `sources.yaml` | Original SCE pipeline and the list of every public source. |
 | `data/` | Processed inputs (Parquet / JSON). `data/raw/` is excluded from git; rebuild it with `run_atlas.bat`. |
 | `docs/` | Rendered figures. |

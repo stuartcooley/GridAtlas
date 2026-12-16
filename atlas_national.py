@@ -361,6 +361,22 @@ def add_tlines(pack: dict) -> dict:
     pack["tlines"], pack["towners"], pack["tsource"] = rows, owners, _TL.get("source", "")
     return pack
 
+
+def add_h8760(pack: dict) -> dict:
+    """Attach 2025 hour-by-hour statistics (build8760.py) for the load areas used in this pack."""
+    src = Path(__file__).resolve().parent / "data" / "h8760_stats.json"
+    if not src.exists():
+        return pack
+    global _H8
+    try:
+        _H8
+    except NameError:
+        _H8 = json.loads(src.read_text())
+    keys = set((pack.get("loads") or {}).keys())
+    pack["h8760"] = {k: _H8["areas"][k] for k in keys if k in _H8["areas"]}
+    pack["h8760_src"] = _H8.get("source", "") + ", 2025"
+    return pack
+
 def packs(only: list[str] | None = None) -> None:
     import geopandas as gpd
     import pandas as pd
@@ -458,6 +474,7 @@ def packs(only: list[str] | None = None) -> None:
         if pack.get("loads"):
             pack["loads"] = {k: clean_load(v) for k, v in pack["loads"].items()}
         pack = add_tlines(pack)
+        pack = add_h8760(pack)
         out.write_text(json.dumps(pack, separators=(",", ":"), allow_nan=False))
         log(f"{st}: {sum(u['serves'] for u in utils)} utilities, {len(cs)} cities -> {out.stat().st_size / 1e6:.2f} MB")
     built = sorted(p.stem for p in PACKS.glob("??.json"))
