@@ -1,0 +1,92 @@
+{
+"state": "MS",
+"reviewed": "2026-12-15",
+"utilities": {
+"12685": {
+"headline": "Entergy Mississippi is serving Amazon's growing campuses near Jackson with new gas and solar, and says the data center revenue is holding rates down.",
+"nerc": [
+"MISO",
+"High from winter 2028"
+],
+"dc": [
+[
+"Amazon investment in Mississippi",
+"$25 billion total ($11B Madison Co. expansion, $1B Clinton)",
+"Apr 2026",
+"Entergy Mississippi",
+"https://www.entergy.com/amazon-expands-and-entergy-mississippi-stands-ready-to-deliver-benefits-for-all-our-customers"
+],
+[
+"New supply tied to the build",
+"Gas plants at Ridgeland, Vicksburg and Greenville; solar in four counties",
+"Apr 2026",
+"Entergy Mississippi blog",
+"https://www.entergy.com/blog/amazon-expands-and-entergy-mississippi-stands-ready-to-deliver-benefits-for-all-our-customers"
+],
+[
+"Customer effect",
+"Data center revenue removed a ~$5/month residential increase (Jul 2026)",
+"2026",
+"Entergy",
+"https://entergy.com/news/first-benefits-from-data-centers-appear-in-entergy-mississippi-customer-bills-eliminating-nearly-5-monthly-increase"
+],
+[
+"Campus megawatts",
+"Not disclosed",
+"",
+"",
+""
+]
+],
+"policy": [
+"Amazon pays for its own grid connection under a special rate design.",
+"xAI's Southaven gas turbines (DeSoto County) are in Mississippi but not on Entergy Mississippi's system."
+],
+"neighbors": [
+[
+"Entergy Louisiana / Arkansas",
+"MISO",
+"Same Entergy system"
+],
+[
+"Mississippi Power (Southern)",
+"SERC-Southeast",
+"South Mississippi"
+],
+[
+"TVA",
+"SERC-Central",
+"North Mississippi"
+],
+[
+"Cooperative Energy",
+"MISO",
+"Co-ops statewide"
+]
+],
+"ghi": [
+2.9,
+3.7,
+4.7,
+5.6,
+6.1,
+6.3,
+6.1,
+5.8,
+5.0,
+4.2,
+3.1,
+2.6
+],
+"ghi_label": "Jackson",
+"lat": 32.4,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape shown is all of MISO."
+],
+"reviewed": "2026-12-15",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+}
+}
+}

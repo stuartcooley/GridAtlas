@@ -1,0 +1,86 @@
+{
+"state": "WV",
+"reviewed": "2026-12-15",
+"utilities": {
+"733": {
+"headline": "West Virginia lets data centers build their own power in \"microgrid districts\" outside utility service, and several multi-gigawatt gas campuses are planned.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"dc": [
+[
+"Microgrid law (HB 2014)",
+"Signed Apr 30, 2025",
+"2025",
+"West Virginia governor (via WV news)",
+"https://www.yahoo.com/news/morrisey-signs-priority-bill-meant-220619552.html"
+],
+[
+"Planned self-powered campuses",
+"Monarch (Mason Co.) 8.2 GW; Adams Fork (Mingo Co.) 5.7 GW; Ridgeline (Tucker Co.) 1.7 GW, gas plants",
+"Jun 2026",
+"EIP data-center gas plant list",
+"https://environmentalintegrity.org/wp-content/uploads/2026/06/EIP-Data-Center-Power-Report-EMBARGOED-for-7.1.26.pdf"
+],
+[
+"Appalachian Power data center pipeline",
+"Not published as a single figure",
+"",
+"",
+""
+]
+],
+"policy": [
+"Certified microgrid districts: more than 70% of output must go to \"high-impact\" data centers; generators skip PSC siting certificates.",
+"Local zoning cannot regulate certified districts."
+],
+"neighbors": [
+[
+"Mon Power / Potomac Edison (AP zone)",
+"PJM",
+"Northern WV"
+],
+[
+"Kentucky Power (AEP)",
+"PJM",
+"West"
+],
+[
+"Dominion Energy Virginia",
+"PJM",
+"East"
+],
+[
+"Ohio Power (AEP)",
+"PJM",
+"North, same AEP zone"
+]
+],
+"ghi": [
+2.0,
+2.8,
+3.9,
+5.0,
+5.6,
+6.0,
+5.8,
+5.3,
+4.4,
+3.2,
+2.2,
+1.8
+],
+"ghi_label": "Charleston",
+"lat": 38.4,
+"wind_cf": 0.28,
+"wind_note": "Ridge wind, about 28% (approximate).",
+"notes": [
+"Most planned West Virginia campuses would not be Appalachian Power load at all; they would self-supply.",
+"Load shape shown is the whole AEP zone."
+],
+"reviewed": "2026-12-15",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+}
+}
+}

@@ -1,0 +1,92 @@
+{
+"state": "MO",
+"reviewed": "2026-12-15",
+"utilities": {
+"19436": {
+"headline": "Ameren Missouri has 2.8 GW of signed large-load agreements, led by Google and Amazon in Montgomery County, and 5.6 GW more behind them.",
+"nerc": [
+"MISO",
+"High from winter 2028"
+],
+"dc": [
+[
+"Signed electric service agreements",
+"2.8 GW (full by 2030)",
+"Q3 2026",
+"Ameren Q3 2026 call (via Nasdaq)",
+"https://nasdaq.com/articles/ameren-aee-q3-2026-earnings-call-transcript"
+],
+[
+"\u2026plus construction agreements",
+"1.2 GW",
+"Q3 2026",
+"same",
+""
+],
+[
+"\u2026plus completed interconnection studies",
+"4.4 GW",
+"Q3 2026",
+"same",
+""
+],
+[
+"Google + Amazon in Montgomery County",
+"$25 billion; first sales 2H 2027",
+"Dec 2026",
+"News Tribune",
+"https://www.newstribune.com/news/2026/dec/08/ameren-projects-60-percent-jump-in-missouri/"
+]
+],
+"policy": [
+"Missouri large-load tariff (PSC, Nov 2025): 12-year minimum terms, 80% minimum demand charge, collateral of two years of minimum bills.",
+"New gas: Castle Bluff 800 MW and Big Hollow 800 MW + 400 MW battery under way."
+],
+"neighbors": [
+[
+"Evergy",
+"SPP",
+"Kansas City"
+],
+[
+"Ameren Illinois",
+"MISO",
+"Across the river"
+],
+[
+"Associated Electric Co-op",
+"SERC-Central",
+"Rural Missouri"
+],
+[
+"Entergy Arkansas",
+"MISO",
+"South"
+]
+],
+"ghi": [
+2.3,
+3.1,
+4.1,
+5.2,
+6.0,
+6.5,
+6.4,
+5.8,
+4.8,
+3.6,
+2.4,
+2.0
+],
+"ghi_label": "St. Louis",
+"lat": 38.6,
+"wind_cf": 0.33,
+"wind_note": "Midwest wind, about 33% (approximate).",
+"notes": [
+"Load shape shown is all of MISO."
+],
+"reviewed": "2026-12-15",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+}
+}
+}

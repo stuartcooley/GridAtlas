@@ -1,0 +1,56 @@
+12:54:10 [1/5] Natural Earth roads and states
+12:54:10 downloading ne_10m_roads.geojson ...
+12:54:13   ne_10m_roads.geojson: 50.5 MB
+12:54:13 downloading ne_10m_admin_1_states_provinces_lakes.geojson ...
+12:54:20   ne_10m_admin_1_states_provinces_lakes.geojson: 41.0 MB
+12:54:20 [2/5] Service territories
+12:54:21 territories: paging PNNL/HIFLD (about 30 pages) ...
+12:54:22   100 territories
+12:54:23   200 territories
+12:54:24   300 territories
+12:54:25   400 territories
+12:54:26   500 territories
+12:54:27   600 territories
+12:54:28   700 territories
+12:54:29   800 territories
+12:54:29   900 territories
+12:54:30   1000 territories
+12:54:31   1100 territories
+12:54:33   1200 territories
+12:54:33   1300 territories
+12:54:34   1400 territories
+12:54:36   1500 territories
+12:54:37   1600 territories
+12:54:38   1700 territories
+12:54:39   1800 territories
+12:54:40   1900 territories
+12:54:42   2000 territories
+12:54:42   2100 territories
+12:54:43   2200 territories
+12:54:44   2300 territories
+12:54:45   2400 territories
+12:54:47   2500 territories
+12:54:48   2600 territories
+12:54:49   2700 territories
+12:54:51   2800 territories
+12:54:52   2900 territories
+12:54:53   2949 territories
+12:54:54 territories: 2949 saved
+12:54:54 [3/5] EIA-861 sales
+12:54:54 downloading f8612024.zip ...
+12:54:57   f8612024.zip: 4.6 MB
+12:54:57 EIA-861: 1981 rows
+12:54:57 [4/5] Census cities
+12:55:09 cities: 4162
+12:55:09 [5/5] EIA-930 hourly load
+12:55:09 downloading EIA930_BALANCE_2025_Jan_Jun.csv ...
+12:55:11   EIA930_BALANCE_2025_Jan_Jun.csv: 47.6 MB
+12:55:11 downloading EIA930_BALANCE_2025_Jul_Dec.csv ...
+12:55:13   EIA930_BALANCE_2025_Jul_Dec.csv: 48.3 MB
+12:55:14 EIA-930 BALANCE: 53 areas
+12:55:14 downloading EIA930_SUBREGION_2025_Jan_Jun.csv ...
+12:55:17   EIA930_SUBREGION_2025_Jan_Jun.csv: 26.0 MB
+12:55:17 downloading EIA930_SUBREGION_2025_Jul_Dec.csv ...
+12:55:21   EIA930_SUBREGION_2025_Jul_Dec.csv: 26.4 MB
+12:55:22 EIA-930 SUBREGION: 83 areas
+12:55:22 download done

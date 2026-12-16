@@ -1,0 +1,92 @@
+{
+"state": "NC",
+"reviewed": "2026-12-15",
+"utilities": {
+"5416": {
+"headline": "Duke Energy has signed 7.6 GW of data center agreements across its system, most already under construction, and North Carolina is writing a binding large-load tariff.",
+"nerc": [
+"SERC-East",
+"Elevated"
+],
+"dc": [
+[
+"Signed data center ESAs (all Duke utilities)",
+"7.6 GW, ~two-thirds under construction",
+"Q1 2026",
+"Duke Q1 2026 (via Utility Dive)",
+"https://www.utilitydive.com/news/duke-energy-earnings-anderson-gas-plant/819428/"
+],
+[
+"High-confidence late-stage pipeline",
+"7.8 GW",
+"Q1 2026",
+"same",
+""
+],
+[
+"Microsoft and Compass agreements (NC)",
+"Raised contracts to 4.5 GW",
+"Feb 2026",
+"Bloomberg Law",
+"https://news.bloomberglaw.com/artificial-intelligence/microsofts-data-center-in-north-carolina-to-be-powered-by-duke"
+],
+[
+"First data center ESA load",
+"From second half of 2027",
+"2026",
+"Duke Q1 2026 call",
+""
+]
+],
+"policy": [
+"NC settlement (Oct 2026, pending approval): loads of 50 MW+ at 80% load factor signing after June 1, 2026 pay upfront for all grid connection costs.",
+"Duke Energy Carolinas and Duke Energy Progress merge in 2027."
+],
+"neighbors": [
+[
+"Duke Energy Progress",
+"SERC-East",
+"Eastern NC and SC"
+],
+[
+"Dominion Energy Virginia",
+"PJM",
+"North"
+],
+[
+"Dominion Energy South Carolina / Santee Cooper",
+"SERC-East",
+"South"
+],
+[
+"TVA",
+"SERC-Central",
+"West"
+]
+],
+"ghi": [
+2.7,
+3.5,
+4.6,
+5.7,
+6.1,
+6.2,
+6.0,
+5.5,
+4.7,
+3.8,
+2.9,
+2.4
+],
+"ghi_label": "Charlotte",
+"lat": 35.2,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind in the Piedmont.",
+"notes": [
+"Duke figures above are for all Duke utilities; North Carolina has the largest share."
+],
+"reviewed": "2026-12-15",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+}
+}
+}

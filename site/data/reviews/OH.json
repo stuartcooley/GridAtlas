@@ -1,0 +1,92 @@
+{
+"state": "OH",
+"reviewed": "2026-12-15",
+"utilities": {
+"14006": {
+"headline": "AEP Ohio's data center tariff cut a 30 GW wish list down to firm contracts, but signed load still nears 18 GW in a PJM zone that is short of capacity.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"dc": [
+[
+"Contracted data center load",
+"17.9 GW",
+"Feb 2026",
+"AEP Ohio filing (via New Project Media)",
+"https://newprojectmedia.com/policy-aep-ohio-touts-right-sized-load-as-data-center-pipeline-shrinks-further-under-new-tariff/"
+],
+[
+"\u2026signed under the Data Center Tariff",
+"5.6 GW",
+"Feb 2026",
+"same",
+""
+],
+[
+"Requests before the tariff",
+"~30 GW",
+"2024",
+"Utility Dive",
+"https://www.utilitydive.com/news/aep-ohio-data-center-crypto-rates-puc/716150/"
+],
+[
+"Central Ohio queue in PJM forecast (85%)",
+"11.1 GW, ramping 2031\u20132035",
+"Sep 2025",
+"AEP documentation to PJM",
+"https://www.pjm.com/-/media/DotCom/planning/res-adeq/load-forecast/aep-documentation.ashx"
+]
+],
+"policy": [
+"Data Center Tariff (PUCO, July 2025): 25 MW+ sites pay for at least 85% of contracted capacity.",
+"AEP: through 2031, 97% of added load is backed by take-or-pay contracts."
+],
+"neighbors": [
+[
+"AES Ohio (DAY)",
+"PJM",
+"Dayton"
+],
+[
+"FirstEnergy Ohio (ATSI)",
+"PJM",
+"Northern Ohio"
+],
+[
+"Duke Energy Ohio (DEOK)",
+"PJM",
+"Cincinnati"
+],
+[
+"Appalachian Power / Kentucky Power (AEP)",
+"PJM",
+"Same AEP zone, south and east"
+]
+],
+"ghi": [
+1.9,
+2.7,
+3.8,
+4.9,
+5.7,
+6.2,
+6.1,
+5.4,
+4.4,
+3.1,
+2.0,
+1.6
+],
+"ghi_label": "Columbus",
+"lat": 40.0,
+"wind_cf": 0.3,
+"wind_note": "Northwest Ohio wind, about 30% capacity factor (approximate).",
+"notes": [
+"Several large Ohio campuses plan their own gas plants (see the national view)."
+],
+"reviewed": "2026-12-15",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+}
+}
+}

@@ -1,0 +1,100 @@
+{
+"state": "PA",
+"reviewed": "2026-12-15",
+"utilities": {
+"14715": {
+"headline": "PPL Electric has one of the largest advanced-stage data center pipelines in PJM, with more than 11 GW under signed service agreements in eastern Pennsylvania.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"dc": [
+[
+"Advanced-stage data center pipeline",
+"35.3 GW",
+"Q3 2026",
+"PPL Q3 2026 (via Zacks)",
+"https://www.zacks.com/stock/news/3036051/can-ppl-s-data-center-opportunities-support-future-earnings-growth"
+],
+[
+"\u2026under signed electric service agreements",
+"11.4 GW",
+"Q3 2026",
+"same",
+""
+],
+[
+"\u2026under construction",
+"~8.5 GW",
+"Q3 2026",
+"same",
+""
+],
+[
+"Contracted load energized so far",
+"300 MW, ramping to ~2 GW",
+"Q3 2026",
+"same",
+""
+],
+[
+"Generation deal for QTS Salem Township campus",
+"~2 GW (Invitium Energy, PPL\u2013Blackstone JV)",
+"Q3 2026",
+"same",
+""
+]
+],
+"policy": [
+"PPL proposed a large-load rate class with a 10-year load requirement and financial commitments (2026).",
+"PJM 2028/29 capacity auction cleared at the $325/MW-day cap and fell 6.8 GW short.",
+"PPL has proposed a gas-fired Luzerne County power station to serve data centers."
+],
+"neighbors": [
+[
+"PECO (PE zone)",
+"PJM",
+"Philadelphia"
+],
+[
+"Met-Ed / Penelec (FirstEnergy)",
+"PJM",
+"Central and western Pennsylvania"
+],
+[
+"PSE&G and JCP&L",
+"PJM",
+"New Jersey"
+],
+[
+"NYSEG / Central Hudson",
+"NPCC-New York",
+"North, across the state line"
+]
+],
+"ghi": [
+1.9,
+2.7,
+3.8,
+4.8,
+5.5,
+6.0,
+5.9,
+5.2,
+4.2,
+3.0,
+2.0,
+1.6
+],
+"ghi_label": "Allentown",
+"lat": 40.6,
+"wind_cf": 0.28,
+"wind_note": "Ridge-top wind in Pennsylvania, about 28% capacity factor (approximate).",
+"notes": [
+"Includes the Susquehanna nuclear campus (AWS) and several large Pennsylvania gas-plant proposals shown on the national view."
+],
+"reviewed": "2026-12-15",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+}
+}
+}

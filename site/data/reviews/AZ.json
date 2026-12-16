@@ -1,0 +1,99 @@
+{
+"state": "AZ",
+"reviewed": "2026-12-15",
+"utilities": {
+"803": {
+"headline": "APS has about 4 GW committed to data centers and has stopped taking new commitments; its uncommitted queue alone is twice its peak.",
+"nerc": [
+"WECC-Southwest",
+"Normal"
+],
+"dc": [
+[
+"Committed to data centers",
+"~4 GW",
+"Sep 2026",
+"KJZZ",
+"https://www.kjzz.org/text/business/2026-09-02/aps-says-it-cant-commit-to-new-data-centers-because-of-electric-grid-constraints"
+],
+[
+"Uncommitted large-load queue",
+"19.0 GW",
+"2026",
+"APS",
+"https://www.aps.com/datacenters"
+],
+[
+"Data centers as share of peak",
+"~5% (2025) \u2192 ~7% (2026)",
+"Oct 2026",
+"KJZZ",
+"https://www.kjzz.org/text/business/2026-10-26/arizona-utilities-scramble-to-keep-up-as-data-center-boom-drives-rapid-expansion-of-the-power-grid"
+],
+[
+"APS system peak",
+"8.7 GW (2025); 9.1 GW+ record (Aug 2026)",
+"2026",
+"APS; KJZZ",
+""
+],
+[
+"First \"subscription\" offering for large loads",
+"Up to 1.2 GW from 2028",
+"Nov 2025",
+"APS RPAC minutes",
+"https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/Nov_25_RPAC_Minutes.pdf"
+]
+],
+"policy": [
+"No new data center commitments since Jan 1, 2024; APS proposed a 45% rate increase for extra-large users.",
+"Plans a 1,280 MW gas plant near Gila Bend and a coal-to-gas conversion at Cholla."
+],
+"neighbors": [
+[
+"Salt River Project",
+"WECC-Southwest",
+"Phoenix metro, own balancing area"
+],
+[
+"Tucson Electric Power",
+"WECC-Southwest",
+"South"
+],
+[
+"Imperial Irrigation District / CAISO",
+"WECC-CA/MX",
+"West, via Palo Verde hub"
+],
+[
+"PNM",
+"WECC-Southwest",
+"New Mexico"
+]
+],
+"ghi": [
+3.4,
+4.4,
+5.8,
+7.2,
+8.0,
+8.3,
+7.4,
+6.9,
+6.2,
+5.1,
+3.8,
+3.2
+],
+"ghi_label": "Phoenix",
+"lat": 33.4,
+"wind_cf": 0.25,
+"wind_note": "Modest wind in northern Arizona, about 25% (approximate).",
+"notes": [
+"Summer-peaking system: solar lines up with peak, but evening demand stays high after sunset."
+],
+"reviewed": "2026-12-15",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+}
+}
+}

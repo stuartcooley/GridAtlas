@@ -1,0 +1,180 @@
+{
+"state": "NV",
+"reviewed": "2026-12-15",
+"utilities": {
+"13407": {
+"headline": "NV Energy has signed about 6 GW of large-load agreements against roughly 22 GW of inquiries, on a system that peaks near 9 GW. It says it probably cannot serve them without new fossil generation.",
+"nerc": [
+"WECC-Basin",
+"High from 2029"
+],
+"dc": [
+[
+"Data center inquiries",
+"~22 GW",
+"2026",
+"NV Energy IRP (via New Project Media)",
+"https://newprojectmedia.com/origination-nv-energy-seeks-large-load-approvals-for-aws-prologis-novva-and-fleet-data-centers/"
+],
+[
+"Signed large-load agreements",
+"~6 GW",
+"2026",
+"same",
+""
+],
+[
+"NV Energy summer peak",
+"~9,000 MW",
+"2026",
+"Las Vegas Review-Journal",
+"https://www.reviewjournal.com/news/environment/unprecedented-data-centers-want-to-triple-nevadas-energy-grid-capacity-3462716"
+],
+[
+"Temporary gas plant at Tahoe-Reno Industrial Center",
+"Peru Ridge, 218 MW (approved)",
+"2026",
+"GovTech / Review-Journal",
+"https://www.govtech.com/artificial-intelligence/amid-data-center-growth-nevada-approves-temporary-gas-plants"
+]
+],
+"policy": [
+"Proposed Large Load Electric Service Agreement: data centers pay for the upgrades their projects need.",
+"Counterparties seeking approval include AWS, Prologis, Novva and Fleet Data Centers."
+],
+"neighbors": [
+[
+"Nevada Power \u2194 Sierra Pacific (One Nevada line)",
+"WECC-Basin",
+"Same NV Energy balancing area"
+],
+[
+"LADWP / SCE",
+"WECC-CA/MX",
+"West, via Eldorado and Mead hubs"
+],
+[
+"APS / SRP",
+"WECC-Southwest",
+"Southeast"
+],
+[
+"PacifiCorp East",
+"WECC-Basin",
+"Utah, northeast"
+]
+],
+"ghi": [
+3.2,
+4.2,
+5.6,
+7.0,
+7.8,
+8.3,
+7.8,
+7.1,
+6.1,
+4.7,
+3.5,
+2.9
+],
+"ghi_label": "Las Vegas",
+"lat": 36.2,
+"wind_cf": 0.25,
+"wind_note": "Modest Nevada wind, about 25% (approximate).",
+"notes": [
+"Covers both NV Energy utilities (Nevada Power in the south, Sierra Pacific in the north).",
+"Southern Nevada bans evaporative cooling, which raises data center electricity use."
+],
+"reviewed": "2026-12-15",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+},
+"17166": {
+"headline": "NV Energy (Sierra Pacific in the north) has signed about 6 GW of large-load agreements against roughly 22 GW of inquiries, on a system that peaks near 9 GW. It says it probably cannot serve them without new fossil generation.",
+"nerc": [
+"WECC-Basin",
+"High from 2029"
+],
+"dc": [
+[
+"Data center inquiries",
+"~22 GW",
+"2026",
+"NV Energy IRP (via New Project Media)",
+"https://newprojectmedia.com/origination-nv-energy-seeks-large-load-approvals-for-aws-prologis-novva-and-fleet-data-centers/"
+],
+[
+"Signed large-load agreements",
+"~6 GW",
+"2026",
+"same",
+""
+],
+[
+"NV Energy summer peak",
+"~9,000 MW",
+"2026",
+"Las Vegas Review-Journal",
+"https://www.reviewjournal.com/news/environment/unprecedented-data-centers-want-to-triple-nevadas-energy-grid-capacity-3462716"
+],
+[
+"Temporary gas plant at Tahoe-Reno Industrial Center",
+"Peru Ridge, 218 MW (approved)",
+"2026",
+"GovTech / Review-Journal",
+"https://www.govtech.com/artificial-intelligence/amid-data-center-growth-nevada-approves-temporary-gas-plants"
+]
+],
+"policy": [
+"Proposed Large Load Electric Service Agreement: data centers pay for the upgrades their projects need.",
+"Counterparties seeking approval include AWS, Prologis, Novva and Fleet Data Centers."
+],
+"neighbors": [
+[
+"Nevada Power \u2194 Sierra Pacific (One Nevada line)",
+"WECC-Basin",
+"Same NV Energy balancing area"
+],
+[
+"LADWP / SCE",
+"WECC-CA/MX",
+"West, via Eldorado and Mead hubs"
+],
+[
+"APS / SRP",
+"WECC-Southwest",
+"Southeast"
+],
+[
+"PacifiCorp East",
+"WECC-Basin",
+"Utah, northeast"
+]
+],
+"ghi": [
+3.2,
+4.2,
+5.6,
+7.0,
+7.8,
+8.3,
+7.8,
+7.1,
+6.1,
+4.7,
+3.5,
+2.9
+],
+"ghi_label": "Las Vegas",
+"lat": 36.2,
+"wind_cf": 0.25,
+"wind_note": "Modest Nevada wind, about 25% (approximate).",
+"notes": [
+"Covers both NV Energy utilities (Nevada Power in the south, Sierra Pacific in the north).",
+"Southern Nevada bans evaporative cooling, which raises data center electricity use."
+],
+"reviewed": "2026-12-15",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+}
+}
+}

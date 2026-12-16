@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Grid Atlas: raw downloads are large and re-downloadable (run_atlas.bat)
+data/raw/
+
+# Office lock files and private documents
+~$*
+*.docx
+*.xlsx
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini

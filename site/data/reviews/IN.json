@@ -1,0 +1,93 @@
+{
+"state": "IN",
+"reviewed": "2026-12-15",
+"utilities": {
+"9324": {
+"headline": "Indiana Michigan Power hosts large Amazon, Google and Microsoft builds under one of the first large-load tariffs in the country, and is adding gas to serve them.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"dc": [
+[
+"AWS / Anthropic Project Rainier, New Carlisle",
+"~1 GW IT (Epoch est.), running",
+"Nov 2026",
+"LLM Pulse campus tracker",
+"https://llmpulse.ai/blog/ai-data-centers-under-construction/"
+],
+[
+"Google Fort Wayne",
+"~863 MW IT (Epoch est.), under construction",
+"Nov 2026",
+"same",
+""
+],
+[
+"Planned new gas plants",
+"2 plants, 2.45 GW total",
+"2026",
+"US DOE fact sheet",
+"https://www.energy.gov/node/4861899"
+],
+[
+"AEP (parent) data center commitments",
+"~15 GW across AEP",
+"2025",
+"Microgrid Knowledge",
+"https://www.microgridknowledge.com/data-center-microgrids/article/55246011/data-center-load-commitment-big-tech-signs-on-to-aep-indiana-agreement-for-grid-upgrade-financing"
+]
+],
+"policy": [
+"Indiana large-load tariff (IURC, 2025): new large loads make long-term financial commitments sized to their load; Google, AWS and Microsoft signed the settlement.",
+"Interim order: I&M residential non-fuel rates fall about 5% from Jan 1, 2027 as large-load revenue grows."
+],
+"neighbors": [
+[
+"NIPSCO",
+"MISO",
+"Northwest Indiana; its own data center tariff"
+],
+[
+"Duke Energy Indiana / AES Indiana",
+"MISO",
+"Central Indiana"
+],
+[
+"Consumers Energy",
+"MISO",
+"Michigan"
+],
+[
+"AEP Ohio",
+"PJM",
+"East, same AEP zone"
+]
+],
+"ghi": [
+1.8,
+2.6,
+3.7,
+4.9,
+5.8,
+6.3,
+6.2,
+5.4,
+4.4,
+3.0,
+1.9,
+1.5
+],
+"ghi_label": "Fort Wayne / South Bend",
+"lat": 41.3,
+"wind_cf": 0.33,
+"wind_note": "Indiana wind, about 33% capacity factor (approximate).",
+"notes": [
+"I&M does not publish a single pipeline total; figures above are the largest named campuses.",
+"Load shape shown is the whole AEP zone of PJM."
+],
+"reviewed": "2026-12-15",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+}
+}
+}

@@ -1,0 +1,92 @@
+{
+"state": "LA",
+"reviewed": "2026-12-15",
+"utilities": {
+"11241": {
+"headline": "Entergy Louisiana is building ten gas plants for one customer: Meta's Hyperion campus in Richland Parish.",
+"nerc": [
+"MISO",
+"High from winter 2028"
+],
+"dc": [
+[
+"Meta Hyperion, Richland Parish",
+"5 GW planned (2 GW by 2030)",
+"Nov 2026",
+"LLM Pulse big-tech tracker",
+"https://llmpulse.ai/blog/big-tech-ai-data-centers/"
+],
+[
+"Gas plants approved for Hyperion (2025)",
+"3 plants, 2,262 MW",
+"Aug 2025",
+"S&P Global",
+"https://www.spglobal.com/commodity-insights/en/news-research/latest-news/natural-gas/082025-louisiana-regulators-approve-new-entergy-infrastructure-for-10-bil-meta-data-center"
+],
+[
+"Further gas plants proposed for Hyperion",
+"7 plants, 5.2 GW+, $12.9 billion",
+"Mar 2026",
+"Entergy Louisiana",
+"https://www.entergy.com/entergy-louisiana-announces-a-new-agreement-with-meta-that-will-deliver-an-additional-2b-in-customer-savings"
+],
+[
+"Data center load vs. Entergy Louisiana needs",
+"about +30% (first phase)",
+"Aug 2025",
+"LEUG letter, via S&P Global",
+""
+]
+],
+"policy": [
+"Approved with a new 500 kV line, minimum-bill terms for Meta and a parent-company guarantee.",
+"The seven newer plants await Louisiana PSC approval."
+],
+"neighbors": [
+[
+"Entergy Mississippi / Arkansas / Texas",
+"MISO",
+"Same Entergy system"
+],
+[
+"Cleco",
+"MISO",
+"Central Louisiana"
+],
+[
+"SWEPCO (AEP)",
+"SPP",
+"Northwest Louisiana"
+],
+[
+"Southern Company",
+"SERC-Southeast",
+"East"
+]
+],
+"ghi": [
+2.9,
+3.7,
+4.7,
+5.6,
+6.1,
+6.4,
+6.2,
+5.8,
+5.0,
+4.2,
+3.1,
+2.6
+],
+"ghi_label": "Northeast Louisiana",
+"lat": 32.4,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape shown is all of MISO; utility-level shape not yet available."
+],
+"reviewed": "2026-12-15",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+}
+}
+}

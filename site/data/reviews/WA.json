@@ -1,0 +1,85 @@
+{
+"state": "WA",
+"reviewed": "2026-12-15",
+"utilities": {
+"15500": {
+"headline": "PSE is a winter-peaking utility of about 5 GW that has only begun to see large-load interest; Washington regulators are setting rules before the wave arrives.",
+"nerc": [
+"WECC-Northwest",
+"High from 2029"
+],
+"dc": [
+[
+"PSE peak load",
+"~5,000 MW (winter-peaking)",
+"Apr 2026",
+"PSE presentation to UW",
+"https://wp.ece.uw.edu/wp-content/uploads/sites/29/2026/04/0402_03d_PSE-NWESS-Presentation-Large-Loads.pdf"
+],
+[
+"Capacity deficit by 2031",
+"1,556 MW winter, 59 MW summer",
+"2026",
+"PSE 2026 RFP",
+"https://www.pse.com/en/pages/energy-supply/acquiring-energy/2026-Voluntary-Utility-Scale-RFP"
+],
+[
+"Data center pipeline",
+"Not published; PSE reports \"increasing interest\"",
+"2026",
+"PSE presentation",
+""
+]
+],
+"policy": [
+"Washington UTC opened a large-load docket (Apr 2026) and plans a policy statement on interconnecting large loads.",
+"Most Washington data centers sit in public-utility territory (Grant, Chelan, Douglas PUDs), not PSE."
+],
+"neighbors": [
+[
+"Seattle City Light / Tacoma Power",
+"WECC-Northwest",
+"Public utilities in PSE's area"
+],
+[
+"Grant, Chelan and Douglas PUDs",
+"WECC-Northwest",
+"Central Washington data center hub"
+],
+[
+"Bonneville Power Administration",
+"WECC-Northwest",
+"Federal transmission"
+],
+[
+"Avista",
+"WECC-Northwest",
+"Eastern Washington"
+]
+],
+"ghi": [
+1.0,
+1.8,
+3.0,
+4.3,
+5.4,
+5.9,
+6.4,
+5.5,
+4.0,
+2.3,
+1.2,
+0.8
+],
+"ghi_label": "Puget Sound",
+"lat": 47.5,
+"wind_cf": 0.3,
+"wind_note": "Eastern Washington wind, about 30% (approximate).",
+"notes": [
+"Winter peak plus a weak winter sun means the firming calculator will show deep December shortfalls."
+],
+"reviewed": "2026-12-15",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+}
+}
+}

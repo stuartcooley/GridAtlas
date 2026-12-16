@@ -1,0 +1,91 @@
+{
+"state": "IA",
+"reviewed": "2026-12-15",
+"utilities": {
+"12341": {
+"headline": "MidAmerican has served big data centers for twenty years with wind; it now wants loads over 50 MW to pay for every new plant and line they need.",
+"nerc": [
+"MISO",
+"High from winter 2028"
+],
+"dc": [
+[
+"Proposed large-load threshold",
+"50 MW",
+"Dec 2026",
+"MidAmerican filing (via mgrid)",
+"https://mgrid.org/2026/12/12/midamerican-asks-iowa-regulators-to-make-loads-over-50-mw-pay-for-the-new-generation-and-transmission-they-need/"
+],
+[
+"Largest projected Iowa data centers",
+"5 GW+ each",
+"Dec 2026",
+"Iowa Capital Dispatch, via same",
+""
+],
+[
+"New supply proposed",
+"800 MW solar + 465 MW gas peaker (Orient, 2028)",
+"2025",
+"Power Engineering",
+"https://www.power-eng.com/renewables/solar-energy/iowa-utility-files-plans-for-hundreds-of-megawatts-of-new-solar-gas-generation/"
+],
+[
+"Google prospect at Salix",
+"Named by MidAmerican (Aug 2026)",
+"2026",
+"MidAmerican",
+"https://midamericanenergy.com/Iowa"
+]
+],
+"policy": [
+"Proposed Individual Customer Rate plus a rider assigning new-infrastructure costs to the customer; minimum bills and exit penalties. Requested effective date Feb 1, 2027."
+],
+"neighbors": [
+[
+"Alliant (Interstate Power & Light)",
+"MISO",
+"Eastern Iowa"
+],
+[
+"Xcel Energy",
+"MISO",
+"Minnesota"
+],
+[
+"OPPD / NPPD",
+"SPP",
+"Nebraska, west"
+],
+[
+"ComEd",
+"PJM",
+"Illinois, east"
+]
+],
+"ghi": [
+2.2,
+3.1,
+4.1,
+5.1,
+6.0,
+6.6,
+6.6,
+5.8,
+4.7,
+3.4,
+2.2,
+1.8
+],
+"ghi_label": "Des Moines",
+"lat": 41.6,
+"wind_cf": 0.4,
+"wind_note": "Iowa wind, about 40% capacity factor (approximate).",
+"notes": [
+"Strong wind makes Iowa the best wind-plus-battery firming case in the reviews so far; try adding wind in the calculator."
+],
+"reviewed": "2026-12-15",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+}
+}
+}

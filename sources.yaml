@@ -1,0 +1,93 @@
+# Grid Atlas - public data sources
+# Each entry: what it is, where it lives, how the pipeline pulls it.
+# All are public-domain or open government data unless noted.
+
+territories:
+  name: Electric Retail Service Territories (HIFLD, ORNL; hosted by PNNL)
+  url: https://eedgis.pnnl.gov/arcgis/rest/services/Hosted/Electric_Service_Territories/FeatureServer/0
+  method: arcgis_query
+  fields: [id, name, state, type, cntrl_area, plan_area, holding_co, customers,
+           summr_peak, wintr_peak, summer_cap, net_gen, purchased, retail_mwh, year]
+  notes: >
+    HIFLD Open was retired Aug 2025; PNNL hosts a copy. Archived full download:
+    DataLumos project 239091 (doi:10.3886/E239091V1). California's CEC publishes a
+    refined version as "Electric Load Serving Entities (IOU & POU)" on data.ca.gov.
+
+ca_load_serving_entities:
+  name: CEC Electric Load Serving Entities (IOU & POU)
+  url: https://data.ca.gov/dataset/electric-load-serving-entities-iou-pou
+  method: manual_or_arcgis
+  notes: Approximate boundaries; better than HIFLD inside California.
+
+control_areas:
+  name: Balancing authorities / control areas (HIFLD)
+  url: https://eedgis.pnnl.gov/arcgis/rest/services  # look for Control_Areas
+  method: arcgis_query
+
+transmission_lines:
+  name: Electric Power Transmission Lines (HIFLD archive)
+  url: https://www.datalumos.org/datalumos/   # search "HIFLD OPEN Electric Power Transmission Lines"
+  method: manual_download
+  notes: Filter VOLTAGE >= 220 for the interties layer.
+
+substations_ca:
+  name: CEC California Electric Substations and Transmission Lines
+  url: https://cecgis-caenergy.opendata.arcgis.com/
+  method: manual_or_arcgis
+
+path_ratings:
+  name: WECC Path Rating Catalog (public version)
+  url: https://www.wecc.org/sites/default/files/documents/progress_report/2026/2026%20Path%20Rating%20Catalog%20Public.pdf
+  method: manual_table   # transcribe into data/path_ratings.csv
+
+eia_861:
+  name: EIA-861 annual utility data (customers, sales, peak)
+  url: https://www.eia.gov/electricity/data/eia861/
+  method: zip_download
+
+eia_860:
+  name: EIA-860 / 860M generators (location, capacity, fuel, status)
+  url: https://www.eia.gov/electricity/data/eia860m/
+  method: xlsx_download
+
+eia_930:
+  name: EIA-930 hourly balancing-authority demand, generation, interchange
+  url: https://api.eia.gov/v2/electricity/rto/
+  method: api      # free key: https://www.eia.gov/opendata/register.php
+  env_key: EIA_API_KEY
+
+nsrdb:
+  name: NREL National Solar Radiation Database (GHI/DNI, 4 km, hourly)
+  url: https://developer.nrel.gov/api/nsrdb/v2/solar/
+  method: api      # free key: https://developer.nrel.gov/signup/
+  env_key: NREL_API_KEY
+  raster: https://www.nrel.gov/gis/assets/data/nsrdbv3_ghi.zip   # annual-average GHI GeoTIFF
+
+wind_toolkit:
+  name: NREL WIND Toolkit (hourly 100 m wind, 2 km)
+  url: https://developer.nrel.gov/api/wind-toolkit/v2/wind/
+  method: api
+  env_key: NREL_API_KEY
+
+caiso_queue:
+  name: CAISO generator interconnection queue
+  url: https://www.caiso.com/generation-transmission/interconnection
+  method: xlsx_download
+
+caiso_large_load:
+  name: CAISO large-load planning (data centers)
+  url: https://www.caiso.com/generation-transmission/load/large-load
+  method: manual
+
+sce_drpep:
+  name: SCE Distribution Resources Plan External Portal (ICA / LNBA hosting capacity)
+  url: https://drpep.sce.com/
+  method: manual   # requires free registration; export feeder-level CSV
+
+land_screens:
+  name: Land suitability (PAD-US protected areas, BLM Solar Energy Zones, DRECP)
+  urls:
+    padus: https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-download
+    blm_sez: https://solareis.anl.gov/maps/gis/index.cfm
+    drecp: https://drecp.databasin.org/
+  method: manual_download

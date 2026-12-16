@@ -1,0 +1,99 @@
+{
+"state": "IL",
+"reviewed": "2026-12-15",
+"utilities": {
+"4110": {
+"headline": "ComEd's large-load pipeline is bigger than its own all-time peak, but only about 12 GW of it counts as high-probability.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"dc": [
+[
+"Large-load projects in pipeline",
+"75+ projects, over 28 GW",
+"Mar 2026",
+"Illinois Commerce Commission order (via NPR Illinois)",
+"https://www.nprillinois.org/illinois/2026-03-20/regulators-ok-comeds-plan-to-increase-deposit-costs-for-large-load-projects-like-data-centers"
+],
+[
+"ComEd all-time peak",
+"~24,000 MW",
+"2026",
+"same",
+""
+],
+[
+"High-probability data center capacity (incl. in service)",
+"~12 GW (down from 19 GW)",
+"Sep 2026",
+"Exelon submission to PJM",
+"https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2026/20260929/20260929-item-5i---exelon.pdf"
+],
+[
+"Transmission security agreements signed",
+"8 customers, >6.5 GW",
+"Jan 2026",
+"ComEd (via T&D World)",
+"https://tdworld.com/utility-business/news/55342153/comed-announces-new-transmission-security-agreements-to-ensure-large-load-customers-pay-fair-share-to-connect-with-and-use-the-grid"
+],
+[
+"PJM large-load adjustment, ComEd zone",
+"885 MW (2026) \u2192 10,789 MW (2035)",
+"2026",
+"PJM Illinois state report",
+"https://www.pjm.com/-/media/DotCom/library/reports-notices/state-specific-reports/2025/illinois.pdf"
+]
+],
+"policy": [
+"ICC approved higher deposits for large-load applications (Mar 2026), replacing a flat $1 million deposit, and opened a broader review.",
+"PJM 2028/29 capacity auction cleared at the $325/MW-day cap and fell 6.8 GW short."
+],
+"neighbors": [
+[
+"Ameren Illinois",
+"MISO",
+"Central and southern Illinois"
+],
+[
+"NIPSCO",
+"MISO",
+"Northwest Indiana"
+],
+[
+"We Energies",
+"MISO",
+"Wisconsin, north"
+],
+[
+"MidAmerican (Quad Cities)",
+"MISO",
+"West"
+]
+],
+"ghi": [
+1.9,
+2.8,
+3.8,
+4.9,
+5.8,
+6.3,
+6.2,
+5.4,
+4.3,
+3.0,
+1.9,
+1.5
+],
+"ghi_label": "Chicago",
+"lat": 41.9,
+"wind_cf": 0.35,
+"wind_note": "Illinois wind, about 35% capacity factor (approximate).",
+"notes": [
+"ComEd is wires-only; customers buy energy in the PJM market, so capacity prices hit bills directly."
+],
+"reviewed": "2026-12-15",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+}
+}
+}

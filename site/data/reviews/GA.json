@@ -1,0 +1,98 @@
+{
+"state": "GA",
+"reviewed": "2026-12-15",
+"utilities": {
+"7140": {
+"headline": "Georgia Power has 12.4 GW of signed large-load commitments and a pipeline about six times that, now backed by quarterly reporting to the PSC.",
+"nerc": [
+"SERC-Southeast",
+"Normal"
+],
+"dc": [
+[
+"Large-load commitments (31 customers)",
+"12.4 GW",
+"Mar 31, 2026",
+"Georgia PSC quarterly report",
+"https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226607/107927"
+],
+[
+"Total economic development pipeline",
+"76.2 GW (73.1 GW large load)",
+"Mar 31, 2026",
+"same",
+""
+],
+[
+"Near-term pipeline (winter 2028/29)",
+"23.6 GW",
+"Mar 31, 2026",
+"same",
+""
+],
+[
+"OpenAI campus near Savannah",
+"3.2 GW, 25-year contract, 1 GW flexible",
+"2026",
+"Utility Dive (Southern Co. Q2 2026)",
+"https://www.utilitydive.com/news/southern-co-contracted-large-load-data-centers/826919/"
+],
+[
+"Southern Co. contracted large load (GA, AL, MS)",
+"17 GW",
+"Q2 2026",
+"same",
+""
+]
+],
+"policy": [
+"PSC requires quarterly large-load reports and review of data center contracts 30 days before signing."
+],
+"neighbors": [
+[
+"Alabama Power / Mississippi Power",
+"SERC-Southeast",
+"Same Southern Company balancing area"
+],
+[
+"TVA",
+"SERC-Central",
+"North Georgia border"
+],
+[
+"Duke Energy / Dominion SC",
+"SERC-East",
+"Carolinas"
+],
+[
+"Florida utilities",
+"SERC-Florida",
+"South"
+]
+],
+"ghi": [
+2.8,
+3.6,
+4.7,
+5.8,
+6.2,
+6.3,
+6.1,
+5.6,
+4.9,
+4.0,
+3.0,
+2.5
+],
+"ghi_label": "Atlanta",
+"lat": 33.7,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"The Southern Company balancing area (SOCO) had one spike error in its 2025 EIA-930 data; it has been removed."
+],
+"reviewed": "2026-12-15",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+}
+}
+}

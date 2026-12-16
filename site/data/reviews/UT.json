@@ -1,0 +1,87 @@
+{
+"state": "UT",
+"reviewed": "2026-12-15",
+"utilities": {
+"14354": {
+"headline": "Rocky Mountain Power is signing single large-load contracts case by case under Utah's new Large Load Act, while the biggest Utah campuses plan their own gas plants.",
+"nerc": [
+"WECC-Basin",
+"High from 2029"
+],
+"load": "PACE",
+"dc": [
+[
+"Large-load service contract approved",
+"1 customer, settlement approved (terms confidential)",
+"Apr 2026",
+"Utah PSC, Docket 26-035-05",
+"https://psc.utah.gov/?p=158886"
+],
+[
+"Self-supplied gas campuses in Utah",
+"Stratos 9 GW, Creekstone 2 GW, Joule 1.5 GW, Aquila 0.5 GW (plants)",
+"Jun 2026",
+"EIP data-center gas plant list",
+"https://environmentalintegrity.org/wp-content/uploads/2026/06/EIP-Data-Center-Power-Report-EMBARGOED-for-7.1.26.pdf"
+],
+[
+"Large-load threshold in Utah law",
+"100 MW",
+"2026",
+"Utah Legislature interim report",
+"https://le.utah.gov/interim/2026/pdf/00003139.pdf"
+]
+],
+"policy": [
+"Large Load Act and PSC rules (effective Jan 1, 2026): PSC must rule on large-load contracts within about 60 days.",
+"PSC staff are surveying \"flexible\" large-load tariffs nationally before writing one."
+],
+"neighbors": [
+[
+"PacifiCorp West (Pacific Power)",
+"WECC-Northwest",
+"Same company, Oregon and Washington"
+],
+[
+"Idaho Power",
+"WECC-Basin",
+"North"
+],
+[
+"NV Energy",
+"WECC-Basin",
+"West"
+],
+[
+"Western Area Power / PSCo",
+"WECC-Rocky Mountain",
+"East"
+]
+],
+"ghi": [
+2.3,
+3.3,
+4.6,
+6.0,
+7.0,
+7.8,
+7.6,
+6.8,
+5.7,
+4.1,
+2.7,
+2.1
+],
+"ghi_label": "Central Utah",
+"lat": 39.5,
+"wind_cf": 0.3,
+"wind_note": "Wyoming and Utah wind, about 30% (approximate).",
+"notes": [
+"PacifiCorp is one company in six states; the Utah side (PACE) is shown as the load shape.",
+"Millard County campuses sit near the retiring Intermountain coal plant's transmission lines."
+],
+"reviewed": "2026-12-15",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+}
+}
+}

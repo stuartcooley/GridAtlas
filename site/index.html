@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grid Atlas</title>
+<meta name="claude:search" content="Grid Atlas is a utility capacity and siting tool. It opens on a map of the United States with a search box for any electric utility, then shows a detailed utility view (currently Southern California Edison) with a zoomable map of territories, highways, cities and transmission interties, seasonal load curves, monthly peaks, sales by customer class, data center load requests and a solar, wind and battery firming calculator. Resembles a GIS planning dashboard.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--sce:#006A53;--sun:#FFD046;--bg:light-dark(#f6f5f1,#10181a);--panel:light-dark(#fff,#18232a);--ink:light-dark(#18211f,#e7ece9);--mut:light-dark(#5b6763,#9fb0aa);--line:light-dark(#d9dcd6,#2b3a40);--sea:light-dark(#d7e6ee,#0d1d26);--land:light-dark(#f1ede4,#1f2a2e);--acc:light-dark(#00594a,#7fd6bd)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;margin:0}h2{font-size:28px;margin-bottom:6px}h3{font-size:18px;margin-bottom:6px}
+a{color:var(--acc)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+section{padding:26px 0}
+.lead{color:var(--mut);max-width:72ch;margin:4px 0 16px}
+.note{font-size:13px;color:var(--mut);margin-top:8px}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:600;color:var(--mut);font-size:14px}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+.chip{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+button,select,input{font:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+.bar{background:#13201d;color:#fff;position:sticky;top:0;z-index:20}
+.bar .wrap{display:flex;gap:12px;align-items:center;min-height:60px;flex-wrap:wrap;padding-block:8px}
+.logo{font-weight:700;font-size:20px;color:#fff;text-decoration:none;display:flex;gap:8px;align-items:center}
+.logo i{width:14px;height:14px;border-radius:3px;background:var(--sun);display:inline-block}
+.crumb{color:#cfd8d4;font-size:15px}
+.homebtn{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;background:var(--sun);color:#13201d;font-weight:700;text-decoration:none;font-size:14px}.homebtn[hidden]{display:none}.homebtn:hover{filter:brightness(1.05)}
+.find{position:relative;margin-left:auto;width:min(420px,100%)}
+.find input{width:100%;min-height:44px;border-radius:10px;border:1px solid #ffffff40;background:#ffffff14;color:#fff;padding:0 14px;font-size:16px}
+.find input::placeholder{color:#c3cdc9}
+.hits{position:absolute;top:48px;left:0;right:0;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px #0004;max-height:60vh;overflow:auto;display:none}
+.hits button{display:flex;justify-content:space-between;gap:10px;width:100%;text-align:left;border:0;background:none;color:inherit;padding:10px 14px;min-height:44px;cursor:pointer;border-bottom:1px solid var(--line)}
+.hits button:hover,.hits button:focus{background:light-dark(#eef3f0,#22313a)}
+.hits small{color:var(--mut)}
+.live{font-size:12px;font-weight:700;background:var(--sun);color:#13201d;border-radius:999px;padding:1px 8px}
+.soon{font-size:12px;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:0 8px}
+</style>
+<div class="bar"><div class="wrap">
+ <a class="logo" href="#"><i></i>Grid Atlas</a><span class="crumb" id="crumb">United States</span>
+ <a class="homebtn" id="homebtn" href="#" hidden>&larr; US map</a>
+ <div class="find"><input id="q" type="search" placeholder="Search 2,949 utilities or a state" autocomplete="off" aria-label="Search utilities"><div class="hits" id="hits" role="listbox"></div></div>
+</div></div>
+
+<!-- ================= HOME ================= -->
+<style>
+.home{background:light-dark(#eaf0ec,#0f191b)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:16px;align-items:start}
+@media(max-width:900px){.hgrid{grid-template-columns:minmax(0,1fr)}}
+#us{width:100%;height:auto;display:block}
+#us path{stroke:light-dark(#fff,#10181a);stroke-width:1;cursor:pointer;transition:fill .15s}
+#us path:hover,#us path:focus{fill:light-dark(#9fc7b8,#2f5a4d)}
+#us path.sel{fill:var(--sce)!important}
+.ulist{max-height:560px;overflow:auto}
+.ulist button{display:grid;grid-template-columns:1fr auto;gap:2px 10px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;color:inherit;padding:10px 4px;min-height:44px;cursor:pointer}
+.ulist button:hover{background:light-dark(#f2f6f4,#1f2c33)}
+.ulist small{color:var(--mut);grid-column:1/-1}
+</style>
+<main id="home" class="home" hidden>
+ <section><div class="wrap">
+  <h1 style="font-size:clamp(30px,4.5vw,46px)">Pick a state, then a utility</h1>
+  <a class="natlink" href="#national">National view: constrained grid and large data center sites →</a>
+  <p class="lead">Grid Atlas maps service territories, interties, load and data center demand for U.S. electric utilities from public data. Every utility opens an automated page built from public data. Hand-checked reviews add interties, data center requests and firming; they go state by state, ordered by data center pressure rather than a fixed list.</p>
+  <div class="hgrid">
+   <div class="card" style="padding:10px"><svg id="us" viewBox="0 0 960 600" role="img" aria-label="Map of U.S. states"></svg>
+    <div class="note" style="margin:4px 8px"><span class="chip" style="background:#e0b84b"></span>Has a reviewed utility &nbsp; <span class="chip" style="background:#2f7d68"></span>Automated pages; darker = more utilities</div></div>
+   <div class="card"><h3 id="stTitle">California</h3><p class="note" id="stNote" style="margin-top:0"></p><div class="ulist" id="ulist"></div></div>
+  </div>
+ </div></section>
+</main>
+
+
+<!-- ================= NATIONAL ================= -->
+<style>
+.nat .ngrid{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);gap:16px;align-items:start}
+@media(max-width:900px){.nat .ngrid{grid-template-columns:minmax(0,1fr)}}
+#natmap{width:100%;height:auto;display:block}
+#natmap .ar{stroke:light-dark(#fff,#10181a);stroke-width:.6}
+#natmap .stl{fill:none;stroke:light-dark(#555,#9aa);stroke-width:.5;pointer-events:none}
+#natmap circle{cursor:pointer}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{border:0;background:var(--panel);color:var(--ink);padding:8px 14px;min-height:40px;cursor:pointer}
+.seg button[aria-pressed=true]{background:#13201d;color:#fff}
+.lg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;margin-top:8px}
+.vint{font-size:13px;color:var(--mut);border-top:1px solid var(--line);margin-top:10px;padding-top:8px}
+.vint b{color:var(--ink)}
+.amber{background:#f0a04b33;border:1px solid #f0a04b;border-radius:999px;padding:0 7px;font-size:12px;color:var(--ink)}
+.natlink{display:inline-flex;gap:8px;align-items:center;margin-top:10px;font-weight:600}
+</style>
+<main id="nat" class="nat" hidden>
+ <section><div class="wrap">
+  <h1 style="font-size:clamp(28px,4vw,42px)">Where big data center loads meet a tight grid</h1>
+  <p class="lead">Shading shows how tight each region's power supply is over 2026–2030. Dots are announced data center campuses and dedicated power plants of 500 MW or more. Dark dots have documented gas (or coal-to-gas) supply; open dots have none on record.</p>
+  <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:10px">
+   <span class="seg" role="group" aria-label="Color regions by"><button id="nm-risk" aria-pressed="true">NERC risk rating</button><button id="nm-score" aria-pressed="false">Grid Atlas pressure score</button></span>
+   <label style="display:flex;gap:6px;align-items:center;font-size:15px"><input type="checkbox" id="nm-fos"> Documented fossil supply only</label>
+  </div>
+  <div class="ngrid">
+   <div class="card" style="padding:10px"><svg id="natmap" viewBox="0 0 960 600" role="img" aria-label="U.S. map of grid reliability risk and large data center sites"></svg>
+    <div class="lg" id="nm-legend"></div>
+    <div class="vint" id="nm-vint"></div></div>
+   <div class="card"><h3>Regions</h3><p class="note" style="margin-top:0">Pressure score = announced MW on this map ÷ the region's 2025 peak demand. It's a gauge of pressure, not grid draw: many sites are off-grid gas plants.</p>
+    <div class="scroll"><table class="stack" id="nm-areas"></table></div></div>
+  </div>
+  <div class="card" style="margin-top:16px"><h3>Sites</h3><p class="note" style="margin-top:0" id="nm-count"></p>
+   <div class="scroll" style="max-height:520px;overflow:auto"><table class="stack" id="nm-sites"></table></div>
+   <p class="note">Sites are placed at county centers. MW is campus capacity where stated, otherwise the dedicated plant's capacity. Not exhaustive: Northern Virginia and other clusters of smaller campuses are not shown. Region boundaries are approximated from utility service territories grouped by balancing authority.</p>
+   <p class="note" id="nm-src"></p></div>
+ </div></section>
+</main>
+
+<!-- ================= SCE ================= -->
+<style>
+header.u{background:var(--sce);color:#fff}
+header.u .wrap{padding-top:18px;padding-bottom:18px}
+header.u h1{font-size:clamp(28px,4vw,42px)}
+header.u .sub{opacity:.88;font-size:15px;margin-top:4px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:2px;margin-top:16px;background:#ffffff22;border-radius:10px;overflow:hidden}
+.kpis div{background:#00483a;padding:10px 14px}
+.kpis b{display:block;font-size:26px;line-height:1.1}
+.kpis span{font-size:13px;opacity:.85}
+.mapgrid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:16px;align-items:start}
+@media(max-width:900px){.mapgrid{grid-template-columns:minmax(0,1fr)}}
+.mapbox{position:relative;background:var(--sea);border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+#map{display:block;width:100%;height:auto;touch-action:none;cursor:grab;user-select:none}
+#map:active{cursor:grabbing}
+.tools{position:absolute;top:10px;left:10px;display:flex;flex-direction:column;gap:6px}
+.tools button{width:40px;height:40px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-size:20px;cursor:pointer}
+.zlab{position:absolute;bottom:8px;left:10px;font-size:12px;background:#fffd;color:#333;border-radius:6px;padding:2px 8px}
+.layers{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}
+.layers label{display:flex;gap:6px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:6px 12px;min-height:40px;cursor:pointer;font-size:15px}
+.layers input{width:18px;height:18px;accent-color:var(--sce)}
+.side .tag{display:inline-block;font-size:13px;padding:2px 8px;border-radius:999px;background:light-dark(#e6f1ed,#1f3a33);color:light-dark(#00483a,#9fe0cb);margin:0 6px 6px 0}
+.side dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:10px 0 0;font-size:15px}
+.side dt{color:var(--mut)}.side dd{margin:0}
+.legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:4px 12px;font-size:14px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+#tip{position:fixed;z-index:50;pointer-events:none;background:#13201d;color:#fff;border-radius:8px;padding:8px 12px;font-size:14px;max-width:300px;box-shadow:0 6px 20px #0005;display:none;line-height:1.35}
+#tip b{display:block;font-size:15px}
+#tip span{display:block;color:#cfe3dc}
+svg text{font-family:"Source Sans 3",system-ui,sans-serif}
+</style>
+<div id="tip" role="tooltip"></div>
+<main id="sce" hidden>
+<header class="u"><div class="wrap">
+ <h1>Southern California Edison: grid capacity and siting</h1>
+ <div class="sub">CAISO balancing area · independent analysis from public data, not affiliated with SCE</div>
+ <div class="kpis">
+  <div><b>~15 M</b><span>people served</span></div>
+  <div><b>5.30 M</b><span>customer accounts, incl. delivery-only (EIA-861, 2024)</span></div>
+  <div><b>22.2 GW</b><span>2025 planning-area peak, Aug 22 (EIA-930)</span></div>
+  <div><b>80.4 TWh</b><span>2024 sales incl. delivery-only</span></div>
+  <div><b>~4.8 GW</b><span>dated data center requests, 22% of peak</span></div>
+  <div><b>12.25 GW</b><span>Path 46 import rating from the east</span></div>
+ </div>
+</div></header>
+
+<section><div class="wrap">
+ <h2>Four other balancing authorities border SCE; most imports arrive over Paths 46 and 26</h2>
+ <p class="lead">Hover over anything for details; click to pin it in the side panel. Zoom in to bring in U.S. and state highways and every city over 10,000 people.</p>
+ <div class="mapgrid">
+  <div>
+   <div class="mapbox">
+    <svg id="map" role="img" aria-label="Map of Southern California Edison's service territory with neighboring utilities, highways, cities and interties"></svg>
+    <div class="tools"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zre" aria-label="Reset view" style="font-size:15px">⟲</button></div>
+    <div class="zlab" id="zlab"></div>
+   </div>
+   <div class="layers" id="layers"></div>
+  </div>
+  <aside class="card side" aria-live="polite">
+   <div id="detail"></div>
+   <div class="legend" id="legend"></div>
+   <p class="note">Boundaries: HIFLD retail service territories (ORNL, via PNNL), approximate. Highways: Natural Earth. Cities: 2020 Census (TIGERweb). Substations and intertie routes are schematic. Colors are brand-inspired; no logos reproduced.</p>
+  </aside>
+ </div>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
+.chart{width:100%;display:block}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--mut);margin-top:6px}
+.key b{display:inline-block;width:18px;height:3px;border-radius:2px;vertical-align:4px;margin-right:6px}
+.hbar{display:flex;height:44px;border-radius:8px;overflow:hidden;margin:10px 0}
+.hbar div{display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:15px;white-space:nowrap;overflow:hidden}
+.rows{display:grid;gap:10px;margin-top:8px}
+.rows .r{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr) auto;gap:10px;align-items:center;font-size:15px}
+.rows .t{height:22px;background:light-dark(#eef1ee,#22313a);border-radius:5px;overflow:hidden}
+.rows .t i{display:block;height:100%;border-radius:5px}
+.rows .v{font-variant-numeric:tabular-nums;font-weight:600}
+</style>
+<section style="background:light-dark(#eef3f0,#121d20)"><div class="wrap">
+ <h2>Load peaks on late-summer evenings: 22,157 MW in the hour ending 6 pm, Aug 22, 2025</h2>
+ <p class="lead">SCE planning area, hourly, 2025 (EIA-930 subregion data). The area includes community choice and city utility loads inside SCE's grid, so it runs higher than SCE's own retail sales.</p>
+ <div class="two">
+  <div class="card"><h3>Typical day by season (MW)</h3><svg class="chart" id="seas" height="280" aria-label="Average hourly load by season"></svg>
+   <div class="key" id="skey"></div></div>
+  <div class="card"><h3>Monthly peak (MW)</h3><svg class="chart" id="mpk" height="280" aria-label="Monthly peak load"></svg>
+   <p class="note" id="mnote2"></p></div>
+ </div>
+ <div class="two" style="margin-top:16px">
+  <div class="card"><h3>Who uses the power: 2024 sales by customer class</h3>
+   <div class="hbar" id="sector"></div>
+   <div class="scroll"><table class="stack" id="sect"><thead><tr><th>Class</th><th class="n">Sales (TWh)</th><th class="n">Share</th><th class="n">Customers</th></tr></thead><tbody></tbody></table></div>
+   <p class="note">EIA-861, 2024: SCE bundled plus delivery-only (community choice) customers. Classes follow utility rate schedules, so some large industrial users may be billed as commercial.</p></div>
+  <div class="card"><h3>Data center requests vs. peak</h3>
+   <div class="rows" id="dc"></div>
+   <p class="note">SCE filing to the California Energy Commission for the 2024 IEPR, reported by New Project Media (Mar 17, 2026). No transmission-connected data centers were operating; SCE said all but one operating data center in its area was under 10 MW. Contracted (signed) load is not disclosed.</p></div>
+ </div>
+</div></section>
+
+<style>
+.calc{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:16px}
+@media(max-width:800px){.calc{grid-template-columns:minmax(0,1fr)}}
+.form{display:grid;gap:12px}
+.form label{display:grid;gap:4px;font-size:15px}
+.form .row{display:flex;gap:8px;align-items:center}
+.form input[type=range]{flex:1;accent-color:var(--sce);height:32px}
+.form input[type=number],.form select{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font-size:16px;min-height:44px}
+.form .row input[type=number]{width:96px;flex:none}
+.btn{min-height:44px;border-radius:8px;border:0;background:var(--sce);color:#fff;font-weight:700;cursor:pointer;padding:0 14px}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line);font-weight:600}
+.out{display:grid;gap:12px}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.res div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px}
+.res b{display:block;font-size:28px;line-height:1.1;color:var(--acc)}
+.res span{font-size:14px;color:var(--mut)}
+.months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;align-items:end;height:120px;margin-top:8px}
+.months div{display:flex;flex-direction:column;justify-content:flex-end;height:100%;font-size:12px;text-align:center;color:var(--mut)}
+.months i{display:block;background:var(--sce);border-radius:3px 3px 0 0;margin-bottom:3px}
+.months i.short{background:#c8371e}
+</style>
+<section><div class="wrap">
+ <h2>Firming a data center with solar, wind and batteries</h2>
+ <p class="lead">Set a flat 24/7 load and a renewable mix. The battery is sized to carry the night on the design day, then tested against every month. A screening estimate on average-day profiles, not an interconnection study.</p>
+ <div class="calc">
+  <form class="form card" id="f">
+   <label>Data center load (MW, flat)<div class="row"><input type="range" id="L" min="20" max="1500" step="10" value="300"><input type="number" id="Ln" min="1" max="5000" value="300" aria-label="Load in MW"></div></label>
+   <label>Solar, single-axis tracking (MWac)<div class="row"><input type="range" id="S" min="0" max="5000" step="10" value="1100"><input type="number" id="Sn" min="0" max="20000" value="1100" aria-label="Solar in MW"></div></label>
+   <label>Wind (MW)<div class="row"><input type="range" id="Wd" min="0" max="3000" step="10" value="0"><input type="number" id="Wn" min="0" max="20000" value="0" aria-label="Wind in MW"></div></label>
+   <label>Solar resource<select id="site"><option value="barstow">Mojave / Barstow (GHI ≈ 5.7)</option><option value="blythe">Blythe / Desert Center (GHI ≈ 5.8)</option><option value="antelope">Antelope Valley (GHI ≈ 5.6)</option></select></label>
+   <label>Wind resource<select id="wsite"><option value="teh">Tehachapi (CF ≈ 23.5%)</option><option value="sgp">San Gorgonio Pass (CF ≈ 28%)</option></select></label>
+   <label>Design day for battery sizing<select id="design"><option value="0">Annual-average day</option></select></label>
+   <label>Battery round-trip efficiency (%)<input type="number" id="rte" min="60" max="98" value="87"></label>
+   <div class="row" style="flex-wrap:wrap"><button type="button" class="btn" id="auto">Size solar for the design day</button><button type="button" class="btn alt" id="reset">Reset</button></div>
+  </form>
+  <div class="out">
+   <div class="res" id="res"></div>
+   <div class="card"><h3 id="dayt">Design day</h3><svg class="chart" id="day" height="240" aria-label="Hourly load, generation and battery on the design day"></svg>
+    <div class="key"><span><span class="chip" style="background:var(--sun)"></span>Solar</span><span><span class="chip" style="background:#3aa0c8"></span>Wind</span><span><span class="chip" style="background:#6a4fb3"></span>Battery discharge</span><span><span class="chip" style="background:#c8371e"></span>Unserved (grid/backup)</span><span>— Load</span></div></div>
+   <div class="card"><h3>Share of load served by month</h3><div class="months" id="months"></div><p class="note" id="mnote"></p></div>
+  </div>
+ </div>
+ <p class="note">Solar = monthly GHI × 1.25 tracking gain × 0.84 performance ratio × 1.3 DC/AC, clipped at inverter rating. Wind = capacity factor × seasonal × evening-peaking shape. Land: ~6 acres/MWac solar, ~1 acre/MW direct wind, ~1 acre per 40 MWh battery.</p>
+</div></section>
+
+<section style="background:light-dark(#eef3f0,#121d20)"><div class="wrap">
+ <h2>Interties: where power enters and leaves SCE</h2>
+ <p class="lead">WECC 2026 Path Rating Catalog. A rating is a total transfer limit, not spare capacity; flows and hours near the limit come next.</p>
+ <div class="scroll"><table class="stack" id="ties"><thead><tr><th>Path</th><th>Connects</th><th>Neighbor / BA</th><th>Voltage</th><th>Rating</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section><div class="wrap">
+ <h2>Neighbors and embedded utilities</h2>
+ <p class="lead">HIFLD/EIA attributes, 2020 data year. Several cities inside SCE's footprint run their own utilities.</p>
+ <div class="scroll"><table class="stack" id="nbr"><thead><tr><th>Utility</th><th>Balancing authority</th><th class="n">Customers</th><th class="n">Summer peak (MW)</th><th class="n">Retail sales (TWh)</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section style="background:light-dark(#eef3f0,#121d20)"><div class="wrap">
+ <h2>Data sources</h2>
+ <div class="scroll"><table class="stack" id="src"><thead><tr><th>Layer</th><th>Source</th><th>Use here</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+</main>
+
+
+<style>
+header.g{background:#1d3a35;color:#fff}
+header.g .wrap{padding-top:18px;padding-bottom:18px}
+header.g h1{font-size:clamp(26px,3.6vw,40px)}
+header.g .sub{opacity:.88;font-size:15px;margin-top:4px}
+.auto{display:inline-block;background:var(--sun);color:#13201d;font-weight:700;font-size:12px;border-radius:999px;padding:1px 9px;margin-left:6px;vertical-align:2px}
+.soonbox{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.soonbox div{border:1px dashed var(--line);border-radius:10px;padding:12px;color:var(--mut);font-size:15px}
+.soonbox b{display:block;color:var(--ink)}
+</style>
+<main id="gen" hidden>
+<header class="g"><div class="wrap">
+ <h1 id="gTitle">Utility</h1>
+ <div class="sub" id="gSub"></div>
+ <div class="kpis" id="gK"></div>
+</div></header>
+<section><div class="wrap">
+ <h2 id="gMapH">Service territory and neighbors</h2>
+ <p class="lead">Hover for details; click to pin. Zoom in for state highways and smaller cities. Boundaries are approximate (HIFLD).</p>
+ <div class="mapgrid">
+  <div><div class="mapbox"><svg id="gmap" role="img" aria-label="Utility territory map"></svg>
+   <div class="tools"><button id="gzin" aria-label="Zoom in">+</button><button id="gzout" aria-label="Zoom out">−</button><button id="gzre" aria-label="Reset view" style="font-size:15px">⟲</button></div><div class="zlab" id="gzlab"></div></div></div>
+  <aside class="card side" aria-live="polite"><div id="gDetail"></div><div class="legend" id="gLegend"></div></aside>
+ </div>
+</div></section>
+<section style="background:light-dark(#eef3f0,#121d20)"><div class="wrap">
+ <h2 id="gLoadH">Load shape</h2><p class="lead" id="gLoadL"></p>
+ <div class="two" id="gLoadBox">
+  <div class="card"><h3>Typical day by season (MW)</h3><svg class="chart" id="gseas" height="280"></svg><div class="key" id="gskey"></div></div>
+  <div class="card"><h3>Monthly peak (MW)</h3><svg class="chart" id="gmpk" height="280"></svg><p class="note" id="gmnote"></p></div>
+ </div>
+ <div class="two" style="margin-top:16px">
+  <div class="card"><h3>Who uses the power: 2024 sales by customer class</h3><div class="hbar" id="gsector"></div>
+   <div class="scroll"><table class="stack" id="gsect"><thead><tr><th>Class</th><th class="n">Sales (TWh)</th><th class="n">Share</th><th class="n">Customers</th></tr></thead><tbody></tbody></table></div>
+   <p class="note">EIA-861, 2024: bundled plus delivery-only customers. Classes follow utility rate schedules.</p></div>
+  <div class="card" id="gSoon"><h3>Coming in the reviewed version</h3><div class="soonbox">
+   <div><b>Interties</b>Lines to neighbors with WECC/RTO ratings and flows</div><div><b>Data center requests</b>Requested and contracted GW, with sources and dates</div><div><b>Solar and wind</b>NREL resource and the firming calculator</div><div><b>Substations</b>Major substations and voltage</div></div></div>
+ </div>
+</div></section>
+<section id="gRev" hidden><div class="wrap">
+ <style>
+ .rvhead{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.rvbadge{background:#e0b84b;color:#13201d;font-weight:700;font-size:12px;border-radius:999px;padding:2px 10px}
+ .rvgrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px;margin-top:12px}@media(max-width:900px){.rvgrid{grid-template-columns:minmax(0,1fr)}}
+ .rvk{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:8px 0}.rvk div{background:light-dark(#f4f6f3,#1f2c33);border-radius:10px;padding:10px}.rvk b{display:block;font-size:22px}.rvk span{font-size:13px;color:var(--mut)}
+ .rvm{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;align-items:end;height:120px;font-size:11px;text-align:center;color:var(--mut)}.rvm>div{height:100%;display:flex;flex-direction:column;justify-content:flex-end}.rvm i{display:block;background:var(--sce);border-radius:3px 3px 0 0;margin-bottom:3px}.rvm i.short{background:#c8371e}
+ .rvf label{display:block;font-size:14px;margin-bottom:8px}.rvf input{width:100%;min-height:36px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);padding:0 8px}
+ </style>
+ <div class="rvhead"><h2 style="margin:0">Reviewed: data center demand and firming</h2><span class="rvbadge" id="rvDate"></span></div>
+ <p class="lead" id="rvLead"></p>
+ <div class="rvgrid">
+  <div class="card"><h3>Data center demand</h3><div class="scroll"><table class="stack" id="rvDC"><thead><tr><th>Measure</th><th>Value</th><th>As of</th><th>Source</th></tr></thead><tbody></tbody></table></div>
+   <h3 style="margin-top:14px">Rules and markets</h3><ul id="rvPol" style="margin:0;padding-left:18px"></ul></div>
+  <div class="card"><h3>Grid risk and neighbors</h3><p id="rvNerc" style="margin:0 0 8px"></p><div class="scroll"><table class="stack" id="rvNb"><thead><tr><th>Neighbor</th><th>Region</th><th>Why it matters</th></tr></thead><tbody></tbody></table></div>
+   <p class="note">Intertie ratings for this utility are not yet sourced; neighbors are listed for context.</p><ul id="rvNotes" class="note" style="padding-left:18px"></ul></div>
+ </div>
+ <div class="card" style="margin-top:16px"><h3>Firming a flat data center load with solar, wind and batteries</h3>
+  <div class="rvgrid" style="margin-top:0">
+   <form class="rvf" id="rvF" onsubmit="return false">
+    <label>Data center load (MW, flat)<input type="number" id="rvL" min="1" value="1000"></label>
+    <label>Solar, single-axis tracking (MWac)<input type="number" id="rvS" min="0" value="0"></label>
+    <label id="rvWl">Wind (MW)<input type="number" id="rvW" min="0" value="0"></label>
+    <label>Battery round-trip efficiency (%)<input type="number" id="rvR" min="60" max="98" value="87"></label>
+    <button type="button" class="btn" id="rvAuto">Size solar for the average day</button>
+   </form>
+   <div><div class="rvk" id="rvRes"></div><div class="rvm" id="rvMon"></div><p class="note" id="rvMnote"></p></div>
+  </div>
+  <p class="note" id="rvGhi"></p>
+ </div>
+ <p class="note" id="rvVint"></p>
+</div></section>
+<section><div class="wrap">
+ <h2>Other utilities on this map</h2>
+ <div class="scroll"><table class="stack" id="gnbr"><thead><tr><th>Utility</th><th>Type</th><th>Control area</th><th class="n">Customers</th><th class="n">Sales (TWh)</th></tr></thead><tbody></tbody></table></div>
+ <p class="note" id="gNote"></p>
+</div></section>
+</main>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>Math.round(n).toLocaleString('en-US');
+const NS='http://www.w3.org/2000/svg';
+const el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e};
+const get=u=>fetch(u).then(r=>{if(!r.ok)throw Error(u);return r.json()});
+const tip=$('#tip');
+const showTip=(e,h)=>{tip.innerHTML=h;tip.style.display='block';const w=tip.offsetWidth,hh=tip.offsetHeight;let x=e.clientX+14,y=e.clientY+14;if(x+w>innerWidth-8)x=e.clientX-w-14;if(y+hh>innerHeight-8)y=e.clientY-hh-14;tip.style.left=x+'px';tip.style.top=y+'px'};
+const hideTip=()=>{tip.style.display='none'};
+const hover=(node,html)=>{node.addEventListener('pointermove',e=>{if(e.pointerType==='mouse')showTip(e,html())});node.addEventListener('pointerleave',hideTip)};
+
+const LIVE={'17609':'sce'};
+let REVIEWED=['CA'],RVU={};
+const ABBR={Alabama:'AL',Alaska:'AK',Arizona:'AZ',Arkansas:'AR',California:'CA',Colorado:'CO',Connecticut:'CT',Delaware:'DE','District of Columbia':'DC',Florida:'FL',Georgia:'GA',Hawaii:'HI',Idaho:'ID',Illinois:'IL',Indiana:'IN',Iowa:'IA',Kansas:'KS',Kentucky:'KY',Louisiana:'LA',Maine:'ME',Maryland:'MD',Massachusetts:'MA',Michigan:'MI',Minnesota:'MN',Mississippi:'MS',Missouri:'MO',Montana:'MT',Nebraska:'NE',Nevada:'NV','New Hampshire':'NH','New Jersey':'NJ','New Mexico':'NM','New York':'NY','North Carolina':'NC','North Dakota':'ND',Ohio:'OH',Oklahoma:'OK',Oregon:'OR',Pennsylvania:'PA','Rhode Island':'RI','South Carolina':'SC','South Dakota':'SD',Tennessee:'TN',Texas:'TX',Utah:'UT',Vermont:'VT',Virginia:'VA',Washington:'WA','West Virginia':'WV',Wisconsin:'WI',Wyoming:'WY'};
+const ALIAS={pepco:'potomac electric',bge:'baltimore gas',comed:'commonwealth edison','con ed':'consolidated edison',coned:'consolidated edison',conedison:'consolidated edison',dominion:'virginia electric','dominion energy':'virginia electric',fpl:'florida power & light',pge:'pacific gas','pg&e':'pacific gas',sdge:'san diego gas','sdg&e':'san diego gas',sce:'southern california edison',edison:'edison',ladwp:'los angeles department',aps:'arizona public service',srp:'salt river',tep:'tucson electric','nv energy':'nevada power',pseg:'public service elec','pse&g':'public service elec',xcel:'northern states power',smud:'sacramento municipal',lipa:'long island',tva:'tennessee valley',aep:'appalachian power',pge_or:'portland general',pse:'puget sound',jcp:'jersey central',peco:'peco',ppl:'ppl electric',duquesne:'duquesne',entergy:'entergy',duke:'duke energy',ameren:'ameren',evergy:'evergy',oncor:'oncor',centerpoint:'centerpoint'};
+const NAME=Object.fromEntries(Object.entries(ABBR).map(([k,v])=>[v,k]));
+const tidy=s=>String(s).toLowerCase().replace(/\b\w/g,c=>c.toUpperCase()).replace(/ - \((\w\w)\)$/i,'').replace(/\bCo\b\.?$/,'Co.').replace(/\bInc\b/,'Inc.').replace(/&Amp;/g,'&').replace(/\b(Pg&e|Sdg&e)\b/gi,m=>m.toUpperCase());
+let U=[];
+
+// ---------- search ----------
+const hits=$('#hits');
+function renderHits(){
+ const q0=$('#q').value.trim().toLowerCase();if(q0.length<2){hits.style.display='none';return}
+ const q=ALIAS[q0]||q0;
+ const st=Object.entries(ABBR).filter(([n,a])=>n.toLowerCase().startsWith(q)||a.toLowerCase()===q).slice(0,3);
+ const us=U.filter(r=>r[1].toLowerCase().includes(q)).sort((a,b)=>(b[6]||0)-(a[6]||0)).slice(0,12);
+ hits.innerHTML=st.map(([n,a])=>`<button data-st="${a}"><span>${esc(n)}</span><small>state</small></button>`).join('')+us.map(r=>`<button data-u="${esc(r[0])}" data-st="${esc(r[2])}"><span>${esc(tidy(r[1]))} <small>${esc((r[8]||[r[2]]).join(', '))}</small></span>${LIVE[r[0]]?'<span class="live">Live</span>':PACKS.has(r[2])?'<span class="live" style="background:#cfe7dd">Open · auto</span>':'<span class="soon">Coming</span>'}</button>`).join('')||'<div style="padding:12px">No match</div>';
+ hits.style.display='block';
+}
+$('#q').addEventListener('input',renderHits);$('#q').addEventListener('focus',renderHits);
+document.addEventListener('click',e=>{if(!e.target.closest('.find'))hits.style.display='none'});
+hits.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;hits.style.display='none';$('#q').value='';
+ if(b.dataset.u){const r=U.find(x=>x[0]===b.dataset.u);if(r&&openable(r,r[2])){location.hash=hrefFor(r,r[2]);return}}
+ location.hash='';pickState(b.dataset.st,b.dataset.u)});
+
+// ---------- home ----------
+let usDrawn=false,curSt='CA';
+function drawUS(S){
+ const svg=$('#us');const cnt={};for(const r of U)for(const a of r[8]||[r[2]])cnt[a]=(cnt[a]||0)+1;const mx=Math.max(...Object.values(cnt));
+ for(const s of S){const a=ABBR[s.n];if(!a)continue;const n=cnt[a]||0;
+  const base=REVIEWED.includes(a)?'#e0b84b':`color-mix(in srgb, #2f7d68 ${Math.round(18+62*Math.sqrt(n/mx))}%, light-dark(#f4f2ec,#22313a))`;
+  const p=el('path',{d:s.d,fill:base,tabindex:0,role:'button','aria-label':s.n,'data-st':a},svg);
+  hover(p,()=>`<b>${esc(s.n)}</b><span>${n} utilities, all with automated pages${REVIEWED.includes(a)?' · '+(a==='CA'?'SCE':'main utility')+' reviewed':''}</span>`);
+  p.addEventListener('click',()=>pickState(a));p.addEventListener('keydown',e=>{if(e.key==='Enter')pickState(a)});
+ }
+ usDrawn=true;
+}
+function pickState(a,hl){
+ curSt=a;for(const p of document.querySelectorAll('#us path'))p.classList.toggle('sel',p.dataset.st===a);
+ const home=r=>r[2]===a||(r[2]==='DC'&&a!=='DC');const list=U.filter(r=>(r[8]||[r[2]]).includes(a)).sort((x,y)=>(home(y)-home(x))||((y[6]||0)-(x[6]||0)));
+ $('#stTitle').textContent=NAME[a]||a;
+ $('#stNote').textContent=`${list.length} utilities serve part of ${esc(NAME[a]||a)} (HIFLD territory data): those based in the state first, largest first. ${a==='CA'?'Southern California Edison has the full reviewed page; the rest are automated.':REVIEWED.includes(a)?'The main utility (gold badge) has reviewed data; the rest are automated.':PACKS.has(a)?'All automated, not yet reviewed.':'Coming soon.'}`;
+ $('#ulist').innerHTML=list.map(r=>`<button data-u="${esc(r[0])}" ${r[0]===hl?'style="outline:2px solid var(--sun)"':''}><span><b>${esc(tidy(r[1]))}</b></span>${LIVE[r[0]]?'<span class="live">Open</span>':RVU[r[0]]?'<span class="live" style="background:#e0b84b">Open · reviewed</span>':PACKS.has(a)?'<span class="live" style="background:#cfe7dd">Open · auto</span>':'<span class="soon">Coming</span>'}<small>${esc(tidy(r[4]||''))} · ${r[6]?fmt(r[6])+' customers':'customers n/a'}${r[7]?' · peak '+fmt(r[7])+' MW':''}${!home(r)?' · based mainly in '+esc(r[2]):(r[8]||[]).length>1?' · also '+esc(r[8].filter(x=>x!==a).join(', ')):''}</small></button>`).join('');
+ if(hl){const b=$(`#ulist [data-u="${CSS.escape(hl)}"]`);b&&b.scrollIntoView({block:'center'})}
+}
+$('#ulist').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const r=U.find(x=>x[0]===b.dataset.u);if(r&&openable(r,curSt))location.hash=hrefFor(r,curSt)});
+
+// ---------- routing ----------
+let sceReady=false,natReady=false,PACKS=new Set(),genKey='';
+async function route(){
+ hideTip();
+ const h=location.hash,gm=h.match(/^#([a-z]{2})-([A-Za-z0-9]+)$/);
+ const v=h==='#sce'?'sce':h==='#national'?'nat':gm?'gen':'home';
+ $('#home').hidden=v!=='home';$('#sce').hidden=v!=='sce';$('#gen').hidden=v!=='gen';$('#nat').hidden=v!=='nat';$('#homebtn').hidden=v==='home';
+ $('#crumb').textContent=v==='sce'?'California › Southern California Edison':v==='gen'?'':v==='nat'?'United States › Grid pressure and data centers':'United States';
+ document.title=v==='sce'?'Grid Atlas: Southern California Edison':'Grid Atlas';
+ if(v==='home'&&!usDrawn){drawUS(await get('data/us_states.json'));pickState(curSt)}
+ if(v==='sce'&&!sceReady){sceReady=true;await buildSCE()}
+ if(v==='nat'&&!natReady){natReady=true;await buildNat()}
+ if(v==='gen'&&genKey!==h){genKey=h;await buildGen(gm[1].toUpperCase(),gm[2])}
+ scrollTo(0,0);
+}
+const openable=(r,st)=>LIVE[r[0]]||PACKS.has(st);
+const hrefFor=(r,st)=>LIVE[r[0]]?'#'+LIVE[r[0]]:'#'+st.toLowerCase()+'-'+r[0];
+addEventListener('hashchange',route);
+Promise.all([get('data/utilities.json'),get('data/packs/index.json').catch(()=>[]),get('data/reviews/index.json').catch(()=>null)]).then(([d,pk,ri])=>{U=d;PACKS=new Set(pk);if(ri){REVIEWED=[...new Set(['CA',...ri.states])];for(const st in ri.utilities)for(const id of ri.utilities[st])RVU[id]=1}$('#q').placeholder=`Search ${fmt(U.length)} utilities or a state`;route()}).catch(()=>{route()});
+
+
+// ======================= NATIONAL VIEW =======================
+async function buildNat(){
+ const D=await get('data/natmap.json');
+ const Rd=Math.PI/180,p1=29.5*Rd,p2=45.5*Rd,p0=37.5*Rd,l0=-96*Rd,n=(Math.sin(p1)+Math.sin(p2))/2,C=Math.cos(p1)**2+2*n*Math.sin(p1),r0=Math.sqrt(C-2*n*Math.sin(p0))/n;
+ const A=(lo,la)=>{const r=Math.sqrt(C-2*n*Math.sin(la*Rd))/n,t=n*(lo*Rd-l0);return[r*Math.sin(t),r0-r*Math.cos(t)]};
+ let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;for(const rg of D.states)for(const[lo,la]of rg){const[x,y]=A(lo,la);x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y)}
+ const W=960,H=600,pad=12,k=Math.min((W-2*pad)/(x1-x0),(H-2*pad)/(y1-y0)),ox=(W-k*(x1-x0))/2,oy=(H-k*(y1-y0))/2;
+ const P=(lo,la)=>{const[x,y]=A(lo,la);return[ox+(x-x0)*k,H-oy-(y-y0)*k]};
+ const path=rg=>'M'+rg.map(([lo,la])=>P(lo,la).map(v=>v.toFixed(1)).join(',')).join('L')+'Z';
+ const svg=$('#natmap');svg.innerHTML='';
+ const RC={High:'#d1495b',Elevated:'#f0a04b',Normal:'light-dark(#cfd8dc,#3a4a50)'};
+ const sc=v=>v==null?'light-dark(#e6e6e6,#2a3439)':`color-mix(in srgb, #7a1f2b ${Math.round(12+80*Math.min(1,Math.sqrt(v/0.65)))}%, light-dark(#f4f2ec,#22313a))`;
+ const nice=a=>a.replace('WECC-','').replace('NPCC-','').replace('SERC-','SERC ');
+ const areas=Object.entries(D.areas).map(([a,v])=>{let bb=0;for(const rg of v.rings){let mx=-1e9,mn=1e9,my=-1e9,mny=1e9;for(const[x,y]of rg){mx=Math.max(mx,x);mn=Math.min(mn,x);my=Math.max(my,y);mny=Math.min(mny,y)}bb+=(mx-mn)*(my-mny)}return[a,v,bb]}).sort((p,q)=>q[2]-p[2]);
+ const gA=el('g',{},svg),aNodes=[];
+ for(const[a,v]of areas){const p=el('path',{d:v.rings.map(path).join(''),class:'ar','fill-rule':'nonzero'},gA);p.dataset.a=a;aNodes.push([p,v]);
+  hover(p,()=>`<b>${esc(nice(a))}</b><span>NERC risk: ${v.risk}${v.when?' ('+v.when+')':''}</span><span>2025 peak: ${v.peak_mw?fmt(v.peak_mw)+' MW':'n/a'}</span><span>Sites on map: ${v.sites}, ${fmt(v.site_mw)} MW (${fmt(v.fossil_mw)} MW with fossil supply)</span><span>Pressure score: ${v.ratio!=null?Math.round(v.ratio*100)+'%':'n/a'}</span>`)}
+ const gS=el('g',{},svg);for(const rg of D.states)el('path',{d:path(rg),class:'stl'},gS);
+ // Alaska and Hawaii insets (rescaled; NERC does not rate them)
+ const inset=(rings,lon0,la1,la2,box,label)=>{const q1=la1*Rd,q2=la2*Rd,nn=(Math.sin(q1)+Math.sin(q2))/2,CC=Math.cos(q1)**2+2*nn*Math.sin(q1);
+  const Q=(lo,la)=>{const r=Math.sqrt(CC-2*nn*Math.sin(la*Rd))/nn,t=nn*(lo-lon0)*Rd;return[r*Math.sin(t),-r*Math.cos(t)]};
+  let a=1e9,b=-1e9,c=1e9,d=-1e9;const pr=rings.map(rg=>rg.map(([lo,la])=>{const[x,y]=Q(lo,la);a=Math.min(a,x);b=Math.max(b,x);c=Math.min(c,y);d=Math.max(d,y);return[x,y]}));
+  const kk=Math.min(box[2]/(b-a),box[3]/(d-c));const g=el('g',{},svg);
+  for(const rg of pr){const p=el('path',{d:'M'+rg.map(([x,y])=>[(box[0]+(x-a)*kk).toFixed(1),(box[1]+box[3]-(y-c)*kk).toFixed(1)].join(',')).join('L')+'Z',fill:'url(#nmhatch)',stroke:'light-dark(#555,#9aa)','stroke-width':.6},g);hover(p,()=>`<b>${label}</b><span>Outside NERC's assessment areas: not rated</span><span>No 500 MW+ sites on this list</span>`)}
+  const t=el('text',{x:box[0],y:box[1]-4,'font-size':11,'font-weight':700,fill:'currentColor'},g);t.textContent=label+' (rescaled)'};
+ {const df=el('defs',{},svg);const pt=el('pattern',{id:'nmhatch',width:5,height:5,patternUnits:'userSpaceOnUse',patternTransform:'rotate(45)'},df);el('rect',{width:5,height:5,fill:'light-dark(#ece9e2,#2a3439)'},pt);el('line',{x1:0,y1:0,x2:0,y2:5,stroke:'light-dark(#888,#789)','stroke-width':1.2},pt)}
+ if(D.ak)inset(D.ak,-154,55,65,[14,452,150,128],'Alaska');
+ if(D.hi)inset(D.hi,-157,8,18,[180,530,90,50],'Hawaii');
+ const gD=el('g',{},svg);const seen={};const dots=[];
+ for(const s of [...D.sites].sort((a,b)=>b.mw-a.mw)){let lo=s.lon,la=s.lat;const key=lo.toFixed(1)+la.toFixed(1),c=seen[key]||0;seen[key]=c+1;if(c){lo+=.35*Math.cos(c*2.1);la+=.3*Math.sin(c*2.1)}
+  const[x,y]=P(lo,la),r=Math.max(3,Math.sqrt(s.mw/1000)*5.2),f=s.fossil==='Y';
+  const d=el('circle',{cx:x.toFixed(1),cy:y.toFixed(1),r:r.toFixed(1),fill:f?'#2b2b2b':'light-dark(#fff,#10181a)',stroke:f?'#fff':'#1f5fa8','stroke-width':f?.8:1.8,'fill-opacity':f?.88:1,tabindex:0},gD);
+  hover(d,()=>`<b>${esc(s.name)}</b><span>${esc(s.county)} County, ${esc(s.state)} · ${esc(nice(s.area))}</span><span>${fmt(s.mw)} MW (${s.mw_basis==='plant'?'dedicated plant':'campus'})</span><span>${f?'Fossil supply: '+esc(s.fossil_basis):'No fossil supply documented'}</span>${s.utility?`<span>Local utility: ${esc(s.utility)}</span>`:''}`);
+  dots.push([d,s])}
+ {const[x,y]=P(-77.55,38.93);const st=el('path',{d:`M${x},${y-9}L${x+2.6},${y-3}L${x+9},${y-2.8}L${x+4},${y+1.6}L${x+5.6},${y+8}L${x},${y+4.4}L${x-5.6},${y+8}L${x-4},${y+1.6}L${x-9},${y-2.8}L${x-2.6},${y-3}Z`,fill:'#ffd400',stroke:'#111','stroke-width':1},gD);hover(st,()=>'<b>Virginia 1 GW example</b><span>Loudoun / Prince William (illustrative site screen)</span>')}
+ let mode='risk';
+ const paint=()=>{for(const[p,v]of aNodes)p.setAttribute('fill',mode==='risk'?RC[v.risk]:sc(v.ratio));for(const[p]of aNodes)p.style.opacity=.85;
+  $('#nm-legend').innerHTML=(mode==='risk'?['High','Elevated','Normal'].map(k=>`<span><span class="chip" style="background:${RC[k]}"></span>${k==='High'?'High: shortfalls exceed targets':k==='Elevated'?'Elevated: short only in extremes':'Normal'}</span>`).join(''):[0,.15,.3,.5].map(v=>`<span><span class="chip" style="background:${sc(v||null)}"></span>${v?Math.round(v*100)+'%':'none'}</span>`).join(''))+
+   '<span><span class="chip" style="background:repeating-linear-gradient(45deg,#ece9e2 0 2px,#888 2px 3px)"></span>Not rated (AK, HI)</span><span><span class="chip" style="background:#2b2b2b;border-radius:50%"></span>Documented fossil supply</span><span><span class="chip" style="background:#fff;border:2px solid #1f5fa8;border-radius:50%"></span>None documented</span>';
+  $('#nm-risk').setAttribute('aria-pressed',mode==='risk');$('#nm-score').setAttribute('aria-pressed',mode==='score')};
+ $('#nm-risk').onclick=()=>{mode='risk';paint()};$('#nm-score').onclick=()=>{mode='score';paint()};
+ const filt=()=>{const on=$('#nm-fos').checked;for(const[d,s]of dots)d.style.display=on&&s.fossil!=='Y'?'none':'';rows()};
+ $('#nm-fos').onchange=filt;
+ const ar=Object.entries(D.areas).sort((a,b)=>(b[1].ratio||0)-(a[1].ratio||0));
+ $('#nm-areas').innerHTML='<thead><tr><th>Region</th><th>NERC</th><th class="n">Score</th></tr></thead><tbody>'+ar.map(([a,v])=>`<tr><td>${esc(nice(a))}</td><td><span class="chip" style="background:${RC[v.risk]}"></span>${v.risk}</td><td class="n">${v.ratio?Math.round(v.ratio*100)+'%':'—'}</td></tr>`).join('')+'</tbody>';
+ const SRC={eip:'EIP data-center gas plant list (June 2026)',bigtech:'LLM Pulse, big-tech campuses (Nov 2026)',master:'LLM Pulse, AI campuses under construction (Nov 2026)',dea:'Data Center Index (Dec 2026)',itd:'Inside the Datacenter (2026)'};
+ function rows(){const on=$('#nm-fos').checked;const L=D.sites.filter(s=>!on||s.fossil==='Y').sort((a,b)=>b.mw-a.mw);
+  const tot=L.reduce((t,s)=>t+s.mw,0),fo=L.filter(s=>s.fossil==='Y');
+  $('#nm-count').textContent=`${L.length} sites, ${fmt(tot/1000)} GW announced; ${fo.length} with documented fossil supply (${fmt(fo.reduce((t,s)=>t+s.mw,0)/1000)} GW).`;
+  $('#nm-sites').innerHTML='<thead><tr><th>Site</th><th>Location</th><th>Region</th><th class="n">MW</th><th>Fossil supply</th><th>Source</th></tr></thead><tbody>'+L.map(s=>`<tr><td><b>${esc(s.name)}</b></td><td>${esc(s.county)}, ${esc(s.state)}</td><td>${esc(nice(s.area))}</td><td class="n">${fmt(s.mw)} <small>${s.mw_basis==='plant'?'plant':''}</small></td><td>${s.fossil==='Y'?esc(s.fossil_basis):'None documented'}</td><td><small>${esc(SRC[s.src]||s.src)}</small></td></tr>`).join('')+'</tbody>'}
+ const M=D.meta;
+ $('#nm-vint').innerHTML=`<b>Data as of ${esc(M.built)}.</b> Risk: ${esc(M.risk_source)} <span class="amber">next NERC assessment due ~Jan 2027</span><br>Peaks: ${esc(M.peak_source)}. Cleaned: ${esc((D.cleaned_bas||[]).join(', '))}.<br>Sites: ${esc(M.sites_source)}.`;
+ $('#nm-src').innerHTML='Sources: <a href="https://www.nerc.com/globalassets/our-work/assessments/nerc_ltra_2025.pdf" target="_blank" rel="noopener">NERC 2025 LTRA</a> · <a href="https://earthjustice.org/document/grid-strategies-a-preliminary-review-of-seasonal-capacity-supply-in-nercs-2025-long-term-reliability-assessment" target="_blank" rel="noopener">Grid Strategies review</a> · <a href="https://environmentalintegrity.org/wp-content/uploads/2026/06/EIP-Data-Center-Power-Report-EMBARGOED-for-7.1.26.pdf" target="_blank" rel="noopener">EIP data center power report</a> · <a href="https://llmpulse.ai/blog/ai-data-centers-under-construction/" target="_blank" rel="noopener">LLM Pulse AI campuses</a> · <a href="https://llmpulse.ai/blog/big-tech-ai-data-centers/" target="_blank" rel="noopener">LLM Pulse big-tech campuses</a> · <a href="https://deaudits.com/data-center-index/" target="_blank" rel="noopener">Data Center Index</a> · <a href="https://insidethedatacenter.com/articles/gigawatt-campus-summer/" target="_blank" rel="noopener">Inside the Datacenter</a> · EIA-930 · HIFLD/PNNL territories.';
+ paint();rows();
+}
+
+
+// ======================= REVIEW LAYER (Level B) =======================
+function renderReview(rv,me){
+ $('#gRev').hidden=!rv;$('#gSoon').hidden=!!rv;if(!rv)return;
+ $('#rvDate').textContent='Reviewed '+rv.reviewed;$('#rvLead').textContent=rv.headline;
+ $('#rvDC tbody').innerHTML=rv.dc.map(([m,v,d,src,u])=>`<tr><td>${esc(m)}</td><td><b>${esc(v)}</b></td><td>${esc(d)}</td><td>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(src)}</a>`:esc(src)}</td></tr>`).join('');
+ $('#rvPol').innerHTML=(rv.policy||[]).map(p=>`<li>${esc(p)}</li>`).join('');
+ const RC={High:'#d1495b',Elevated:'#f0a04b',Normal:'#9fb3ba'},lvl=(rv.nerc[1]||'').split(' ')[0];
+ $('#rvNerc').innerHTML=`<span class="chip" style="background:${RC[lvl]||'#999'}"></span>NERC assessment area <b>${esc(rv.nerc[0])}</b>: ${esc(rv.nerc[1])} risk (2025 LTRA). <a href="#national">National view →</a>`;
+ $('#rvNb tbody').innerHTML=rv.neighbors.map(([n,r,w])=>`<tr><td>${esc(n)}</td><td>${esc(r)}</td><td>${esc(w)}</td></tr>`).join('');
+ $('#rvNotes').innerHTML=(rv.notes||[]).map(p=>`<li>${esc(p)}</li>`).join('');
+ $('#rvGhi').textContent=`Solar: ${rv.ghi_label}, ${rv.ghi_note} Model: monthly GHI × 1.25 tracking gain × 0.84 performance ratio × 1.3 DC/AC, clipped at inverter rating; battery sized to carry the night on the annual-average day, then tested on each month's average day. Wind: ${rv.wind_note} Screening only.`;
+ $('#rvVint').innerHTML=`<b>Data vintage.</b> Demand figures carry their own dates above. Customers and sales: EIA-861 2024. Load: EIA-930 hourly 2025${(me.load&&PK_LOADS_CLEANED(me))?' (spike errors removed)':''}. Territories: HIFLD/PNNL. Reviewed ${esc(rv.reviewed)}; refresh when the utility's next quarterly figures post.`;
+ // firming
+ const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],G=rv.ghi,lat=rv.lat*Math.PI/180;
+ const DL=[15,46,75,105,135,162,198,228,258,288,318,344].map(n=>{const dec=23.44*Math.PI/180*Math.sin(2*Math.PI*(284+n)/365);return 24/Math.PI*Math.acos(-Math.tan(lat)*Math.tan(dec))});
+ const WS=[0.80,0.90,1.10,1.25,1.30,1.30,1.25,1.10,0.90,0.80,0.70,0.70],CF=rv.wind_cf||0;$('#rvWl').hidden=!CF;
+ const prof=(m,Sv,Wm)=>{const e=G[m]*1.25*0.84*1.3*Sv,dl=DL[m],sh=[...Array(24)].map((_,h)=>Math.max(0,Math.sin(Math.PI*(h+.5-(12-dl/2))/dl))),k=e/sh.reduce((a,b)=>a+b,0);return{pv:sh.map(x=>Math.min(Sv,k*x)),w:[...Array(24)].map((_,h)=>Wm*CF*WS[m]*(1+.35*Math.cos(2*Math.PI*(h-20)/24)))}};
+ const avg=(Sv,Wm)=>{const ps=MON.map((_,m)=>prof(m,Sv,Wm)),a=k=>[...Array(24)].map((_,h)=>ps.reduce((t,p)=>t+p[k][h],0)/12);return{pv:a('pv'),w:a('w')}};
+ const bal=(L,p,r)=>{let d=0,s=0,pk=0;for(let h=0;h<24;h++){const g=p.pv[h]+p.w[h];if(g<L){d+=L-g;pk=Math.max(pk,L-g)}else s+=g-L}return{def:d,sur:s*r,pk}};
+ const sim=(L,p,P,E,r)=>{let soc=E/2,sv=0;for(let d=0;d<2;d++){sv=0;for(let h=0;h<24;h++){const g=p.pv[h]+p.w[h];if(g>=L){soc+=Math.min(g-L,P,(E-soc)/r)*r;sv+=L}else{const dd=Math.min(L-g,P,soc);soc-=dd;sv+=g+dd}}}return sv/(24*L)};
+ const run=()=>{const L=+$('#rvL').value||0,S=+$('#rvS').value||0,W=CF?(+$('#rvW').value||0):0,r=(+$('#rvR').value||87)/100;if(L<=0)return;
+  const p=avg(S,W),b=bal(L,p,r),E=Math.min(b.def,b.sur);let P=b.pk;const g=p.pv.map((v,i)=>v+p.w[i]),need=E/r,cap=x=>g.reduce((a,v)=>a+Math.min(Math.max(v-L,0),x),0);
+  if(cap(P)<need){let lo=P,hi=Math.max(P,...g);for(let k=0;k<40;k++){const m=(lo+hi)/2;cap(m)>=need?hi=m:lo=m}P=hi}
+  const mo=MON.map((_,m)=>sim(L,prof(m,S,W),P,E,r)),an=mo.reduce((a,v)=>a+v,0)/12;
+  $('#rvRes').innerHTML=[[fmt(P)+' MW','battery power'],[fmt(E)+' MWh','battery energy ('+(P>0?(E/P).toFixed(1):'0')+' h)'],[(an*100).toFixed(0)+'%','of annual load served'],[fmt(S*6+W+E/40)+' ac','approx. direct land']].map(([x,y])=>`<div><b>${x}</b><span>${y}</span></div>`).join('');
+  $('#rvMon').innerHTML=mo.map((v,i)=>`<div><i class="${v<.995?'short':''}" style="height:${Math.max(2,v*100)}%" title="${MON[i]} ${(v*100).toFixed(0)}%"></i>${MON[i][0]}</div>`).join('');
+  const lows=mo.map((v,i)=>[v,MON[i]]).filter(x=>x[0]<.995);$('#rvMnote').textContent=S||W?(lows.length?`Short in ${lows.map(x=>x[1]+' '+(x[0]*100).toFixed(0)+'%').join(', ')}: those months need grid or firm backup.`:'Every month fully served on its average day.'):'Set solar (or press the button) to see the firming result.'};
+ for(const k of ['#rvL','#rvS','#rvW','#rvR'])$(k).oninput=run;
+ $('#rvAuto').onclick=()=>{const L=+$('#rvL').value,W=CF?(+$('#rvW').value||0):0,r=(+$('#rvR').value||87)/100;let lo=0,hi=L*40;for(let k=0;k<50;k++){const m=(lo+hi)/2,b=bal(L,avg(m,W),r);b.sur>=b.def?hi=m:lo=m}$('#rvS').value=Math.ceil(hi/10)*10;run()};
+ $('#rvL').value=1000;$('#rvS').value=0;$('#rvW').value=0;$('#rvAuto').click();
+}
+let PK_CUR=null;const PK_LOADS_CLEANED=me=>PK_CUR&&PK_CUR.loads&&PK_CUR.loads[me.load]&&PK_CUR.loads[me.load].cleaned;
+
+// ======================= GENERIC (automated) VIEW =======================
+const TYPEC={'INVESTOR OWNED':'#2f6db5','MUNICIPAL':'#b8860b','COOPERATIVE':'#5f9e48','POLITICAL SUBDIVISION':'#8a6a45','FEDERAL':'#7d5ba6','STATE':'#7d5ba6','COMMUNITY CHOICE AGGREGATOR':'#c27ba0'};
+const tc=t=>TYPEC[t]||'#8a8f98';
+let gRO=null;
+async function buildGen(st,id){
+ const pk=await get(`data/packs/${st}.json`);PK_CUR=pk;
+ const me=pk.utilities.find(u=>u.id===id);
+ if(!me){$('#gTitle').textContent='Utility not found in this state pack';return}
+ const nm=tidy(me.name);$('#crumb').textContent=`${NAME[st]||st} › ${nm}`;document.title='Grid Atlas: '+nm;
+ $('#gTitle').textContent=nm;
+ const RV=await get(`data/reviews/${st}.json`).catch(()=>null),rv=RV&&RV.utilities[id];
+ if(rv&&rv.load&&pk.loads[rv.load])me.load=rv.load;
+ const lp=me.load?pk.loads[me.load]:null;
+ $('#gSub').innerHTML=`${esc(tidy(me.type||''))} · ${esc(me.ba||tidy(me.ctrl||''))} ${rv?`<span class="auto" style="background:#e0b84b">Reviewed ${esc(rv.reviewed)}</span>`:'<span class="auto">Automated, not yet reviewed</span>'}`;
+ renderReview(rv,me);
+ const S=me.sales||{},tot=S.tot_mwh||((S.res_mwh||0)+(S.com_mwh||0)+(S.ind_mwh||0)+(S.tra_mwh||0));
+ const K=[[me.cust?fmt(me.cust):'n/a','customers (EIA-861 2024)'],[tot?(tot/1e6).toFixed(1)+' TWh':'n/a','2024 sales incl. delivery'],[me.peak?fmt(me.peak)+' MW':'n/a','summer peak (EIA via HIFLD, 2020)'],[esc(me.ba||'n/a'),'balancing authority (EIA-861)']];
+ if(lp)K.push([fmt(lp.annual_peak)+' MW',`${me.load.includes(':')?'area':'balancing authority'} peak, 2025 (EIA-930)`]);
+ $('#gK').innerHTML=K.map(([b,t])=>`<div><b>${b}</b><span>${t}</span></div>`).join('');
+
+ // ---- map ----
+ const [x0b,y0b,x1b,y1b]=pk.bbox,Kc=Math.cos((y0b+y1b)/2*Math.PI/180),W=1000,SC=W/((x1b-x0b)*Kc),H=Math.round((y1b-y0b)*SC);
+ const P=(lon,lat)=>[(lon-x0b)*Kc*SC,(y1b-lat)*SC];
+ const ring=r=>'M'+r.map(([x,y])=>P(x,y).map(v=>v.toFixed(1)).join(',')).join('L')+'Z';
+ const line=l=>'M'+l.map(([x,y])=>P(x,y).map(v=>v.toFixed(1)).join(',')).join('L');
+ const svg=$('#gmap');svg.innerHTML='';let vb=[0,0,W,H];
+ const g=k=>el('g',{},svg);
+ const gb=g(),gt=g(),gr=g(),gc=g(),gl=g();
+ if(pk.land)el('path',{d:pk.land.map(ring).join(''),fill:'var(--land)',stroke:'#b9bcb6','stroke-width':.6,'vector-effect':'non-scaling-stroke'},gb);
+ el('path',{d:pk.state_rings.map(ring).join(''),fill:pk.land?'none':'var(--land)',stroke:'#6f746e','stroke-width':1.6,'vector-effect':'non-scaling-stroke'},gb);
+ const others=pk.utilities.filter(u=>u.id!==id).sort((a,b)=>(b.cust||0)-(a.cust||0));
+ const uHTML=u=>`<b>${esc(tidy(u.name))}</b><span>${esc(tidy(u.type||''))} · ${esc(u.ba||tidy(u.ctrl||''))}</span><span>${u.cust?fmt(u.cust)+' customers':''}${u.sales&&u.sales.tot_mwh?' · '+(u.sales.tot_mwh/1e6).toFixed(1)+' TWh':''}</span>`;
+ for(const u of [...others].reverse().concat([me])){const sel=u.id===id;if(!u.rings.length)continue;
+  const p=el('path',{d:u.rings.map(ring).join(''),fill:sel?'#006A53':tc(u.type),'fill-opacity':sel?.6:u.serves?.32:.18,'fill-rule':'evenodd',stroke:sel?'#FFD046':'#fff','stroke-width':sel?2.2:.7,'vector-effect':'non-scaling-stroke',tabindex:0,role:'button','aria-label':u.name},gt);
+  hover(p,()=>uHTML(u));p.addEventListener('click',()=>gShow(u));}
+ const RS={i:['#c0392b',2.1],us:['#7a5c3a',1.2],st:['#8f8a80',.8]};
+ for(const k of ['st','us','i']){const d=pk.roads[k].map(line).join('');el('path',{d,fill:'none',stroke:'#fff','stroke-width':RS[k][1]+1.5,'stroke-opacity':.7,'vector-effect':'non-scaling-stroke',class:'g'+k},gr);el('path',{d,fill:'none',stroke:RS[k][0],'stroke-width':RS[k][1],'vector-effect':'non-scaling-stroke','stroke-linecap':'round',class:'g'+k},gr)}
+ const cities=pk.cities.map(c=>{const [x,y]=P(c[4],c[3]);return [c[0],c[1],c[2],x,y]});
+ const labels=pk.roadlabels.map(([l,t,lon,lat])=>{const [x,y]=P(lon,lat);return [l,t,x,y]});
+ // fit to selected utility
+ const xs=[],ys=[];for(const r of me.rings)for(const [lon,lat] of r){const [x,y]=P(lon,lat);xs.push(x);ys.push(y)}
+ const fit=()=>{if(!xs.length){vb=[0,0,W,H];return}let a=Math.min(...xs),b=Math.max(...xs),c=Math.min(...ys),d=Math.max(...ys);const pad=Math.max(b-a,(d-c)*W/H)*.15+20;let w=Math.max(b-a,(d-c)*W/H)+2*pad;w=Math.min(W,Math.max(80,w));const h=w*H/W;vb=[(a+b)/2-w/2,(c+d)/2-h/2,w,h]};
+ fit();
+ const setVB=()=>{svg.setAttribute('viewBox',vb.join(' '));lod()};
+ const zoom=(f,cx=vb[0]+vb[2]/2,cy=vb[1]+vb[3]/2)=>{const w=Math.min(W*1.1,Math.max(40,vb[2]*f)),h=w*H/W;vb=[cx-(cx-vb[0])*w/vb[2],cy-(cy-vb[1])*h/vb[3],w,h];setVB()};
+ $('#gzin').onclick=()=>zoom(.6);$('#gzout').onclick=()=>zoom(1/.6);$('#gzre').onclick=()=>{fit();setVB()};
+ svg.onwheel=e=>{e.preventDefault();const r=svg.getBoundingClientRect();zoom(e.deltaY<0?.8:1.25,vb[0]+(e.clientX-r.left)/r.width*vb[2],vb[1]+(e.clientY-r.top)/r.height*vb[3])};
+ let drag=null;svg.onpointerdown=e=>{drag={x:e.clientX,y:e.clientY,v:[...vb]};hideTip()};
+ svg.onpointermove=e=>{if(!drag)return;const r=svg.getBoundingClientRect();vb=[drag.v[0]-(e.clientX-drag.x)/r.width*vb[2],drag.v[1]-(e.clientY-drag.y)/r.height*vb[3],vb[2],vb[3]];svg.setAttribute('viewBox',vb.join(' '))};
+ svg.onpointerup=svg.onpointerleave=()=>{if(drag){drag=null;lod()}};
+ function lod(){
+  const cw=svg.clientWidth||800,px=vb[2]/cw,z=W/vb[2],deg=vb[2]/(Kc*SC);
+  const tier=deg>4?0:deg>2?1:2;
+  $('#gzlab').textContent=['interstates, US routes, cities 100k+','+ state highways, cities 25k+','all highways, cities 10k+'][tier];
+  for(const n of gr.querySelectorAll('.gst'))n.style.display=tier>=1?'':'none';
+  gc.innerHTML='';gl.innerHTML='';const minPop=[100000,25000,10000][tier];
+  const X0=vb[0],Y0=vb[1],X1=vb[0]+vb[2],Y1=vb[1]+vb[3],boxes=[],free=b=>!boxes.some(o=>b[0]<o[2]&&b[2]>o[0]&&b[1]<o[3]&&b[3]>o[1]);
+  for(const c of cities){if(c[2]<minPop)continue;const [,,pop,x,y]=c;if(x<X0||x>X1||y<Y0||y>Y1)continue;const big=pop>=250000,fs=(big?13:11.5)*px,w=c[0].length*fs*.52;const b=[x+4*px,y-fs*.8,x+4*px+w,y+fs*.3];if(!free(b))continue;boxes.push(b);
+   el('circle',{cx:x,cy:y,r:(big?3.6:2.6)*px,fill:'#1b2a27',stroke:'#fff','stroke-width':1,'vector-effect':'non-scaling-stroke'},gc);
+   const t=el('text',{x:x+5*px,y:y+fs*.35,'font-size':fs,'font-weight':big?700:600,fill:'#1b2a27','paint-order':'stroke',stroke:'#fffe','stroke-width':3*px},gc);t.textContent=c[0];
+   hover(t,()=>`<b>${esc(c[0])}, ${esc(c[1])}</b><span>${fmt(c[2])} people (2020 Census)</span>`);}
+  for(const [lab,t,x,y] of labels){if((t==='us'&&tier<1)||(t==='st'&&tier<2))continue;if(x<X0||x>X1||y<Y0||y>Y1)continue;const fs=10.5*px,w=lab.length*fs*.6+6*px,b=[x-w/2,y-fs*.75,x+w/2,y+fs*.45];if(!free(b))continue;boxes.push(b);
+   el('rect',{x:b[0],y:b[1],width:w,height:fs*1.2,rx:3*px,fill:t==='i'?'#1f4e9c':'#fff',stroke:t==='i'?'#fff':'#333','stroke-width':1,'vector-effect':'non-scaling-stroke'},gl);
+   const tx=el('text',{x,y:y+fs*.3,'text-anchor':'middle','font-size':fs,'font-weight':700,fill:t==='i'?'#fff':'#222'},gl);tx.textContent=lab;}
+ }
+ if(gRO)gRO.disconnect();gRO=new ResizeObserver(()=>lod());gRO.observe(svg);setVB();
+ function gShow(u){const s=u.sales||{};$('#gDetail').innerHTML=`<span class="tag">${u.id===id?'This utility':'Neighbor'}</span><h3>${esc(tidy(u.name))}</h3><dl><dt>Type</dt><dd>${esc(tidy(u.type||''))}</dd><dt>Balancing authority</dt><dd>${esc(u.ba||tidy(u.ctrl||'n/a'))}</dd><dt>Customers</dt><dd>${u.cust?fmt(u.cust):'n/a'}</dd><dt>2024 sales</dt><dd>${s.tot_mwh?(s.tot_mwh/1e6).toFixed(2)+' TWh':'n/a'}</dd><dt>Summer peak</dt><dd>${u.peak?fmt(u.peak)+' MW (2020)':'n/a'}</dd></dl>${u.id!==id?`<p><a href="#${st.toLowerCase()}-${esc(u.id)}">Open this utility</a></p>`:''}`}
+ gShow(me);
+ const types=[...new Set(pk.utilities.map(u=>u.type))].filter(Boolean);
+ $('#gLegend').innerHTML=`<div><span class="chip" style="background:#006A53"></span>${esc(nm)}</div>`+types.map(t=>`<div><span class="chip" style="background:${tc(t)}"></span>${esc(tidy(t))}</div>`).join('')+`<div><span class="chip" style="background:#c0392b"></span>Interstate</div><div><span class="chip" style="background:#7a5c3a"></span>US route</div>`;
+
+ // ---- load ----
+ const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+ if(lp){
+  $('#gLoadBox').hidden=false;
+  const area=me.load.includes(':')?`the ${me.load.split(':')[1]} area of ${me.load.split(':')[0]}`:`the whole ${me.load} balancing authority`;
+  $('#gLoadH').textContent=`Load peaked at ${fmt(lp.annual_peak)} MW in 2025`;
+  $('#gLoadL').textContent=`Hourly 2025 load for ${area} (EIA-930). ${me.load.includes(':')?'':'This covers every utility in that balancing authority, not this utility alone; utility-level shapes come with review.'}`;
+  const SEAS=[['Winter',[11,0,1],'#3b6fb6'],['Spring',[2,3,4],'#5f9e48'],['Summer',[5,6,7],'#d9531e'],['Fall',[8,9,10],'#b8860b']];
+  const cv=SEAS.map(([n,ms,c])=>({n,c,v:[...Array(24)].map((_,h)=>{const vs=ms.map(m=>lp.monthly_profile[m]?.[h]).filter(v=>v!=null);return vs.length?vs.reduce((a,b)=>a+b,0)/vs.length:null})}));
+  const ymax=Math.ceil(Math.max(...lp.monthly_peak.filter(v=>v!=null))*1.08/1000)*1000||1000,step=Math.max(1000,Math.ceil(ymax/6/1000)*1000);
+  $('#gskey').innerHTML=cv.map(c=>`<span><b style="background:${c.c}"></b>${c.n}: ${fmt(Math.max(...c.v.filter(v=>v!=null)))} MW at peak hour</span>`).join('');
+  const pkv=lp.monthly_peak,pi=pkv.indexOf(Math.max(...pkv.filter(v=>v!=null)));
+  $('#gmnote').textContent=`Annual peak ${fmt(lp.annual_peak)} MW (${lp.annual_peak_when.replace(/ h(\d+)/,', hour ending $1:00')}). Energy ${fmt(lp.energy_gwh)} GWh; load factor ${Math.round(lp.energy_gwh*1000/lp.hours/lp.annual_peak*100)}%.`;
+  const ax=(w,h,pl,pb)=>{let o='';for(let v=0;v<=ymax;v+=step){const y=10+(h-10-pb)*(1-v/ymax);o+=`<line x1="${pl}" x2="${w-6}" y1="${y}" y2="${y}" stroke="currentColor" stroke-opacity=".12"/><text x="${pl-6}" y="${y+4}" text-anchor="end" font-size="11" fill="currentColor" opacity=".7">${v>=1000?v/1000+'k':v}</text>`}return o};
+  const draw=()=>{
+   let sv=$('#gseas'),w=sv.clientWidth||500,h=280,pl=44,pb=24;let o=ax(w,h,pl,pb);const X=i=>pl+(w-pl-10)*i/23,Y=v=>10+(h-10-pb)*(1-v/ymax);
+   for(let i=0;i<24;i+=3)o+=`<text x="${X(i)}" y="${h-6}" text-anchor="middle" font-size="11" fill="currentColor" opacity=".7">${i===0?'12a':i<12?i+'a':i===12?'12p':(i-12)+'p'}</text>`;
+   for(const c of cv)o+=`<polyline fill="none" stroke="${c.c}" stroke-width="3" points="${c.v.map((v,i)=>v==null?'':X(i)+','+Y(v)).join(' ')}"/>`;sv.setAttribute('viewBox',`0 0 ${w} ${h}`);sv.innerHTML=o;
+   sv=$('#gmpk');w=sv.clientWidth||500;o=ax(w,h,pl,pb);const bw=(w-pl-10)/12;
+   pkv.forEach((v,i)=>{if(v==null)return;const y=Y(v);o+=`<rect x="${pl+i*bw+3}" y="${y}" width="${bw-6}" height="${h-pb-y}" rx="3" fill="${i===pi?'#d9531e':'var(--sce)'}"><title>${MON[i]} ${fmt(v)} MW</title></rect><text x="${pl+i*bw+bw/2}" y="${h-6}" text-anchor="middle" font-size="11" fill="currentColor" opacity=".7">${MON[i][0]}</text>`});sv.setAttribute('viewBox',`0 0 ${w} ${h}`);sv.innerHTML=o};
+  draw();new ResizeObserver(draw).observe($('#gseas'));
+ } else {$('#gLoadBox').hidden=true;$('#gLoadH').textContent='Load shape';$('#gLoadL').textContent='No hourly load data matched to this utility yet.'}
+ // ---- sector ----
+ const SEC=[['Residential',S.res_mwh,me.custs?.res_cust,'#2f7d68'],['Commercial',S.com_mwh,me.custs?.com_cust,'#3b6fb6'],['Industrial',S.ind_mwh,me.custs?.ind_cust,'#b8860b'],['Transportation',S.tra_mwh,null,'#7d5ba6']].filter(x=>x[1]>0);
+ const st2=SEC.reduce((a,x)=>a+x[1],0);
+ $('#gsector').innerHTML=st2?SEC.map(x=>`<div style="width:${x[1]/st2*100}%;background:${x[3]}">${x[1]/st2>.1?x[0]+' '+Math.round(x[1]/st2*100)+'%':''}</div>`).join(''):'<div style="background:var(--line);color:var(--mut);width:100%">No EIA-861 sales match</div>';
+ $('#gsect tbody').innerHTML=SEC.map(x=>`<tr><td><span class="chip" style="background:${x[3]}"></span>${x[0]}</td><td class="n">${(x[1]/1e6).toFixed(2)}</td><td class="n">${(x[1]/st2*100).toFixed(1)}%</td><td class="n">${x[2]?fmt(x[2]):''}</td></tr>`).join('');
+ // ---- others ----
+ $('#gnbr tbody').innerHTML=others.filter(u=>u.serves).slice(0,40).map(u=>`<tr><td><a href="#${st.toLowerCase()}-${esc(u.id)}">${esc(tidy(u.name))}</a></td><td>${esc(tidy(u.type||''))}</td><td>${esc(u.ba||tidy(u.ctrl||''))}</td><td class="n">${u.cust?fmt(u.cust):''}</td><td class="n">${u.sales&&u.sales.tot_mwh?(u.sales.tot_mwh/1e6).toFixed(2):''}</td></tr>`).join('');
+ $('#gNote').textContent=`State pack built ${pk.built}. ${pk.note}`;
+}
+
+// ======================= SCE VIEW =======================
+async function buildSCE(){
+ const [M,LD]=await Promise.all([get('data/sce_map.json'),get('data/caiso_load_2025.json')]);
+ const [LON0,LAT1,K,SC]=M.proj;const P=(lon,lat)=>[(lon-LON0)*K*SC,(LAT1-lat)*SC];
+ const G={sce:{n:'Southern California Edison',c:'#006A53',ba:'CAISO'},ladwp:{n:'LADWP (incl. Burbank, Glendale)',c:'#2f6db5',ba:'LADWP'},pge:{n:'PG&E',c:'#d98a1c',ba:'CAISO'},sdge:{n:'SDG&E',c:'#1d3a8a',ba:'CAISO'},iid:{n:'Imperial Irrigation District',c:'#8a6a45',ba:'IID'},nve:{n:'NV Energy (Nevada Power)',c:'#3aa0c8',ba:'Nevada Power'},vea:{n:'Valley Electric Assn.',c:'#7cc0d8',ba:'see notes'},aps:{n:'Arizona Public Service',c:'#c4511f',ba:'APS'},wapa:{n:'WAPA-area utilities',c:'#9aa0a8',ba:'WAPA Desert Southwest'},muni:{n:'Cities with own utilities',c:'#c9c2b6',ba:'CAISO'}};
+ const SUB={midway:[-119.478,35.389,'Midway','PG&E'],vincent:[-118.117,34.488,'Vincent','SCE'],pardee:[-118.57,34.43,'Pardee','SCE'],sylmar:[-118.483,34.312,'Sylmar converter','LADWP'],lugo:[-117.370,34.367,'Lugo','SCE'],victorville:[-117.29,34.53,'Victorville','LADWP',8,14],adelanto:[-117.44,34.56,'Adelanto','LADWP'],eldorado:[-114.99,35.80,'Eldorado','SCE (in NV)',-54,4],mccullough:[-114.95,35.86,'McCullough','LADWP (in NV)',8,-8],marketplace:[-114.93,35.75,'Marketplace','LADWP/NV (in NV)',8,12],mohave:[-114.59,35.15,'Mohave','SCE (Laughlin, NV)',8,12],devers:[-116.575,33.935,'Devers','SCE'],colriver:[-114.70,33.60,'Colorado River','SCE'],paloverde:[-113.55,33.39,'Palo Verde hub (AZ) →','APS / SRP area'],mirage:[-116.42,33.795,'Mirage','IID'],hinds:[-115.65,33.72,'Julian Hinds','MWD / IID'],ivalley:[-115.67,32.71,'Imperial Valley','SDG&E'],ngila:[-114.56,32.72,'North Gila','APS'],songs:[-117.57,33.37,'San Onofre area','SCE / SDG&E'],control:[-118.40,37.37,'Control (Bishop)','SCE'],inyo:[-118.33,37.30,'Inyo','LADWP'],pdci:[-118.55,38.70,'to Celilo, OR','BPA']};
+ const TIES=[
+  {path:'Path 26',seg:[['midway','vincent']],name:'Midway–Vincent (three 500 kV lines)',nb:'PG&E · CAISO',kv:'500 kV',rate:'4,000 MW N→S; 3,000 MW S→N',c:'#d98a1c'},
+  {path:'Path 46 (West of River)',seg:[['eldorado','lugo'],['mohave','lugo'],['paloverde','colriver'],['colriver','devers'],['hinds','mirage'],['ngila','ivalley'],['mccullough','victorville'],['marketplace','adelanto']],name:'Eldorado–Lugo, Mohave–Lugo, Palo Verde–Colorado River–Devers, Julian Hinds–Mirage, North Gila–Imperial Valley, McCullough–Victorville, Marketplace–Adelanto',nb:'NV Energy, APS/Palo Verde, LADWP, IID, SDG&E',kv:'500 / 230 kV',rate:'12,250 MW both directions',c:'#c4511f'},
+  {path:'Path 42',seg:[['mirage','devers']],name:'IID–SCE ties into Devers',nb:'IID · own BA',kv:'230 kV',rate:'750 MW E→W; W→E not rated',c:'#8a6a45'},
+  {path:'Path 61',seg:[['lugo','victorville']],name:'Lugo–Victorville',nb:'LADWP · own BA',kv:'500 kV',rate:'2,400 MW N→S; 900 MW S→N',c:'#2f6db5'},
+  {path:'Path 41',seg:[['sylmar','pardee']],name:'Sylmar to SCE (Sylmar banks E, F, G)',nb:'LADWP · own BA',kv:'230/220 kV',rate:'1,600 MW both directions',c:'#2f6db5'},
+  {path:'Path 60',seg:[['inyo','control']],name:'Inyo–Control tie',nb:'LADWP · own BA',kv:'115 kV',rate:'56 MW both directions',c:'#2f6db5'},
+  {path:'Path 65 (PDCI)',seg:[['pdci','sylmar']],name:'Pacific DC Intertie, Celilo to Sylmar (LADWP)',nb:'BPA → LADWP',kv:'±500 kV DC',rate:'3,220 MW N→S; 3,100 MW S→N',c:'#2f6db5',dash:1},
+  {path:'Former Path 44',seg:[['songs','ivalley']],name:'South of San Onofre (schematic)',nb:'SDG&E · CAISO',kv:'230 kV',rate:'No longer a rated path (deleted 2015)',c:'#1d3a8a',dash:1}
+ ];
+ const ZONES=[
+  {t:'solar',n:'Antelope Valley',at:[-118.15,34.80],r:26,d:'Flat valley floor near Vincent and Antelope substations; GHI about 5.6 kWh/m²/day.'},
+  {t:'solar',n:'Mojave / Kramer / Barstow',at:[-117.15,34.95],r:30,d:'High desert near Kramer and Lugo; GHI about 5.7 kWh/m²/day (NREL station data, Barstow).'},
+  {t:'solar',n:'Desert Center / Blythe',at:[-115.10,33.68],r:34,d:'Along the Devers–Palo Verde corridor; GHI about 5.8 kWh/m²/day. BLM Riverside East Solar Energy Zone.'},
+  {t:'solar',n:'Ivanpah / Primm',at:[-115.45,35.50],r:22,d:'Near the Eldorado hub on the Nevada line; strong resource, sensitive habitat.'},
+  {t:'wind',n:'Tehachapi',at:[-118.26,35.07],r:24,d:'About 3,500 MW across five wind farms; Alta Wind Energy Center averaged a 23.5% capacity factor (2014–2019).'},
+  {t:'wind',n:'San Gorgonio Pass',at:[-116.58,33.90],r:18,d:'Gap winds next to Devers substation; older fleet being repowered.'}
+ ];
+ const EDGE=[{g:'pge',at:[-120.55,35.95],t:['PG&E','CAISO · Path 26']},{g:'nve',at:[-115.9,37.9],t:['NV Energy','Nevada Power BA · Eldorado hub']},{g:'aps',at:[-114.45,34.3],t:['APS → Palo Verde','APS BA · Path 46']},{g:'iid',at:[-115.35,33.05],t:['IID','own BA · Path 42']},{g:'sdge',at:[-116.72,33.22],t:['SDG&E','CAISO']},{g:'ladwp',at:[-119.1,33.5],t:['LADWP','own BA · Paths 41, 61, 65']}];
+ const STATS={'17609':['5,297,361 (2024)','22,157 (2025 area)','80.4 (2024)'],'11208':['1,452,907','6,106','21.0'],'14328':['5,590,550','18,700','36.2'],'16609':['1,477,166','4,608','14.4'],'9216':['157,889','1,123','3.5'],'13407':['967,419','5,965','20.1'],'803':['1,288,703','7,659','29.3'],'19840':['23,346','145','0.56'],'590':['121,102','559','2.1'],'16088':['111,157','630','2.1'],'14534':['64,949','297','1.0'],'2507':['53,030','283','1.0'],'7294':['90,030','335','1.0'],'19798':['1,899','191','1.1'],'1050':['16,988','65','0.24'],'4003':['19,842','88','0.34'],'17612':['24,474','28','0.14'],'21538':['42,119','220','0.73']};
+ const BA={'11208':'LADWP','2507':'LADWP','7294':'LADWP','9216':'IID','13407':'Nevada Power','19840':'Nevada Power (per HIFLD)','803':'APS','21538':'WAPA Desert Southwest','13149':'WAPA Desert Southwest','2008':'WAPA Desert Southwest','694':'WAPA Desert Southwest'};
+
+ const svg=$('#map');let vb=[0,0,M.W,M.H];
+ const lay={};const L=(k)=>lay[k]=el('g',{},svg);
+ L('base');
+ el('path',{d:M.land,fill:'var(--land)',stroke:'#9a9e98','stroke-width':.8,'vector-effect':'non-scaling-stroke'},lay.base);
+ const order=[...M.feats].sort((a,b)=>(a.g==='sce')-(b.g==='sce'));
+ L('terr');
+ const utilHTML=f=>{const s=STATS[f.id];return `<b>${esc(tidy(f.name))}</b><span>Balancing authority: ${esc(BA[f.id]||'CAISO')}</span>${s?`<span>${s[0]} customers · peak ${s[1]} MW · ${s[2]} TWh</span>`:''}`};
+ for(const f of order){const sce=f.g==='sce';
+  const p=el('path',{d:f.d,fill:G[f.g].c,'fill-opacity':sce?.55:.42,'fill-rule':'evenodd',stroke:sce?'#FFD046':'#fff','stroke-width':sce?2:.8,'vector-effect':'non-scaling-stroke',tabindex:0,role:'button','aria-label':f.name},lay.terr);
+  hover(p,()=>utilHTML(f));p.addEventListener('click',()=>showUtil(f));p.addEventListener('keydown',e=>{if(e.key==='Enter')showUtil(f)});}
+ L('roads');
+ const RS={i:['#c0392b',2.2],us:['#7a5c3a',1.3],st:['#8f8a80',0.9]};
+ const rp={};for(const k of ['st','us','i']){el('path',{d:M.roads[k],fill:'none',stroke:'#fff','stroke-width':RS[k][1]+1.6,'stroke-opacity':.75,'vector-effect':'non-scaling-stroke','stroke-linecap':'round',class:'r'+k},lay.roads);rp[k]=el('path',{d:M.roads[k],fill:'none',stroke:RS[k][0],'stroke-width':RS[k][1],'vector-effect':'non-scaling-stroke','stroke-linecap':'round',class:'r'+k},lay.roads)}
+ L('zones');
+ for(const z of ZONES){const [x,y]=P(...z.at);const sol=z.t==='solar';
+  const c=el('circle',{cx:x,cy:y,r:z.r,fill:sol?'#FFD046':'#7fd3f0','fill-opacity':.42,stroke:sol?'#b88a00':'#1c7fa6','stroke-width':1.5,'stroke-dasharray':'4 3','vector-effect':'non-scaling-stroke',tabindex:0,role:'button','aria-label':z.n},lay.zones);
+  hover(c,()=>`<b>${sol?'Solar':'Wind'} zone: ${esc(z.n)}</b><span>${esc(z.d)}</span>`);c.addEventListener('click',()=>showZone(z));
+  z.lab=el('text',{x,y:y-z.r-4,'text-anchor':'middle','font-weight':700,fill:sol?'#7a5b00':'#135f7c','paint-order':'stroke',stroke:'#fffc','data-fs':12},lay.zones);z.lab.textContent=(sol?'☀ ':'≋ ')+z.n;}
+ L('ties');
+ const tieHTML=t=>`<b>${esc(t.path)}</b><span>${esc(t.name)}</span><span>${esc(t.kv)} · ${esc(t.rate)}</span><span>Neighbor: ${esc(t.nb)}</span><span style="opacity:.7">Flows and hours near limit: next data session</span>`;
+ for(const t of TIES)for(const [a,b] of t.seg){const [x1,y1]=P(SUB[a][0],SUB[a][1]),[x2,y2]=P(SUB[b][0],SUB[b][1]);
+  el('line',{x1,y1,x2,y2,stroke:'#fff','stroke-width':6,'stroke-opacity':.8,'vector-effect':'non-scaling-stroke'},lay.ties);
+  const l=el('line',{x1,y1,x2,y2,stroke:t.c,'stroke-width':3.4,'stroke-dasharray':t.dash?'8 5':'','vector-effect':'non-scaling-stroke',tabindex:0,role:'button','aria-label':t.path},lay.ties);
+  const hit=el('line',{x1,y1,x2,y2,stroke:'transparent','stroke-width':14,'vector-effect':'non-scaling-stroke'},lay.ties);
+  for(const n of [l,hit]){hover(n,()=>tieHTML(t));n.addEventListener('click',()=>showTie(t))}}
+ L('cities');L('subs');L('labels');L('edge');
+ const subNodes=[];
+ for(const k in SUB){if(k==='pdci')continue;const s=SUB[k];const [x,y]=P(s[0],s[1]);
+  const r=el('rect',{fill:'#fff',stroke:'#1b2a27','stroke-width':2,'vector-effect':'non-scaling-stroke'},lay.subs);
+  const t=el('text',{fill:'#14201d','paint-order':'stroke',stroke:'#fffd','font-weight':600},lay.subs);t.textContent=s[2];
+  const ties=TIES.filter(T=>T.seg.some(sg=>sg.includes(k))).map(T=>T.path).join(', ');
+  hover(r,()=>`<b>${esc(s[2])} substation</b><span>${esc(s[3])}</span><span>${esc(ties)}</span><span style="opacity:.7">Location schematic</span>`);
+  subNodes.push({r,t,x,y,dx:s[4]??7,dy:s[5]??-6});}
+
+ // view, zoom, LOD
+ const setVB=()=>{svg.setAttribute('viewBox',vb.join(' '));lod()};
+ const zoom=(f,cx=vb[0]+vb[2]/2,cy=vb[1]+vb[3]/2)=>{const w=Math.min(M.W,Math.max(60,vb[2]*f)),h=w*M.H/M.W;vb=[cx-(cx-vb[0])*w/vb[2],cy-(cy-vb[1])*h/vb[3],w,h];
+  vb[0]=Math.max(-M.W*.1,Math.min(vb[0],M.W*1.1-w));vb[1]=Math.max(-M.H*.1,Math.min(vb[1],M.H*1.1-h));setVB()};
+ $('#zin').onclick=()=>zoom(.6);$('#zout').onclick=()=>zoom(1/.6);$('#zre').onclick=()=>{vb=[0,0,M.W,M.H];setVB()};
+ svg.addEventListener('wheel',e=>{e.preventDefault();const r=svg.getBoundingClientRect();zoom(e.deltaY<0?.8:1.25,vb[0]+(e.clientX-r.left)/r.width*vb[2],vb[1]+(e.clientY-r.top)/r.height*vb[3])},{passive:false});
+ let drag=null;svg.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY,v:[...vb]};hideTip()});
+ addEventListener('pointermove',e=>{if(!drag)return;const r=svg.getBoundingClientRect();vb=[drag.v[0]-(e.clientX-drag.x)/r.width*vb[2],drag.v[1]-(e.clientY-drag.y)/r.height*vb[3],vb[2],vb[3]];svg.setAttribute('viewBox',vb.join(' '))});
+ addEventListener('pointerup',()=>{if(drag){drag=null;lod()}});
+ svg.addEventListener('dblclick',e=>{const r=svg.getBoundingClientRect();zoom(.5,vb[0]+(e.clientX-r.left)/r.width*vb[2],vb[1]+(e.clientY-r.top)/r.height*vb[3])});
+
+ const cityHTML=c=>`<b>${esc(c[0])}, ${esc(c[1])}</b><span>${fmt(c[2])} people (2020 Census)</span>${c[5]?`<span>City-owned utility · peak ${fmt(c[5])} MW (EIA 2020)</span>`:'<span style="opacity:.7">Load estimate: next data session</span>'}`;
+ let lastKey='';
+ function lod(){
+  const cw=svg.clientWidth||800,px=vb[2]/cw,z=M.W/vb[2];
+  $('#zlab').textContent=`Zoom ${z.toFixed(1)}× · ${z<1.5?'interstates, US routes, cities 100k+':z<2.5?'+ state highways, cities 25k+':'all highways, cities 10k+'}`;
+  for(const n of lay.roads.querySelectorAll('.rst'))n.style.display=z>=1.5?'':'none';
+  lay.edge.style.display=z>1.6||!$('#lyedge').checked?'none':'';
+  for(const z0 of ZONES)z0.lab.setAttribute('font-size',12*px),z0.lab.setAttribute('stroke-width',3*px);
+  for(const s of subNodes){const h=5*px;s.r.setAttribute('x',s.x-h);s.r.setAttribute('y',s.y-h);s.r.setAttribute('width',2*h);s.r.setAttribute('height',2*h);s.r.setAttribute('transform',`rotate(45 ${s.x} ${s.y})`);
+   s.t.setAttribute('x',s.x+s.dx*px*1.1);s.t.setAttribute('y',s.y+s.dy*px*1.1);s.t.setAttribute('font-size',11.5*px);s.t.setAttribute('stroke-width',3*px);s.t.style.display=z>=1.2||!['pardee','mccullough','marketplace','inyo','hinds'].some(k=>SUB[k][2]===s.t.textContent)?'':'none'}
+  // edge labels
+  lay.edge.innerHTML='';
+  if(z<=1.6)for(const e of EDGE){const [x,y]=P(...e.at);const w=Math.max(...e.t.map(s=>s.length))*7*px+20*px,h=40*px;
+   el('rect',{x:x-w/2,y:y-h/2,width:w,height:h,rx:7*px,fill:'#fffffff2',stroke:G[e.g].c,'stroke-width':2,'vector-effect':'non-scaling-stroke'},lay.edge);
+   el('rect',{x:x-w/2,y:y-h/2,width:6*px,height:h,fill:G[e.g].c},lay.edge);
+   const a=el('text',{x:x+3*px,y:y-2*px,'text-anchor':'middle','font-size':13.5*px,'font-weight':700,fill:'#14201d'},lay.edge);a.textContent=e.t[0];
+   const b=el('text',{x:x+3*px,y:y+12*px,'text-anchor':'middle','font-size':11*px,fill:'#4b5552'},lay.edge);b.textContent=e.t[1];}
+  // cities + road labels with collision avoidance
+  const minPop=z<1.5?100000:z<2.5?25000:10000;
+  const x0=vb[0],y0=vb[1],x1=vb[0]+vb[2],y1=vb[1]+vb[3];
+  lay.cities.innerHTML='';lay.labels.innerHTML='';
+  const boxes=[];const free=(b)=>!boxes.some(o=>b[0]<o[2]&&b[2]>o[0]&&b[1]<o[3]&&b[3]>o[1]);
+  for(const s of subNodes)boxes.push([s.x-6*px,s.y-6*px,s.x+6*px,s.y+6*px]);
+  if($('#lycities').checked)for(const c of M.cities){if(c[2]<minPop)continue;const [,,pop,x,y]=c;if(x<x0||x>x1||y<y0||y>y1)continue;
+   const big=pop>=250000,fs=(big?13:11.5)*px,w=c[0].length*fs*.52,h=fs;
+   const b=[x+4*px,y-h*.8,x+4*px+w,y+h*.3];if(!free(b))continue;boxes.push(b);
+   const d=el('circle',{cx:x,cy:y,r:(big?3.6:2.6)*px,fill:c[5]?'#c9a227':'#1b2a27',stroke:'#fff','stroke-width':1,'vector-effect':'non-scaling-stroke'},lay.cities);
+   const t=el('text',{x:x+5*px,y:y+fs*.35,'font-size':fs,'font-weight':big?700:600,fill:'#1b2a27','paint-order':'stroke',stroke:'#fffe','stroke-width':3*px},lay.cities);t.textContent=c[0];
+   for(const n of [d,t]){hover(n,()=>cityHTML(c));n.addEventListener('click',()=>showCity(c))}}
+  if($('#lyroads').checked)for(const [lab,t,x,y] of M.roadlabels){if((t==='us'&&z<1.3)||(t==='st'&&z<2.2))continue;if(x<x0||x>x1||y<y0||y>y1)continue;
+   const fs=10.5*px,w=lab.length*fs*.6+6*px,b=[x-w/2,y-fs*.75,x+w/2,y+fs*.45];if(!free(b))continue;boxes.push(b);
+   el('rect',{x:b[0],y:b[1],width:w,height:fs*1.2,rx:3*px,fill:t==='i'?'#1f4e9c':t==='us'?'#fff':'#f4f1e8',stroke:t==='i'?'#fff':'#333','stroke-width':1,'vector-effect':'non-scaling-stroke'},lay.labels);
+   const tx=el('text',{x,y:y+fs*.3,'text-anchor':'middle','font-size':fs,'font-weight':700,fill:t==='i'?'#fff':'#222'},lay.labels);tx.textContent=lab;}
+ }
+ const LAYERS=[['terr','Territories'],['roads','Highways'],['cities','Cities'],['ties','Interties'],['subs','Substations'],['zones','Solar and wind zones'],['edge','Neighbor labels']];
+ $('#layers').innerHTML=LAYERS.map(([k,n])=>`<label><input type="checkbox" checked id="ly${k}" data-k="${k}">${n}</label>`).join('');
+ $('#layers').addEventListener('change',e=>{const k=e.target.dataset.k;if(!k)return;if(k!=='edge'&&k!=='cities')lay[k].style.display=e.target.checked?'':'none';if(k==='roads')lay.labels.style.display=e.target.checked?'':'none';lod()});
+ $('#legend').innerHTML=Object.values(G).map(g=>`<div><span class="chip" style="background:${g.c}"></span>${esc(g.n)}</div>`).join('')+`<div><span class="chip" style="background:#c0392b"></span>Interstate</div><div><span class="chip" style="background:#7a5c3a"></span>US route</div><div><span class="chip" style="background:#c9a227"></span>City with own utility</div><div><span class="chip" style="background:#FFD046"></span>Solar zone</div><div><span class="chip" style="background:#7fd3f0"></span>Wind zone</div>`;
+ const ro=new ResizeObserver(()=>lod());ro.observe(svg);setVB();
+
+ function showUtil(f){const s=STATS[f.id];$('#detail').innerHTML=`<span class="tag">Utility territory</span><h3>${esc(tidy(f.name))}</h3><dl><dt>Balancing authority</dt><dd>${esc(BA[f.id]||'CAISO')}</dd>${s?`<dt>Customers</dt><dd>${s[0]}</dd><dt>Peak</dt><dd>${s[1]} MW</dd><dt>Retail sales</dt><dd>${s[2]} TWh</dd>`:''}</dl><p class="note">${f.id==='17609'?'SCE: EIA-861 2024 and EIA-930 2025. ':''}Neighbors: EIA via HIFLD, 2020 data year.</p>`}
+ function showTie(t){$('#detail').innerHTML=`<span class="tag">Intertie</span><h3>${esc(t.path)}</h3><dl><dt>Lines</dt><dd>${esc(t.name)}</dd><dt>Neighbor</dt><dd>${esc(t.nb)}</dd><dt>Voltage</dt><dd>${esc(t.kv)}</dd><dt>Rating</dt><dd>${esc(t.rate)}</dd></dl><p class="note">WECC 2026 Path Rating Catalog. A rating is a total transfer limit, not available capacity.</p>`}
+ function showZone(z){$('#detail').innerHTML=`<span class="tag">${z.t==='solar'?'Solar zone':'Wind zone'}</span><h3>${esc(z.n)}</h3><p>${esc(z.d)}</p><p class="note">Zone outlines are schematic.</p>`}
+ function showCity(c){$('#detail').innerHTML=`<span class="tag">City</span><h3>${esc(c[0])}, ${esc(c[1])}</h3><dl><dt>Population</dt><dd>${fmt(c[2])} (2020 Census)</dd><dt>Power</dt><dd>${c[5]?`City-owned utility, peak ${fmt(c[5])} MW (EIA 2020)`:'Served by the area utility; load estimate comes in the data session'}</dd></dl>`}
+ showUtil(M.feats.find(f=>f.id==='17609'));
+
+ // ---------- load charts ----------
+ const S=LD.sub.SCE,MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+ const SEAS=[['Winter (Dec–Feb)',[11,0,1],'#3b6fb6'],['Spring (Mar–May)',[2,3,4],'#5f9e48'],['Summer (Jun–Aug)',[5,6,7],'#d9531e'],['Fall (Sep–Nov)',[8,9,10],'#b8860b']];
+ const curves=SEAS.map(([n,ms,c])=>({n,c,v:[...Array(24)].map((_,h)=>ms.reduce((a,m)=>a+S.monthly_profile[m][h],0)/ms.length)}));
+ $('#skey').innerHTML=curves.map(c=>`<span><b style="background:${c.c}"></b>${c.n}: peak hour ${fmt(Math.max(...c.v))} MW</span>`).join('');
+ const pk=S.monthly_peak,pi=pk.indexOf(Math.max(...pk));
+ $('#mnote2').textContent=`Annual peak ${fmt(S.annual_peak)} MW on ${S.annual_peak_when.replace(/ h(\d+)/,(m,h)=>`, hour ending ${h}:00`)}. 2025 energy ${fmt(S.energy_gwh)} GWh; average load ${fmt(S.energy_gwh*1000/S.hours)} MW; load factor ${Math.round(S.energy_gwh*1000/S.hours/S.annual_peak*100)}%.`;
+ const axes=(sv,w,h,pl,pb,ymax,step)=>{let o='';for(let v=0;v<=ymax;v+=step){const y=10+(h-10-pb)*(1-v/ymax);o+=`<line x1="${pl}" x2="${w-6}" y1="${y}" y2="${y}" stroke="currentColor" stroke-opacity=".12"/><text x="${pl-6}" y="${y+4}" text-anchor="end" font-size="11" fill="currentColor" opacity=".7">${v/1000}k</text>`}return o};
+ function drawLoad(){
+  for(const [id,fn] of [['#seas',seasDraw],['#mpk',pkDraw]]){const sv=$(id),w=sv.clientWidth||500;sv.setAttribute('viewBox',`0 0 ${w} 280`);sv.innerHTML=fn(w,280)}
+ }
+ function seasDraw(w,h){const pl=40,pb=24,ymax=24000;let o=axes(null,w,h,pl,pb,ymax,4000);
+  const X=i=>pl+(w-pl-10)*i/23,Y=v=>10+(h-10-pb)*(1-v/ymax);
+  for(let i=0;i<24;i+=3)o+=`<text x="${X(i)}" y="${h-6}" text-anchor="middle" font-size="11" fill="currentColor" opacity=".7">${i===0?'12a':i<12?i+'a':i===12?'12p':(i-12)+'p'}</text>`;
+  for(const c of curves)o+=`<polyline fill="none" stroke="${c.c}" stroke-width="3" stroke-linejoin="round" points="${c.v.map((v,i)=>X(i)+','+Y(v)).join(' ')}"/>`;
+  const sm=curves[2],mi=sm.v.indexOf(Math.max(...sm.v));o+=`<circle cx="${X(mi)}" cy="${Y(sm.v[mi])}" r="5" fill="#d9531e" stroke="#fff" stroke-width="2"/><text x="${X(mi)-8}" y="${Y(sm.v[mi])-10}" text-anchor="end" font-size="12" font-weight="700" fill="currentColor">Summer avg peak hour ${fmt(sm.v[mi])} MW</text>`;
+  return o}
+ function pkDraw(w,h){const pl=40,pb=24,ymax=24000;let o=axes(null,w,h,pl,pb,ymax,4000);const bw=(w-pl-10)/12;
+  pk.forEach((v,i)=>{const y=10+(h-10-pb)*(1-v/ymax);o+=`<rect x="${pl+i*bw+3}" y="${y}" width="${bw-6}" height="${h-pb-y}" rx="3" fill="${i===pi?'#d9531e':'var(--sce)'}"><title>${MON[i]} peak ${fmt(v)} MW</title></rect><text x="${pl+i*bw+bw/2}" y="${h-6}" text-anchor="middle" font-size="11" fill="currentColor" opacity=".7">${MON[i][0]}</text>`;
+   if(i===pi)o+=`<text x="${pl+i*bw+bw/2}" y="${y-6}" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">${fmt(v)}</text>`});
+  return o}
+ new ResizeObserver(drawLoad).observe($('#seas'));drawLoad();
+
+ // ---------- sector ----------
+ const SEC=[['Residential',27414312,4594415,'#2f7d68'],['Commercial',48211694,679872,'#3b6fb6'],['Industrial',4784643,23074,'#b8860b']];
+ const tot=SEC.reduce((a,s)=>a+s[1],0);
+ $('#sector').innerHTML=SEC.map(s=>`<div style="width:${s[1]/tot*100}%;background:${s[3]}" title="${s[0]}">${s[1]/tot>.08?s[0]+' '+Math.round(s[1]/tot*100)+'%':Math.round(s[1]/tot*100)+'%'}</div>`).join('');
+ $('#sect tbody').innerHTML=SEC.map(s=>`<tr><td><span class="chip" style="background:${s[3]}"></span>${s[0]}</td><td class="n">${(s[1]/1e6).toFixed(1)}</td><td class="n">${(s[1]/tot*100).toFixed(1)}%</td><td class="n">${fmt(s[2])}</td></tr>`).join('')+`<tr><td><b>Total</b></td><td class="n"><b>${(tot/1e6).toFixed(1)}</b></td><td class="n">100%</td><td class="n"><b>${fmt(SEC.reduce((a,s)=>a+s[2],0))}</b></td></tr>`;
+
+ // ---------- data center ----------
+ const DC=[['2025 planning-area peak',22157,'#5b6763'],['Dated transmission requests (pre-operational)',4800,'#d9531e'],['Undated or unconfirmed requests',1067,'#e9a07c'],['Withdrawn (Riverside County)',1300,'#b9b2a6']];
+ $('#dc').innerHTML=DC.map(d=>`<div class="r"><span>${esc(d[0])}</span><span class="t"><i style="width:${d[1]/22157*100}%;background:${d[2]}"></i></span><span class="v">${(d[1]/1000).toFixed(1)} GW${d[0].startsWith('2025')?'':' · '+Math.round(d[1]/22157*100)+'%'}</span></div>`).join('');
+
+ // ---------- tables ----------
+ $('#ties tbody').innerHTML=TIES.map(t=>`<tr><td><span class="chip" style="background:${t.c}"></span><b>${esc(t.path)}</b></td><td>${esc(t.name)}</td><td>${esc(t.nb)}</td><td>${esc(t.kv)}</td><td>${esc(t.rate)}</td></tr>`).join('');
+ const NB=[['Pacific Gas & Electric','CAISO','14328'],['LADWP','LADWP','11208'],['SDG&E','CAISO','16609'],['Imperial Irrigation District','IID','9216'],['NV Energy (Nevada Power)','Nevada Power','13407'],['Arizona Public Service','APS','803'],['Mohave Electric Cooperative','WAPA Desert Southwest','21538'],['Valley Electric Assn.','Nevada Power (per HIFLD)','19840'],['Anaheim','CAISO','590'],['Riverside','CAISO','16088'],['Glendale','LADWP','7294'],['Pasadena','CAISO','14534'],['Burbank','LADWP','2507'],['Vernon','CAISO','19798'],['Bear Valley Electric','CAISO','17612'],['Colton','CAISO','4003'],['Azusa','CAISO','1050']];
+ $('#nbr tbody').innerHTML=NB.map(([n,b,id])=>{const s=STATS[id];return `<tr><td>${esc(n)}</td><td>${esc(b)}</td><td class="n">${s[0]}</td><td class="n">${s[1]}</td><td class="n">${s[2]}</td></tr>`}).join('');
+ const SRC=[['Service territories','HIFLD retail service territories (ORNL), hosted by PNNL','https://eedgis.pnnl.gov/arcgis/rest/services/Hosted/Electric_Service_Territories/FeatureServer/0','Boundaries, utility list, neighbor stats'],['Hourly load','EIA-930 balancing-authority subregion data, 2025','https://www.eia.gov/electricity/gridmonitor/about','Seasonal curves, monthly and annual peak'],['Sales by class','EIA-861, 2024','https://www.eia.gov/electricity/data/eia861/','Residential/commercial/industrial split, customers'],['Path ratings','WECC 2026 Path Rating Catalog, public','https://www.wecc.org/sites/default/files/documents/progress_report/2026/2026%20Path%20Rating%20Catalog%20Public.pdf','Intertie limits'],['Data center requests','SCE filing to CEC (2024 IEPR), via New Project Media','https://newprojectmedia.com/?p=18063','Request totals and status'],['Highways','Natural Earth 1:10m roads','https://www.naturalearthdata.com/','Interstates, US and state routes'],['Cities','2020 Census places (TIGERweb)','https://tigerweb.geo.census.gov/','Cities over 10,000 people'],['Solar / wind','NREL NSRDB, WIND Toolkit; Alta Wind data','https://nsrdb.nrel.gov/','Firming calculator inputs']];
+ $('#src tbody').innerHTML=SRC.map(([a,b,u,c])=>`<tr><td>${esc(a)}</td><td><a href="${esc(u)}">${esc(b)}</a></td><td>${esc(c)}</td></tr>`).join('');
+
+ // ---------- firming ----------
+ const GHI={barstow:[2.83,3.92,5.39,6.48,7.50,8.33,7.76,7.52,6.32,4.97,3.78,3.11]};GHI.blythe=GHI.barstow.map(v=>v*5.75/5.66);GHI.antelope=GHI.barstow.map(v=>v*5.60/5.66);
+ const DAYLEN=[10.0,10.8,11.9,13.1,14.0,14.5,14.3,13.5,12.4,11.3,10.3,9.8],WSEAS=[0.80,0.90,1.10,1.25,1.30,1.30,1.25,1.10,0.90,0.80,0.70,0.70],WCF={teh:.235,sgp:.28};
+ $('#design').innerHTML+=MON.map((m,i)=>`<option value="${i+1}">${m} average day</option>`).join('');
+ const prof=(m,Sv,Wm,site,ws)=>{const e=GHI[site][m]*1.25*0.84*1.3*Sv,dl=DAYLEN[m];const sh=[...Array(24)].map((_,h)=>Math.max(0,Math.sin(Math.PI*(h+.5-(12-dl/2))/dl)));const k=e/sh.reduce((a,b)=>a+b,0);return {pv:sh.map(s=>Math.min(Sv,k*s)),w:[...Array(24)].map((_,h)=>Wm*WCF[ws]*WSEAS[m]*(1+.35*Math.cos(2*Math.PI*(h-20)/24)))}};
+ const avgProf=(Sv,Wm,site,ws)=>{const ps=MON.map((_,m)=>prof(m,Sv,Wm,site,ws));const av=k=>[...Array(24)].map((_,h)=>ps.reduce((a,p)=>a+p[k][h],0)/12);return {pv:av('pv'),w:av('w')}};
+ const dayOf=(d,Sv,Wm,site,ws)=>d==0?avgProf(Sv,Wm,site,ws):prof(d-1,Sv,Wm,site,ws);
+ const balance=(Ld,p,rte)=>{let def=0,sur=0,pkk=0;for(let h=0;h<24;h++){const g=p.pv[h]+p.w[h];if(g<Ld){def+=Ld-g;pkk=Math.max(pkk,Ld-g)}else sur+=g-Ld}return {def,sur:sur*rte,pk:pkk}};
+ const simulate=(Ld,p,Pw,E,rte)=>{let soc=E/2,served=0,dis=[],un=[];for(let d=0;d<2;d++){dis=[];un=[];served=0;for(let h=0;h<24;h++){const g=p.pv[h]+p.w[h];if(g>=Ld){soc+=Math.min(g-Ld,Pw,(E-soc)/rte)*rte;dis.push(0);un.push(0);served+=Ld}else{const need=Ld-g,dd=Math.min(need,Pw,soc);soc-=dd;dis.push(dd);un.push(need-dd);served+=g+dd}}}return {frac:served/(24*Ld),dis,un}};
+ function run(){
+  const Ld=+$('#Ln').value||0,Sv=+$('#Sn').value||0,Wm=+$('#Wn').value||0,site=$('#site').value,ws=$('#wsite').value,rte=(+$('#rte').value||87)/100,d=+$('#design').value;if(Ld<=0)return;
+  const p=dayOf(d,Sv,Wm,site,ws),b=balance(Ld,p,rte),E=Math.min(b.def,b.sur);
+  let Pw=b.pk;{const g=p.pv.map((v,i)=>v+p.w[i]),need=E/rte,cap=x=>g.reduce((a,v)=>a+Math.min(Math.max(v-Ld,0),x),0);if(cap(Pw)<need){let lo=Pw,hi=Math.max(Pw,...g);for(let k=0;k<40;k++){const m=(lo+hi)/2;cap(m)>=need?hi=m:lo=m}Pw=hi}}
+  const months=MON.map((_,m)=>simulate(Ld,prof(m,Sv,Wm,site,ws),Pw,E,rte).frac),annual=months.reduce((a,v)=>a+v,0)/12,des=simulate(Ld,p,Pw,E,rte),short=Math.max(0,b.def-b.sur);
+  $('#res').innerHTML=[[fmt(Pw)+' MW','battery power'],[fmt(E)+' MWh','battery energy ('+(Pw>0?(E/Pw).toFixed(1):'0')+' h)'],[(Pw/Math.max(Sv+Wm,1)*100).toFixed(0)+'%','battery MW as share of new solar + wind MW'],[(annual*100).toFixed(0)+'%','of annual load served'],[short>0?fmt(short)+' MWh/day':'None','design-day shortfall from grid'],[fmt(Sv*6+Wm+E/40)+' ac','approx. direct land need']].map(([x,s])=>`<div><b>${x}</b><span>${s}</span></div>`).join('');
+  $('#dayt').textContent=(d==0?'Annual-average day':MON[d-1]+' average day')+`: ${fmt(Ld)} MW flat load (MW by hour)`;
+  const sv=$('#day'),w=sv.clientWidth||600,h=240,pl=44,pb=22,pt=10,gg=p.pv.map((v,i)=>v+p.w[i]),ymax=Math.max(Ld*1.15,...gg.map((v,i)=>v+des.dis[i]+des.un[i]))*1.05,X=i=>pl+i*(w-pl-8)/24,Y=v=>pt+(h-pt-pb)*(1-v/ymax),bw=(w-pl-8)/24-2;let o='';
+  for(let t=0;t<=4;t++){const v=ymax*t/4,y=Y(v);o+=`<line x1="${pl}" x2="${w-8}" y1="${y}" y2="${y}" stroke="currentColor" stroke-opacity=".12"/><text x="${pl-6}" y="${y+4}" text-anchor="end" font-size="11" fill="currentColor" opacity=".7">${Math.round(v)}</text>`}
+  for(let i=0;i<24;i++){let acc=0;for(const [v,c] of [[p.w[i],'#3aa0c8'],[p.pv[i],'#FFD046'],[des.dis[i],'#6a4fb3'],[des.un[i],'#c8371e']]){if(v<=0)continue;o+=`<rect x="${X(i)+1}" y="${Y(acc+v)}" width="${bw}" height="${Y(acc)-Y(acc+v)}" fill="${c}"/>`;acc+=v}if(i%3==0)o+=`<text x="${X(i)+bw/2}" y="${h-6}" text-anchor="middle" font-size="11" fill="currentColor" opacity=".7">${i}h</text>`}
+  o+=`<line x1="${pl}" x2="${w-8}" y1="${Y(Ld)}" y2="${Y(Ld)}" stroke="currentColor" stroke-width="2"/><text x="${w-10}" y="${Y(Ld)-5}" text-anchor="end" font-size="12" fill="currentColor">Load ${fmt(Ld)} MW</text>`;sv.setAttribute('viewBox',`0 0 ${w} ${h}`);sv.innerHTML=o;
+  $('#months').innerHTML=months.map((v,i)=>`<div><i class="${v<.995?'short':''}" style="height:${Math.max(2,v*100)}%" title="${MON[i]}: ${(v*100).toFixed(0)}%"></i>${MON[i][0]}</div>`).join('');
+  const lows=months.map((v,i)=>[v,MON[i]]).filter(x=>x[0]<.995);$('#mnote').textContent=lows.length?`Short of 100% in ${lows.map(x=>x[1]+' ('+(x[0]*100).toFixed(0)+'%)').join(', ')}: those months need grid purchases or firm backup.`:'Every month is fully served on its average day.';
+ }
+ const pair=(r,n)=>{$(r).addEventListener('input',()=>{$(n).value=$(r).value;run()});$(n).addEventListener('input',()=>{$(r).value=$(n).value;run()})};
+ pair('#L','#Ln');pair('#S','#Sn');pair('#Wd','#Wn');for(const s of ['#site','#wsite','#design','#rte'])$(s).addEventListener('input',run);
+ $('#auto').onclick=()=>{const Ld=+$('#Ln').value,Wm=+$('#Wn').value,site=$('#site').value,ws=$('#wsite').value,rte=(+$('#rte').value||87)/100,d=+$('#design').value;let lo=0,hi=Ld*40;for(let k=0;k<50;k++){const m=(lo+hi)/2,b=balance(Ld,dayOf(d,m,Wm,site,ws),rte);b.sur>=b.def?hi=m:lo=m}const Sv=Math.ceil(hi/10)*10;$('#Sn').value=Sv;$('#S').value=Math.min(Sv,+$('#S').max);run()};
+ $('#reset').onclick=()=>{for(const [r,n,v] of [['#L','#Ln',300],['#S','#Sn',1100],['#Wd','#Wn',0]]){$(r).value=v;$(n).value=v}$('#design').value=0;$('#rte').value=87;$('#site').value='barstow';$('#wsite').value='teh';run()};
+ new ResizeObserver(run).observe($('#day'));run();
+}
+}
+</script>
+</body>
+</html>

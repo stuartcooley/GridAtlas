@@ -1,0 +1,89 @@
+# Grid Atlas - progress and plan
+
+## Done (Dec 14, 2026)
+- SCE interface published as a Claude artifact "Grid Atlas: Southern California Edison"
+  (https://claude.ai/artifact/VrhhjpqRYKwWR7vJq954Mo); copy in sce_atlas.html.
+- Map: HIFLD territories (via PNNL), neighbors, schematic interties and substations,
+  solar and wind zones, edge labels for neighbors and balancing authorities.
+- Firming calculator (solar + wind + battery for a flat data center load); same model in gridatlas.py.
+- Intertie ratings from the WECC 2026 Path Rating Catalog (public PDF):
+  Path 26 4,000/3,000; Path 46 12,250 both ways; Path 42 750 E-W; Path 41 1,600; Path 61 2,400/900;
+  Path 65 3,220/3,100; Path 60 56; Path 44 deleted 2015.
+- Summary spreadsheet: "Grid Atlas: SCE Summary" (https://claude.ai/artifact/4RcVVhsREVZZqmT8Y2z7Vd).
+
+## Done (Dec 15, 2026): look session v2
+- Artifact renamed "Grid Atlas" (same link). Opens on a US map + search over 2,949 HIFLD utilities; SCE live.
+- SCE map: Natural Earth highways (interstates, US routes; state routes at zoom >=1.5x),
+  2020 Census cities >=10k (shown by zoom: 100k+, 25k+, 10k+), label collision, hover boxes everywhere.
+- Load: EIA-930 SCE subregion 2025 -> seasonal typical-day curves + monthly peaks
+  (peak 22,157 MW, Aug 22 2025, hour ending 18; 107,042 GWh; load factor 55%).
+- Sector split: EIA-861 2024, SCE bundled + delivery: residential 34.1%, commercial 60.0%, industrial 6.0% of 80.4 TWh.
+- Data center panel: ~4.8 GW dated transmission requests (22% of peak), 1.1 GW undated/unconfirmed,
+  1.3 GW withdrawn (SCE filing to CEC, 2024 IEPR, via New Project Media Mar 17 2026). Contracted load not disclosed.
+- Site files: Grid Atlas/site (index.html + data/). Serve with `py -m http.server` to open locally.
+- Preferences chosen: US map + search; dense map detail; seasonal curves + monthly peaks; screen-share audience.
+
+## Previously planned look session (now done)
+1. Opening screen: pick a state, then a utility (SCE live, others "coming").
+2. Highways and cities that add detail as you zoom (Natural Earth + Census TIGER, stored with the page).
+3. Load shape: latest-year typical-day curve, annual and by season (CAISO zone data for SCE).
+4. Sector split: residential / commercial / industrial from EIA-861, delivery-only (CCA) customers included.
+5. Data center panel: requested vs contracted GW and % of peak, each with source and date.
+6. Hover boxes on lines, paths and cities.
+
+## Then: data session
+- Path and border flows: last year's average and peak MW and hours near the limit
+  (EIA-930 balancing-authority interchange; CAISO intertie schedules).
+- Lines inside the territory: voltage, owner, typical capability by voltage class (marked as estimate).
+  Line-by-line flows are protected (CEII) and not public.
+- City loads: exact for city-owned utilities (EIA-861); estimates for SCE-served cities (NREL SLOPE),
+  marked as estimates.
+
+## Later: national rollout (~20-25 sessions)
+Generalize page -> national data store on this PC -> automatic interties -> NREL solar/wind per utility
+-> review states in batches. Start with data center states: VA, TX, GA, AZ, OH, OR, NV.
+
+## Working notes
+- The Claude workspace cannot reach eedgis.pnnl.gov, EIA or CAISO; fetch through the built-in browser
+  or run gridatlas.py on this PC.
+- Artifact pages cannot load outside map tiles; ship map data as the page's own files.
+
+## Done (Dec 15, 2026, afternoon): national Level A
+- atlas_national.py `download` ran on this PC (~1 min): 2,949 territories, EIA-861 2024, EIA-930 2025
+  (53 BAs + 83 subregions), 4,162 Census cities, Natural Earth roads/states -> Grid Atlas/data.
+- `packs` builds 51 state files (site/data/packs, 15 MB total, ~10 s). Run run_packs.bat to rebuild.
+- Every utility now opens an automated page (#st-id), labeled "Automated, not yet reviewed".
+  97% of in-state utility entries have a load shape (own RTO zone where EIA-930 has one, e.g. PJM:PEP, NYIS:ZONJ;
+  otherwise the whole balancing authority).
+- Known gaps: Texas delivery utilities have no EIA-861 sales (retail providers report instead);
+  HIFLD boundaries put a few utilities in states they barely touch; HIFLD peak values are 2020.
+
+## Next
+- Level B review, data center states first (VA, TX, GA, AZ, OH, OR, NV): interties + ratings, data center requests,
+  NREL solar/wind and the firming calculator on automated pages.
+- Data session for SCE: path flows (EIA-930 interchange), city load estimates.
+
+## Level B reviews: 5 states per session (started 2026-12-15)
+
+How a review works: one file per state in site/data/reviews/ST.json for the main utility (data center figures with dates and links,
+rules and markets, NERC risk, neighbors, approximate solar/wind for the firming calculator, notes). The page shows a gold
+"Reviewed" badge and replaces the "Coming in reviewed version" box. reviews/index.json lists what is done.
+
+Also fixed this session: EIA-930 spike errors (8 areas, e.g. AVA 810,948 MW). atlas_national.py now drops any month that
+peaks above 2x the median month (real summer peaks top out near 1.9x), so rebuilt packs stay clean.
+
+Done
+- Batch 1 (2026-12-15): VA Dominion, TX Oncor, GA Georgia Power, OH AEP Ohio, AZ APS
+- Batch 2 (2026-12-15): PA PPL Electric, IN Indiana Michigan Power, LA Entergy Louisiana, WI We Energies, MS Entergy Mississippi
+- Batch 3 (2026-12-15): IL ComEd, NC Duke Energy Carolinas, UT Rocky Mountain Power, WV Appalachian Power, NV NV Energy (both utilities)
+- Batch 4 (2026-12-15): OR Portland General, WA Puget Sound Energy, IA MidAmerican, MO Ameren Missouri, MI DTE Electric
+  (Also fixed: a review can now override a utility's load area, e.g. Utah PacifiCorp shows PACE, not PACW.)
+
+Queue (ordered by data center pressure)
+- Batch 5: SC Dominion SC, KY Kentucky Utilities, TN TVA (distributors), OK PSO, NM PNM
+- Batch 6+: remaining states, largest utility first
+
+Still open for every review
+- Solar values are approximate typical-year figures; pull NREL site data (the NREL API was unreachable from the cloud
+  workspace and the built-in browser on 2026-12-15; try from this PC).
+- Intertie ratings for non-WECC utilities (needs an RTO transmission source).

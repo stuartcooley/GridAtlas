@@ -1,0 +1,92 @@
+{
+"state": "WI",
+"reviewed": "2026-12-15",
+"utilities": {
+"20847": {
+"headline": "We Energies is adding about 3.9 GW of new demand in five years, mostly Microsoft in Mount Pleasant and the Vantage/OpenAI campus in Port Washington.",
+"nerc": [
+"MISO",
+"High from winter 2028"
+],
+"dc": [
+[
+"Large-load growth in WEC five-year plan",
+"3.9 GW",
+"Q4 2025 / May 2026",
+"WEC Energy earnings (via Yahoo Finance)",
+"https://finance.yahoo.com/news/wec-energy-group-q4-earnings-080645757.html"
+],
+[
+"Vantage Lighthouse (Stargate), Port Washington",
+"~1.3 GW near term",
+"2026",
+"same",
+""
+],
+[
+"Microsoft Mount Pleasant expansion",
+"+500 MW added to forecast (15 more buildings)",
+"2026",
+"same",
+""
+],
+[
+"New supply proposed for data centers",
+"~3 GW: 1.1 GW solar, 180 MW battery, 1.4 GW gas, $5.4B",
+"Nov 2025",
+"BizTimes",
+"https://biztimes.com/we-energies-seeks-approval-for-5-4-billion-in-new-energy-projects-for-data-centers/"
+]
+],
+"policy": [
+"Wisconsin PSC rejected a proposal that would have shared some data center costs with other customers (2026).",
+"State energy assessment: over 70% of 2026\u20132032 peak growth is tied to data center projects."
+],
+"neighbors": [
+[
+"Wisconsin Public Service (WEC)",
+"MISO",
+"Northeast Wisconsin"
+],
+[
+"Alliant / MGE",
+"MISO",
+"Southern and central Wisconsin"
+],
+[
+"ComEd",
+"PJM",
+"Illinois, south"
+],
+[
+"Xcel Energy",
+"MISO",
+"West"
+]
+],
+"ghi": [
+1.8,
+2.7,
+3.8,
+4.8,
+5.8,
+6.3,
+6.2,
+5.3,
+4.1,
+2.8,
+1.8,
+1.4
+],
+"ghi_label": "Milwaukee",
+"lat": 43.0,
+"wind_cf": 0.33,
+"wind_note": "Upper Midwest wind, about 33% capacity factor (approximate).",
+"notes": [
+"Load shape shown is all of MISO."
+],
+"reviewed": "2026-12-15",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+}
+}
+}

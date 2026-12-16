@@ -1,0 +1,100 @@
+{
+"state": "VA",
+"reviewed": "2026-12-15",
+"utilities": {
+"19876": {
+"headline": "Dominion carries the largest data center pipeline in the country. New grid service is years out, and PJM is short of capacity.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"dc": [
+[
+"Data center capacity in contracting",
+"54.9 GW",
+"Q3 2026",
+"Dominion Q3 2026 earnings (via Data Center Dynamics)",
+"https://datacenterdynamics.com/en/news/dominion-energy-reports-549gw-of-data-center-demand-in-various-stages-of-contracting"
+],
+[
+"\u2026of which under electric service agreements",
+"12 GW",
+"Q3 2026",
+"same",
+""
+],
+[
+"By stage, July 2026",
+"12 GW ESA \u00b7 9.4 GW CLOA \u00b7 32.4 GW ELOA",
+"Jul 2026",
+"Zacks summary of Dominion Q2 2026",
+"https://www.zacks.com/stock/news/3001244/"
+],
+[
+"Data center billing peak",
+"4.8 GW",
+"Aug 2026",
+"Dominion 20-year forecast to PJM",
+"https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2026/20260929/20260929-item-5ai---dominion_energy.pdf"
+],
+[
+"New data centers with assigned energization dates",
+"25 GW through 2031",
+"May 2026",
+"Dominion GS-5 report",
+"https://sustainability.dominionenergy.com/GS-5%20Large%20Load%20Rate%20Class%20Report.pdf"
+]
+],
+"policy": [
+"GS-5 large-load rate class (25 MW+) starts Jan 1, 2027: 14-year contracts, collateral, minimum demand charges.",
+"PJM 2028/29 capacity auction cleared at the $325/MW-day cap and fell 6.8 GW short of the reliability target."
+],
+"neighbors": [
+[
+"Pepco (PEP zone)",
+"PJM",
+"DC and Maryland suburbs; same eastern-PJM import limits"
+],
+[
+"Allegheny: Potomac Edison / Mon Power (AP)",
+"PJM",
+"Path for western generation"
+],
+[
+"Appalachian Power (AEP)",
+"PJM",
+"Western Virginia"
+],
+[
+"Duke Energy Progress",
+"SERC-East",
+"Across the North Carolina line"
+]
+],
+"ghi": [
+2.3,
+3.1,
+4.2,
+5.2,
+5.8,
+6.2,
+6.0,
+5.4,
+4.5,
+3.4,
+2.4,
+2.0
+],
+"ghi_label": "Northern Virginia",
+"lat": 38.9,
+"wind_cf": 0,
+"wind_note": "Onshore wind is weak; Dominion's 2.6 GW offshore project (CVOW) serves the system, not single sites.",
+"notes": [
+"Winter-peaking zone: the 2025 DOM peak came on a January morning, when solar gives nothing.",
+"A worked 1 GW site screen for Loudoun / Prince William exists (Dec 2026)."
+],
+"reviewed": "2026-12-15",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+}
+}
+}

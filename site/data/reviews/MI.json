@@ -1,0 +1,92 @@
+{
+"state": "MI",
+"reviewed": "2026-12-15",
+"utilities": {
+"5109": {
+"headline": "DTE has 2.4 GW of signed data center load, led by the 1.4 GW Oracle/OpenAI campus in Saline Township, with batteries paid for by the customer.",
+"nerc": [
+"MISO",
+"High from winter 2028"
+],
+"dc": [
+[
+"Executed data center agreements",
+"2.4 GW (Oracle 1.4 GW + Google 1 GW)",
+"Q3 2026",
+"DTE (via Data Center Dynamics)",
+"https://www.datacenterdynamics.com/en/news/dte-energy-ups-five-year-utility-investment-plan-to-44bn-cites-data-center-demand"
+],
+[
+"Further pipeline",
+"5\u20136 GW, ~2 GW in advanced talks",
+"Q3 2026",
+"same",
+""
+],
+[
+"Oracle/OpenAI \"The Barn\", Saline Twp.",
+"1,383 MW; fully energized late 2028",
+"2026",
+"Michigan PSC",
+"https://www.michigan.gov/mpsc/commission/news-releases/2026/03/27/mpsc-goes-big-on-batteries"
+],
+[
+"Customer-funded batteries for that campus",
+"1,383 MW of DTE-owned storage (332 MW approved first)",
+"Mar 2026",
+"same",
+""
+]
+],
+"policy": [
+"MPSC conditions: 19-year minimum contract, 80% minimum billing demand, termination payments; DTE bears any unrecovered cost.",
+"DTE's proposed two-year rate freeze depends on the Oracle campus starting on time."
+],
+"neighbors": [
+[
+"Consumers Energy",
+"MISO",
+"Western and central Michigan"
+],
+[
+"FirstEnergy Ohio (Toledo Edison)",
+"PJM",
+"South"
+],
+[
+"Hydro One (Ontario)",
+"NPCC",
+"East, via Detroit\u2013Windsor ties"
+],
+[
+"ITC Transmission",
+"MISO",
+"DTE's transmission owner"
+]
+],
+"ghi": [
+1.7,
+2.6,
+3.7,
+4.8,
+5.8,
+6.3,
+6.2,
+5.4,
+4.3,
+2.9,
+1.8,
+1.4
+],
+"ghi_label": "Detroit",
+"lat": 42.3,
+"wind_cf": 0.33,
+"wind_note": "Michigan Thumb wind, about 33% (approximate).",
+"notes": [
+"DTE says its existing plants plus the customer-funded storage can serve Saline without new baseload generation."
+],
+"reviewed": "2026-12-15",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+}
+}
+}

@@ -1,0 +1,85 @@
+{
+"state": "OR",
+"reviewed": "2026-12-15",
+"utilities": {
+"15248": {
+"headline": "Data centers have been PGE's main growth for a decade; Oregon's POWER Act now puts them in their own rate class paying about 29% more.",
+"nerc": [
+"WECC-Northwest",
+"High from 2029"
+],
+"dc": [
+[
+"Data centers as share of Oregon IOU load",
+"~15% now, ~25% by 2030",
+"2026",
+"Oregon PUC POWER Act report",
+"https://www.oregon.gov/puc/forms/Forms%20and%20Reports/2026%20POWER%20Act%20Legislative%20Report.pdf"
+],
+[
+"Capacity freed for Hillsboro data centers",
+"80+ MW in 2026; 400+ MW by 2029",
+"Oct 2025",
+"PGE / GridCARE (via T&D World)",
+"https://www.tdworld.com/reliability-and-resiliency/news/55322265/portland-general-electric-and-gridcare-advance-data-center-power-capacity-in-oregon"
+],
+[
+"Industrial load growth",
+"~11% year over year, mostly data centers",
+"Q3 2026",
+"PGE Q3 2026",
+"https://www.panabee.com/news/portland-general-electric-earnings-q3-2026"
+]
+],
+"policy": [
+"Schedule 96 (OPUC, May 2026): data center class pays minimum generation and transmission demand at 90% of contracted capacity.",
+"New data center load must not push PGE out of compliance with Oregon's HB 2021 clean-energy targets."
+],
+"neighbors": [
+[
+"Pacific Power (PacifiCorp)",
+"WECC-Northwest",
+"Rest of Oregon"
+],
+[
+"Bonneville Power Administration",
+"WECC-Northwest",
+"Federal transmission and hydro"
+],
+[
+"Northwest Natural (gas)",
+"\u2014",
+"Gas supply"
+],
+[
+"PG&E (via California-Oregon Intertie)",
+"WECC-CA/MX",
+"South"
+]
+],
+"ghi": [
+1.2,
+2.0,
+3.2,
+4.4,
+5.5,
+6.1,
+6.8,
+5.9,
+4.4,
+2.6,
+1.4,
+1.0
+],
+"ghi_label": "Portland / Hillsboro",
+"lat": 45.5,
+"wind_cf": 0.33,
+"wind_note": "Columbia Gorge wind, about 33% (approximate).",
+"notes": [
+"Dark, wet winters make solar a poor fit for firming here; hydro and wind carry the region."
+],
+"reviewed": "2026-12-15",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+}
+}
+}
