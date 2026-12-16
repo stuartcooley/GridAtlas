@@ -38,6 +38,7 @@ button,select,input{font:inherit}
 .logo{font-weight:700;font-size:20px;color:#fff;text-decoration:none;display:flex;gap:8px;align-items:center}
 .logo i{width:14px;height:14px;border-radius:3px;background:var(--sun);display:inline-block}
 .crumb{color:#cfd8d4;font-size:15px}
+.layers{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:14px;margin-top:8px;color:var(--mut)}.layers label{display:inline-flex;gap:6px;align-items:center;color:var(--ink);cursor:pointer;min-height:32px}.layers input{width:18px;height:18px;accent-color:#006A53}
 .homebtn{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;background:var(--sun);color:#13201d;font-weight:700;text-decoration:none;font-size:14px}.homebtn[hidden]{display:none}.homebtn:hover{filter:brightness(1.05)}
 .find{position:relative;margin-left:auto;width:min(420px,100%)}
 .find input{width:100%;min-height:44px;border-radius:10px;border:1px solid #ffffff40;background:#ffffff14;color:#fff;padding:0 14px;font-size:16px}
@@ -306,7 +307,8 @@ header.g .sub{opacity:.88;font-size:15px;margin-top:4px}
  <p class="lead">Hover for details; click to pin. Zoom in for state highways and smaller cities. Boundaries are approximate (HIFLD).</p>
  <div class="mapgrid">
   <div><div class="mapbox"><svg id="gmap" role="img" aria-label="Utility territory map"></svg>
-   <div class="tools"><button id="gzin" aria-label="Zoom in">+</button><button id="gzout" aria-label="Zoom out">−</button><button id="gzre" aria-label="Reset view" style="font-size:15px">⟲</button></div><div class="zlab" id="gzlab"></div></div></div>
+   <div class="tools"><button id="gzin" aria-label="Zoom in">+</button><button id="gzout" aria-label="Zoom out">−</button><button id="gzre" aria-label="Reset view" style="font-size:15px">⟲</button></div><div class="zlab" id="gzlab"></div></div>
+   <div class="layers" role="group" aria-label="Map layers"><span>Show:</span><label><input type="checkbox" id="lyOther"> Other utilities shaded</label><label><input type="checkbox" id="lyCity" checked> Cities</label><label><input type="checkbox" id="lyRoute" checked> Route numbers</label><label><input type="checkbox" id="lyRoad" checked> Highways</label></div></div>
   <aside class="card side" aria-live="polite"><div id="gDetail"></div><div class="legend" id="gLegend"></div></aside>
  </div>
 </div></section>
@@ -558,14 +560,21 @@ async function buildGen(st,id){
  const line=l=>'M'+l.map(([x,y])=>P(x,y).map(v=>v.toFixed(1)).join(',')).join('L');
  const svg=$('#gmap');svg.innerHTML='';let vb=[0,0,W,H];
  const g=k=>el('g',{},svg);
- const gb=g(),gt=g(),gr=g(),gc=g(),gl=g();
+ const gb=g(),gt=g(),gs=g(),gr=g(),gc=g(),gl=g();
  if(pk.land)el('path',{d:pk.land.map(ring).join(''),fill:'var(--land)',stroke:'#b9bcb6','stroke-width':.6,'vector-effect':'non-scaling-stroke'},gb);
- el('path',{d:pk.state_rings.map(ring).join(''),fill:pk.land?'none':'var(--land)',stroke:'#6f746e','stroke-width':1.6,'vector-effect':'non-scaling-stroke'},gb);
+ el('path',{d:pk.state_rings.map(ring).join(''),fill:pk.land?'none':'var(--land)',stroke:'none'},gb);
  const others=pk.utilities.filter(u=>u.id!==id).sort((a,b)=>(b.cust||0)-(a.cust||0));
  const uHTML=u=>`<b>${esc(tidy(u.name))}</b><span>${esc(tidy(u.type||''))} · ${esc(u.ba||tidy(u.ctrl||''))}</span><span>${u.cust?fmt(u.cust)+' customers':''}${u.sales&&u.sales.tot_mwh?' · '+(u.sales.tot_mwh/1e6).toFixed(1)+' TWh':''}</span>`;
  for(const u of [...others].reverse().concat([me])){const sel=u.id===id;if(!u.rings.length)continue;
-  const p=el('path',{d:u.rings.map(ring).join(''),fill:sel?'#006A53':tc(u.type),'fill-opacity':sel?.6:u.serves?.32:.18,'fill-rule':'evenodd',stroke:sel?'#FFD046':'#fff','stroke-width':sel?2.2:.7,'vector-effect':'non-scaling-stroke',tabindex:0,role:'button','aria-label':u.name},gt);
+  const p=el('path',{d:u.rings.map(ring).join(''),fill:sel?'#006A53':tc(u.type),'fill-opacity':sel?.6:u.serves?.32:.18,'fill-rule':'evenodd',stroke:sel?'#FFD046':'#fff','stroke-width':sel?2.2:.7,'vector-effect':'non-scaling-stroke',tabindex:0,role:'button','aria-label':u.name,class:sel?'tsel':'toth'},gt);
   hover(p,()=>uHTML(u));p.addEventListener('click',()=>gShow(u));}
+ {const d=pk.state_rings.map(ring).join('');el('path',{d,fill:'none',stroke:'#fff','stroke-width':5,'stroke-opacity':.85,'vector-effect':'non-scaling-stroke','pointer-events':'none'},gs);el('path',{d,fill:'none',stroke:'light-dark(#3b4542,#c9d3cf)','stroke-width':2.6,'vector-effect':'non-scaling-stroke','pointer-events':'none'},gs)}
+ const LY=(()=>{try{return JSON.parse(localStorage.getItem('ga_layers')||'{}')}catch(e){return{}}})();
+ const lyApply=()=>{const o=$('#lyOther').checked;for(const p of gt.querySelectorAll('.toth')){p.style.fillOpacity=o?'':'0';p.style.stroke=o?'':'light-dark(#8a918d,#6f7a76)';p.style.strokeOpacity=o?'':'.55'}
+  gc.style.display=$('#lyCity').checked?'':'none';gl.style.display=$('#lyRoute').checked?'':'none';gr.style.display=$('#lyRoad').checked?'':'none';
+  try{localStorage.setItem('ga_layers',JSON.stringify({o,c:$('#lyCity').checked,r:$('#lyRoute').checked,h:$('#lyRoad').checked}))}catch(e){}};
+ if('o' in LY){$('#lyOther').checked=LY.o;$('#lyCity').checked=LY.c;$('#lyRoute').checked=LY.r;$('#lyRoad').checked=LY.h}
+ for(const k of ['#lyOther','#lyCity','#lyRoute','#lyRoad'])$(k).onchange=lyApply;
  const RS={i:['#c0392b',2.1],us:['#7a5c3a',1.2],st:['#8f8a80',.8]};
  for(const k of ['st','us','i']){const d=pk.roads[k].map(line).join('');el('path',{d,fill:'none',stroke:'#fff','stroke-width':RS[k][1]+1.5,'stroke-opacity':.7,'vector-effect':'non-scaling-stroke',class:'g'+k},gr);el('path',{d,fill:'none',stroke:RS[k][0],'stroke-width':RS[k][1],'vector-effect':'non-scaling-stroke','stroke-linecap':'round',class:'g'+k},gr)}
  const cities=pk.cities.map(c=>{const [x,y]=P(c[4],c[3]);return [c[0],c[1],c[2],x,y]});
@@ -596,7 +605,7 @@ async function buildGen(st,id){
    el('rect',{x:b[0],y:b[1],width:w,height:fs*1.2,rx:3*px,fill:t==='i'?'#1f4e9c':'#fff',stroke:t==='i'?'#fff':'#333','stroke-width':1,'vector-effect':'non-scaling-stroke'},gl);
    const tx=el('text',{x,y:y+fs*.3,'text-anchor':'middle','font-size':fs,'font-weight':700,fill:t==='i'?'#fff':'#222'},gl);tx.textContent=lab;}
  }
- if(gRO)gRO.disconnect();gRO=new ResizeObserver(()=>lod());gRO.observe(svg);setVB();
+ if(gRO)gRO.disconnect();gRO=new ResizeObserver(()=>lod());gRO.observe(svg);setVB();lyApply();
  function gShow(u){const s=u.sales||{};$('#gDetail').innerHTML=`<span class="tag">${u.id===id?'This utility':'Neighbor'}</span><h3>${esc(tidy(u.name))}</h3><dl><dt>Type</dt><dd>${esc(tidy(u.type||''))}</dd><dt>Balancing authority</dt><dd>${esc(u.ba||tidy(u.ctrl||'n/a'))}</dd><dt>Customers</dt><dd>${u.cust?fmt(u.cust):'n/a'}</dd><dt>2024 sales</dt><dd>${s.tot_mwh?(s.tot_mwh/1e6).toFixed(2)+' TWh':'n/a'}</dd><dt>Summer peak</dt><dd>${u.peak?fmt(u.peak)+' MW (2020)':'n/a'}</dd></dl>${u.id!==id?`<p><a href="#${st.toLowerCase()}-${esc(u.id)}">Open this utility</a></p>`:''}`}
  gShow(me);
  const types=[...new Set(pk.utilities.map(u=>u.type))].filter(Boolean);
