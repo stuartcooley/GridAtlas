@@ -94,6 +94,19 @@ Still open for every review
 - Added to every state pack (atlas_national.py add_tlines) and drawn with a Transmission lines switch.
   At state view only 230 kV and up show; 115-161 kV appear when zoomed in. Highways restyled to grays.
 - Federal substation locations are no longer public (DHS, 2023); not included.
+
+## Client deliverables (standing note, 2026-12-15)
+Every assessment prepared for a client gets:
+1. An explanation page ("How to read this assessment") coaching best-practice interpretation of each chart and statistic
+   (load and net load duration curves, top-100 hours, peak-shaving storage curve, ramps, ELCC, reserve margin, NERC risk, capacity prices).
+2. A second, deeper analysis: how demand is met hour by hour from a real year's 8760 data (EIA-930 demand, generation by fuel,
+   interchange), with the site load added, plus a projection for future years (contracted load ramps, generation additions and
+   retirements, auction outcomes) with labeled assumptions and a low/base/high range.
+
+## 8760 module (started 2026-12-15)
+Plan: from data/raw EIA930 BALANCE 2025 files, compute per balancing area / zone: load duration curve, net load duration curve,
+top-100 net-load hours (month x hour), peak-shaving storage curve with longest shortfall, max 1-h and 3-h net-load ramps,
+and normalized hourly solar/wind shapes for an hourly firming mode. Store compact results in packs; raw stays local.
 - 8760 module built (2026-12-15): 136 areas, 39 solar/wind shape files. Cleaning: negative, >2x median, and one-hour glitches
   (EIA column typo "Solar witho..." handled). Ramps reported at the 99.9th percentile. Shown on every utility page as
   "A real year, hour by hour (2025)". Next: hourly firming mode using site shapes; explanation page; projections.
