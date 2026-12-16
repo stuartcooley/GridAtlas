@@ -27,6 +27,7 @@ a large flat load with solar, wind and batteries.
 | `site/` | The web app. `index.html` plus `data/` (state packs, reviews, national map data). Open with any static web server. |
 | `site/data/reviews/ST.json` | One hand-checked review per state; add a file and list it in `index.json` to publish a new one. |
 | `atlas_national.py` | Downloads national data and builds `site/data/packs/`. Cleans EIA-930 spike errors (any month above 2x the median month). |
+| `tlines.py`, `run_tlines.bat` | Fetches the archived HIFLD Open transmission-line layer, keeps 115 kV and up (voltage and owner only), writes `data/tlines115.json`. Run before `run_packs.bat`. |
 | `gridatlas.py`, `sources.yaml` | Original SCE pipeline and the list of every public source. |
 | `data/` | Processed inputs (Parquet / JSON). `data/raw/` is excluded from git; rebuild it with `run_atlas.bat`. |
 | `docs/` | Rendered figures. |
@@ -42,7 +43,7 @@ To view locally: `py -m http.server` inside `site/`, then open http://localhost:
 ## Data sources
 
 EIA-861 and EIA-930 (U.S. Energy Information Administration), HIFLD electric retail service
-territories (hosted by PNNL), U.S. Census TIGERweb, Natural Earth, WECC path ratings, NERC 2025
+territories (hosted by PNNL), HIFLD Open transmission lines (archived after HIFLD Open closed in Aug 2025, by SeerAI on Source Cooperative, CC BY 4.0), U.S. Census TIGERweb, Natural Earth, WECC path ratings, NERC 2025
 Long-Term Reliability Assessment. Data center figures in reviews cite their own sources and dates.
 All are public; check each source's terms before redistributing.
 

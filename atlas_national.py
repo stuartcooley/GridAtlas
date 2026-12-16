@@ -338,6 +338,29 @@ def clean_load(lp: dict) -> dict:
     return lp
 
 
+
+def add_tlines(pack: dict) -> dict:
+    """Attach transmission lines (>= 115 kV) that touch this pack's map box. Needs data/tlines115.json (tlines.py)."""
+    src = DATA / "tlines115.json" if "DATA" in globals() else Path(__file__).resolve().parent / "data" / "tlines115.json"
+    if not src.exists():
+        return pack
+    global _TL
+    try:
+        _TL
+    except NameError:
+        _TL = json.loads(src.read_text())
+    x0, y0, x1, y1 = pack["bbox"]
+    owners, oidx, rows = [], {}, []
+    for kv, oi, cs in _TL["lines"]:
+        if not any(x0 <= x <= x1 and y0 <= y <= y1 for x, y in cs):
+            continue
+        o = _TL["owners"][oi]
+        if o not in oidx:
+            oidx[o] = len(owners); owners.append(o)
+        rows.append([kv, oidx[o], cs])
+    pack["tlines"], pack["towners"], pack["tsource"] = rows, owners, _TL.get("source", "")
+    return pack
+
 def packs(only: list[str] | None = None) -> None:
     import geopandas as gpd
     import pandas as pd
@@ -434,6 +457,7 @@ def packs(only: list[str] | None = None) -> None:
         out = PACKS / f"{st}.json"
         if pack.get("loads"):
             pack["loads"] = {k: clean_load(v) for k, v in pack["loads"].items()}
+        pack = add_tlines(pack)
         out.write_text(json.dumps(pack, separators=(",", ":"), allow_nan=False))
         log(f"{st}: {sum(u['serves'] for u in utils)} utilities, {len(cs)} cities -> {out.stat().st_size / 1e6:.2f} MB")
     built = sorted(p.stem for p in PACKS.glob("??.json"))

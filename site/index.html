@@ -39,6 +39,7 @@ button,select,input{font:inherit}
 .logo i{width:14px;height:14px;border-radius:3px;background:var(--sun);display:inline-block}
 .crumb{color:#cfd8d4;font-size:15px}
 .layers{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:14px;margin-top:8px;color:var(--mut)}.layers label{display:inline-flex;gap:6px;align-items:center;color:var(--ink);cursor:pointer;min-height:32px}.layers input{width:18px;height:18px;accent-color:#006A53}
+.tlkey{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;font-size:12.5px;color:var(--mut);margin-top:4px}.tlkey i{display:inline-block;width:22px;height:2px;margin-right:5px;vertical-align:middle;border-radius:1px}.tlkey[hidden]{display:none}.tlnote{font-style:italic}
 .homebtn{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;background:var(--sun);color:#13201d;font-weight:700;text-decoration:none;font-size:14px}.homebtn[hidden]{display:none}.homebtn:hover{filter:brightness(1.05)}
 .find{position:relative;margin-left:auto;width:min(420px,100%)}
 .find input{width:100%;min-height:44px;border-radius:10px;border:1px solid #ffffff40;background:#ffffff14;color:#fff;padding:0 14px;font-size:16px}
@@ -308,7 +309,8 @@ header.g .sub{opacity:.88;font-size:15px;margin-top:4px}
  <div class="mapgrid">
   <div><div class="mapbox"><svg id="gmap" role="img" aria-label="Utility territory map"></svg>
    <div class="tools"><button id="gzin" aria-label="Zoom in">+</button><button id="gzout" aria-label="Zoom out">−</button><button id="gzre" aria-label="Reset view" style="font-size:15px">⟲</button></div><div class="zlab" id="gzlab"></div></div>
-   <div class="layers" role="group" aria-label="Map layers"><span>Show:</span><label><input type="checkbox" id="lyOther"> Other utilities shaded</label><label><input type="checkbox" id="lyCity" checked> Cities</label><label><input type="checkbox" id="lyRoute" checked> Route numbers</label><label><input type="checkbox" id="lyRoad" checked> Highways</label></div></div>
+   <div class="layers" role="group" aria-label="Map layers"><span>Show:</span><label><input type="checkbox" id="lyOther"> Other utilities shaded</label><label><input type="checkbox" id="lyCity" checked> Cities</label><label><input type="checkbox" id="lyRoute" checked> Route numbers</label><label><input type="checkbox" id="lyRoad" checked> Highways</label><label><input type="checkbox" id="lyTL" checked> Transmission lines</label></div>
+   <div class="tlkey" id="tlKey"><span><i style="background:#5b9bd5"></i>115–161 kV</span><span><i style="background:#2e75b6;height:3px"></i>230 kV</span><span><i style="background:#e69138;height:3px"></i>345 kV</span><span><i style="background:#cc0000;height:4px"></i>500 kV</span><span><i style="background:#7b2cbf;height:4px"></i>765 kV</span><span class="tlnote">115–161 kV appear when zoomed in. Source: HIFLD Open (archived).</span></div></div>
   <aside class="card side" aria-live="polite"><div id="gDetail"></div><div class="legend" id="gLegend"></div></aside>
  </div>
 </div></section>
@@ -560,7 +562,7 @@ async function buildGen(st,id){
  const line=l=>'M'+l.map(([x,y])=>P(x,y).map(v=>v.toFixed(1)).join(',')).join('L');
  const svg=$('#gmap');svg.innerHTML='';let vb=[0,0,W,H];
  const g=k=>el('g',{},svg);
- const gb=g(),gt=g(),gs=g(),gr=g(),gc=g(),gl=g();
+ const gb=g(),gt=g(),gs=g(),gr=g(),gtl=g(),gc=g(),gl=g();
  if(pk.land)el('path',{d:pk.land.map(ring).join(''),fill:'var(--land)',stroke:'#b9bcb6','stroke-width':.6,'vector-effect':'non-scaling-stroke'},gb);
  el('path',{d:pk.state_rings.map(ring).join(''),fill:pk.land?'none':'var(--land)',stroke:'none'},gb);
  const others=pk.utilities.filter(u=>u.id!==id).sort((a,b)=>(b.cust||0)-(a.cust||0));
@@ -571,12 +573,18 @@ async function buildGen(st,id){
  {const d=pk.state_rings.map(ring).join('');el('path',{d,fill:'none',stroke:'#fff','stroke-width':5,'stroke-opacity':.85,'vector-effect':'non-scaling-stroke','pointer-events':'none'},gs);el('path',{d,fill:'none',stroke:'light-dark(#3b4542,#c9d3cf)','stroke-width':2.6,'vector-effect':'non-scaling-stroke','pointer-events':'none'},gs)}
  const LY=(()=>{try{return JSON.parse(localStorage.getItem('ga_layers')||'{}')}catch(e){return{}}})();
  const lyApply=()=>{const o=$('#lyOther').checked;for(const p of gt.querySelectorAll('.toth')){p.style.fillOpacity=o?'':'0';p.style.stroke=o?'':'light-dark(#8a918d,#6f7a76)';p.style.strokeOpacity=o?'':'.55'}
-  gc.style.display=$('#lyCity').checked?'':'none';gl.style.display=$('#lyRoute').checked?'':'none';gr.style.display=$('#lyRoad').checked?'':'none';
-  try{localStorage.setItem('ga_layers',JSON.stringify({o,c:$('#lyCity').checked,r:$('#lyRoute').checked,h:$('#lyRoad').checked}))}catch(e){}};
- if('o' in LY){$('#lyOther').checked=LY.o;$('#lyCity').checked=LY.c;$('#lyRoute').checked=LY.r;$('#lyRoad').checked=LY.h}
- for(const k of ['#lyOther','#lyCity','#lyRoute','#lyRoad'])$(k).onchange=lyApply;
- const RS={i:['#c0392b',2.1],us:['#7a5c3a',1.2],st:['#8f8a80',.8]};
+  gc.style.display=$('#lyCity').checked?'':'none';gl.style.display=$('#lyRoute').checked?'':'none';gr.style.display=$('#lyRoad').checked?'':'none';gtl.style.display=$('#lyTL').checked?'':'none';$('#tlKey').hidden=!$('#lyTL').checked||!pk.tlines;
+  try{localStorage.setItem('ga_layers',JSON.stringify({o,c:$('#lyCity').checked,r:$('#lyRoute').checked,h:$('#lyRoad').checked,t:$('#lyTL').checked}))}catch(e){}};
+ if('o' in LY){$('#lyOther').checked=LY.o;$('#lyCity').checked=LY.c;$('#lyRoute').checked=LY.r;$('#lyRoad').checked=LY.h;if('t' in LY)$('#lyTL').checked=LY.t}
+ for(const k of ['#lyOther','#lyCity','#lyRoute','#lyRoad','#lyTL'])$(k).onchange=lyApply;
+ const RS={i:['light-dark(#5f666b,#a3abb0)',2],us:['light-dark(#8d9296,#7d868b)',1.1],st:['light-dark(#b4b7b9,#5e676c)',.7]};
  for(const k of ['st','us','i']){const d=pk.roads[k].map(line).join('');el('path',{d,fill:'none',stroke:'#fff','stroke-width':RS[k][1]+1.5,'stroke-opacity':.7,'vector-effect':'non-scaling-stroke',class:'g'+k},gr);el('path',{d,fill:'none',stroke:RS[k][0],'stroke-width':RS[k][1],'vector-effect':'non-scaling-stroke','stroke-linecap':'round',class:'g'+k},gr)}
+ if(pk.tlines){const TS=kv=>kv>=700?['#7b2cbf',3.2]:kv>=450?['#cc0000',2.6]:kv>=300?['#e69138',2.1]:kv>=200?['#2e75b6',1.6]:['#5b9bd5',1];
+  const L=[...pk.tlines].sort((a,b)=>a[0]-b[0]);
+  for(const [kv,oi,cs] of L){const [c,w]=TS(kv);const p=el('path',{d:line(cs),fill:'none',stroke:c,'stroke-width':w,'stroke-linecap':'round','vector-effect':'non-scaling-stroke',class:kv<200?'tl-lo':'tl-hi'},gtl);
+   hover(p,()=>`<b>${kv} kV transmission line</b><span>Owner: ${esc(tidy(pk.towners[oi]||'Not available'))}</span><span>HIFLD Open (archived); route simplified</span>`)}}
+ else $('#tlKey').hidden=true;
+ gs.parentNode.appendChild(gs);gs.parentNode.appendChild(gc);gs.parentNode.appendChild(gl);
  const cities=pk.cities.map(c=>{const [x,y]=P(c[4],c[3]);return [c[0],c[1],c[2],x,y]});
  const labels=pk.roadlabels.map(([l,t,lon,lat])=>{const [x,y]=P(lon,lat);return [l,t,x,y]});
  // fit to selected utility
@@ -595,6 +603,7 @@ async function buildGen(st,id){
   const tier=deg>4?0:deg>2?1:2;
   $('#gzlab').textContent=['interstates, US routes, cities 100k+','+ state highways, cities 25k+','all highways, cities 10k+'][tier];
   for(const n of gr.querySelectorAll('.gst'))n.style.display=tier>=1?'':'none';
+  for(const n of gtl.querySelectorAll('.tl-lo'))n.style.display=tier>=1?'':'none';
   gc.innerHTML='';gl.innerHTML='';const minPop=[100000,25000,10000][tier];
   const X0=vb[0],Y0=vb[1],X1=vb[0]+vb[2],Y1=vb[1]+vb[3],boxes=[],free=b=>!boxes.some(o=>b[0]<o[2]&&b[2]>o[0]&&b[1]<o[3]&&b[3]>o[1]);
   for(const c of cities){if(c[2]<minPop)continue;const [,,pop,x,y]=c;if(x<X0||x>X1||y<Y0||y>Y1)continue;const big=pop>=250000,fs=(big?13:11.5)*px,w=c[0].length*fs*.52;const b=[x+4*px,y-fs*.8,x+4*px+w,y+fs*.3];if(!free(b))continue;boxes.push(b);

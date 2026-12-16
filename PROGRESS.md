@@ -87,3 +87,10 @@ Still open for every review
 - Solar values are approximate typical-year figures; pull NREL site data (the NREL API was unreachable from the cloud
   workspace and the built-in browser on 2026-12-15; try from this PC).
 - Intertie ratings for non-WECC utilities (needs an RTO transmission source).
+
+## Transmission lines (2026-12-15)
+- Source: HIFLD Open Transmission Lines, archived by SeerAI on Source Cooperative (CC BY 4.0); fetched by tlines.py on this PC.
+- Kept 115 kV and up: about 51,000 line pieces, 523 owners; voltage and owner only (no substation names).
+- Added to every state pack (atlas_national.py add_tlines) and drawn with a Transmission lines switch.
+  At state view only 230 kV and up show; 115-161 kV appear when zoomed in. Highways restyled to grays.
+- Federal substation locations are no longer public (DHS, 2023); not included.
