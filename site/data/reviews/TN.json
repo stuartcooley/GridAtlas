@@ -1,0 +1,96 @@
+{
+"state": "TN",
+"reviewed": "2026-12-19",
+"utilities": {
+"12293": {
+"headline": "Memphis is TVA's data center hot spot: xAI's first campus draws 300 MW through MLGW, and Colossus 2 connected straight to TVA's 500 kV grid for nearly 1 GW.",
+"nerc": [
+"SERC-Central",
+"High (2026-2030)"
+],
+"load": "TVA",
+"dc": [
+[
+"xAI Colossus 1 (Paul Lowry Rd.), via MLGW",
+"150 MW (Nov 2024) + 150 MW (Feb 2026) = 300 MW",
+"Feb 2026",
+"WSMV",
+"https://www.wsmv.com/2026/02/12/tva-approves-power-increase-xai/"
+],
+[
+"Colossus 2 (SpaceX, formerly xAI)",
+"Connected to TVA at 500 kV, nearly 1 GW",
+"Nov 30, 2026",
+"WSMV",
+"https://www.wsmv.com/2026/11/30/elon-musks-mega-data-center-west-tennessee-connects-tva-power-grid/"
+],
+[
+"TVA data center requests",
+"11 GW (July 2025); data centers were 10% of TVA load",
+"2025",
+"WPLN",
+"https://wpln.org/post/tva-will-consider-a-new-electricity-rate-for-data-centers-this-week/"
+],
+[
+"TVA new capacity need by 2040",
+"11-32 GW (2026 IRP, approved Aug 2026)",
+"Aug 2026",
+"TVA Board release",
+"https://s205.q4cdn.com/318912997/files/doc_news/2026/Aug/20/20260820-TVA-Board-Press-Release_FINAL.pdf"
+],
+[
+"Payments from one data center under the new tariff",
+"$1.7 billion",
+"Nov 2026",
+"Utility Dive",
+"https://utilitydive.com/news/tva-touts-17b-data-center-deal-under-new-large-load-tariff/875630"
+]
+],
+"policy": [
+"TVA data center rate (from Oct 1, 2026): loads over 5 MW pay a Capacity Commitment Charge; any load over 100 MW needs a TVA board vote.",
+"MLGW and the other local power companies buy all their power from TVA; siting needs both the distributor and TVA."
+],
+"neighbors": [
+[
+"Nashville Electric Service and other TVA distributors",
+"SERC-Central",
+"Same TVA balancing area"
+],
+[
+"Entergy Arkansas / Entergy Mississippi",
+"MISO",
+"Across the river and state line"
+],
+[
+"West Memphis (AR)",
+"AECI",
+"Across the Mississippi"
+]
+],
+"ghi": [
+2.6,
+3.4,
+4.5,
+5.6,
+6.2,
+6.6,
+6.5,
+6.0,
+5.0,
+3.9,
+2.8,
+2.4
+],
+"ghi_label": "Memphis",
+"lat": 35.1,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind in the Valley.",
+"notes": [
+"Load shape is the whole TVA balancing area; MLGW is a distributor, not a balancing area.",
+"Nashville (NES) is the other large TVA distributor; Metro Council began regulating data center sites in Dec 2026."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+}
+}
+}

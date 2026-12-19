@@ -83,9 +83,12 @@ Audit of batches 1-4 (2026-12-19): see docs/REVIEW_AUDIT.md. Seven utilities mov
 their MISO/ERCOT zones (IA, MO, WI, MI, LA, MS, TX); Oncor gets customers and deliveries from Oncor's own data;
 7 data center rows got sources. Rebuilt packs keep review-chosen zones (atlas_national.py _review_loads).
 
+- Batch 5 (2026-12-19): SC Dominion SC, KY Kentucky Utilities, TN Memphis (MLGW, for TVA), OK PSO, NM PNM
+  (SC pipeline is confidential in the 2026 IRP; PSO publishes no single pipeline figure.)
+
 Queue (ordered by data center pressure)
-- Batch 5: SC Dominion SC, KY Kentucky Utilities, TN TVA (distributors), OK PSO, NM PNM
 - Batch 6+: remaining states, largest utility first
+- Candidate batch 6: AL Alabama Power, MN Xcel (NSP), CO Xcel (PSCo), AR Entergy Arkansas, NE OPPD
 
 Still open for every review
 - Solar values are approximate typical-year figures; pull NREL site data (the NREL API was unreachable from the cloud
