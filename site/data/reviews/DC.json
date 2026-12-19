@@ -1,0 +1,98 @@
+{
+"state": "DC",
+"reviewed": "2026-12-19",
+"utilities": {
+"15270": {
+"headline": "The District has no large data centers and none in prospect, yet Pepco customers pay rising PJM transmission and capacity costs driven by data centers elsewhere.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"dc": [
+[
+"Hyperscale data centers in DC",
+"None, and no prospects",
+"Jun 2026",
+"DC DOEE comments to PJM",
+"https://www.pjm.com/-/media/DotCom/committees-groups/cifp-rbp/2026/20260630/20260630-written-comments---dc-doee.pdf"
+],
+[
+"DC transmission rates",
+"+68% from 2021 to 2025",
+"2026",
+"Synapse for DOEE",
+"https://doee.dc.gov/sites/default/files/dc/sites/doee/publication/attachments/Synapse%20Summary%20-%20Understanding%20Rising%20Transmission%20Costs%20in%20DC.pdf"
+],
+[
+"DC share of Pepco-zone transmission costs",
+"34%",
+"2026",
+"same",
+"https://doee.dc.gov/sites/default/files/dc/sites/doee/publication/attachments/Synapse%20Summary%20-%20Understanding%20Rising%20Transmission%20Costs%20in%20DC.pdf"
+]
+],
+"policy": [
+"DC objects that PJM\u2019s capacity and transmission planning count all data centers while it has no retail tariff tools to shield residents.",
+"Pepco DC planning centers on building electrification, not large loads."
+],
+"neighbors": [
+[
+"Dominion Energy Virginia",
+"PJM",
+"Northern Virginia data center hub"
+],
+[
+"BGE",
+"PJM",
+"Baltimore"
+],
+[
+"Pepco Maryland",
+"PJM",
+"Montgomery and Prince George\u2019s"
+]
+],
+"ghi": [
+2.3,
+3.1,
+4.2,
+5.2,
+5.8,
+6.2,
+6.1,
+5.4,
+4.5,
+3.4,
+2.4,
+2.0
+],
+"ghi_label": "Washington, DC",
+"lat": 38.9,
+"wind_cf": 0,
+"wind_note": "No onshore wind.",
+"notes": [
+"Load shape is the Pepco zone of PJM (DC plus Maryland suburbs)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Washington Aqueduct (Potomac River) via DC Water.",
+"rights": "Riparian; Potomac withdrawals coordinated under the Interstate Commission on the Potomac River Basin.",
+"notes": [
+"No large data center water demand in the District."
+],
+"rules": []
+},
+"land": {
+"value_note": "No USDA farmland value for DC; dense urban land with no hyperscale sites.",
+"sites": [],
+"rules": []
+}
+}
+}
+}

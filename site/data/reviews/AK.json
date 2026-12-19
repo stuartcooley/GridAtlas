@@ -1,0 +1,118 @@
+{
+"state": "AK",
+"reviewed": "2026-12-19",
+"utilities": {
+"3522": {
+"headline": "Chugach Electric says it lacks the natural gas to serve a large data center; Alaska\u2019s big proposals are off-grid gas campuses on the North Slope.",
+"nerc": [
+"Outside NERC\u2019s assessment areas",
+"Not rated (isolated grid, not in the 2025 LTRA)"
+],
+"dc": [
+[
+"Chugach capacity for large data centers",
+"Not enough gas today; small (single-digit MW) centers may fit",
+"2026",
+"Anchorage Daily News",
+"https://www.adn.com/alaska-news/military/2026/05/05/the-military-wants-to-host-data-centers-in-alaska-raising-questions-about-whether-theres-enough-gas-to-power-them/"
+],
+[
+"Large commercial delivered price",
+"~14\u201317\u00a2/kWh",
+"Apr 2026",
+"ADN opinion",
+"https://www.adn.com/opinions/2026/04/12/opinion-alaskas-data-center-dreams-need-a-reality-check/"
+],
+[
+"North Slope campus (Stak Energy)",
+"1\u20133 GW self-generated gas; 50-year state land lease approved",
+"Nov 2026",
+"Alaska Public Media",
+"https://alaskapublic.org/news/economy/energy/2026-11-11/alaska-approves-50-year-land-lease-for-large-natural-gas-powered-data-center-in-the-arctic"
+],
+[
+"Air Force sites (JBER)",
+"Would need a new Chugach connection",
+"2026",
+"ADN",
+"https://www.adn.com/alaska-news/military/2026/05/05/the-military-wants-to-host-data-centers-in-alaska-raising-questions-about-whether-theres-enough-gas-to-power-them/"
+]
+],
+"policy": [
+"Chugach\u2019s Hilcorp gas contract ends in 2028; Railbelt utilities are pursuing LNG imports.",
+"SB 250 (passed Senate May 2026) would require commission-approved contracts and financial security for data centers."
+],
+"neighbors": [
+[
+"Matanuska Electric",
+"Railbelt",
+"Mat-Su Valley"
+],
+[
+"Golden Valley Electric",
+"Railbelt",
+"Fairbanks"
+],
+[
+"Homer Electric",
+"Railbelt",
+"Kenai Peninsula"
+]
+],
+"ghi": [
+0.3,
+1.1,
+2.5,
+4.0,
+4.9,
+5.1,
+4.5,
+3.4,
+2.2,
+1.0,
+0.4,
+0.1
+],
+"ghi_label": "Anchorage",
+"lat": 61.2,
+"wind_cf": 0.3,
+"wind_note": "Fire Island and Railbelt sites, about 30% (approximate).",
+"notes": [
+"No EIA-930 hourly load is published for the Railbelt; the hourly shape and firming tabs are unavailable."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Anchorage: Eklutna Lake and Ship Creek (AWWU).",
+"rights": "Prior appropriation (DNR water rights).",
+"notes": [
+"The North Slope campus would be air-cooled."
+],
+"rules": []
+},
+"land": {
+"value_note": "Not in USDA\u2019s 2026 land value survey; state land leases are the main route for large sites.",
+"sites": [
+[
+"North Slope, Dalton Highway",
+"~715 ac",
+"Off-grid; 50-year DNR lease",
+"Alaska Public Media",
+"https://alaskapublic.org/news/economy/energy/2026-11-11/alaska-approves-50-year-land-lease-for-large-natural-gas-powered-data-center-in-the-arctic"
+]
+],
+"rules": [
+[
+"Anchorage Assembly weighing data center zoning",
+"https://www.yahoo.com/news/articles/data-centers-powering-ai-boom-144800127.html"
+]
+]
+}
+}
+}
+}

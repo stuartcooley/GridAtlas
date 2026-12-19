@@ -1,0 +1,103 @@
+{
+"state": "RI",
+"reviewed": "2026-12-19",
+"utilities": {
+"13214": {
+"headline": "Rhode Island has no large data center proposals on Rhode Island Energy\u2019s system; 2026 bills would make 50 MW+ data centers pay all their own costs and disclose water use.",
+"nerc": [
+"NPCC-New England",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"dc": [
+[
+"Large data center proposals",
+"None public",
+"2026",
+"Acadia Center testimony",
+"https://www.rilegislature.gov/Special/comdoc/House%20Corporations%202026/04-07-2026--H7270--Emily_Koo(Acadia%20Center)--cor.pdf"
+],
+[
+"Bills pending",
+"S2776/H7331 (50 MW+ pay all costs, water disclosure); H7270/S2427 (20 MW+ rate class)",
+"2026",
+"RI Legislature",
+"https://webserver.rilegislature.gov/Billtext26/SenateText26/S2776.pdf"
+]
+],
+"policy": [
+"Rhode Island Energy supports the no-cross-subsidy principle but raised administrability concerns.",
+"Minimum 10-year contracts proposed for data centers (H7270)."
+],
+"neighbors": [
+[
+"ISO New England",
+"ISO-NE",
+"Rest of the New England grid"
+],
+[
+"New York ISO",
+"NYISO",
+"Western interface"
+],
+[
+"Hydro-Qu\u00e9bec / New Brunswick",
+"NPCC",
+"Imports from Canada"
+]
+],
+"ghi": [
+1.9,
+2.8,
+3.9,
+4.8,
+5.5,
+5.8,
+5.8,
+5.1,
+4.2,
+3.0,
+2.0,
+1.6
+],
+"ghi_label": "Providence",
+"lat": 41.8,
+"wind_cf": 0,
+"wind_note": "Little onshore wind; offshore wind serves the system.",
+"notes": [
+"Load shape is ISO-NE\u2019s Rhode Island load zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Providence Water (Scituate Reservoir) and local systems.",
+"rights": "Riparian; Water Resources Board.",
+"notes": [],
+"rules": [
+[
+"S2776 (2026): water use disclosure for 50 MW+ data centers",
+"https://webserver.rilegislature.gov/Billtext26/SenateText26/S2776.pdf"
+]
+]
+},
+"land": {
+"value": [
+"Rhode Island 2026",
+34300,
+17500
+],
+"sites": [],
+"rules": [
+[
+"H7331 (2026): data center cost and siting provisions",
+"https://webserver.rilegislature.gov/BillText26/HouseText26/H7331.htm"
+]
+]
+}
+}
+}
+}

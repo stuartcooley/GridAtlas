@@ -1,0 +1,134 @@
+{
+"state": "ID",
+"reviewed": "2026-12-19",
+"utilities": {
+"9191": {
+"headline": "Idaho Power energized Meta\u2019s Kuna data center in 2026; the 600\u2013800 MW Gemstone campus next door would equal about a fifth of the utility\u2019s generation.",
+"nerc": [
+"WECC-NW",
+"High"
+],
+"dc": [
+[
+"Meta, Kuna",
+"Online Sep 2026 ($1.2B); 725 MW of dedicated solar by late 2027",
+"Sep 2026",
+"Idaho Statesman via CDA Press",
+"https://cdapress.com/news/2026/sep/04/meta-turns-on-its-12b-idaho-data-center-with-promise-of-water-efficiency/"
+],
+[
+"Gemstone Technology Park, Kuna",
+"600\u2013800 MW on 620 ac",
+"2026",
+"Idaho Capital Sun",
+"https://idahocapitalsun.com/2026/02/23/data-centers-and-other-new-large-loads-are-driving-sharp-increases-in-idaho-farmers-electric-bills/"
+],
+[
+"Rhea Data (Arevia Power), BLM land near Kuna",
+"~5.5\u00d7 Meta\u2019s campus, with its own power plant",
+"Sep 2026",
+"East Idaho News",
+"https://www.eastidahonews.com/?p=870481"
+],
+[
+"Large-load contract approvals",
+"New law sets a nine-month PUC deadline",
+"Q1 2026",
+"IDACORP Q1 2026 call",
+"https://www.fool.com/earnings/call-transcripts/2026/04/30/idacorp-ida-q1-2026-earnings-transcript/"
+]
+],
+"policy": [
+"Large customers fund their own infrastructure; Meta pays for its solar output plus a share of system transmission.",
+"Irrigators report sharp rate increases tied to new large loads."
+],
+"neighbors": [
+[
+"PacifiCorp (Rocky Mountain Power)",
+"PACE",
+"Eastern Idaho"
+],
+[
+"Avista",
+"AVA",
+"Northern Idaho"
+],
+[
+"BPA",
+"BPAT",
+"Federal transmission and hydro"
+]
+],
+"ghi": [
+1.9,
+2.9,
+4.3,
+5.6,
+6.6,
+7.5,
+7.8,
+6.9,
+5.4,
+3.7,
+2.2,
+1.6
+],
+"ghi_label": "Boise / Kuna",
+"lat": 43.5,
+"wind_cf": 0.3,
+"wind_note": "Southern Idaho wind, about 30% (approximate).",
+"notes": [
+"Load shape is the Idaho Power balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Snake River Plain aquifer and Boise River system; Treasure Valley groundwater.",
+"rights": "Prior appropriation (Idaho Department of Water Resources); many basins closed to new rights.",
+"notes": [
+"Meta Kuna expects about 70,000 gallons a day on average, using air cooling much of the year."
+],
+"rules": [
+[
+"Idaho Conservation League on Kuna water use",
+"https://idahoconservation.org/blog/the-dark-side-of-data-centers-part-3-outlook-for-idaho"
+]
+]
+},
+"land": {
+"value": [
+"Idaho 2026",
+6170,
+2500
+],
+"sites": [
+[
+"Meta, Kuna",
+"485 ac",
+"Operating",
+"Idaho Capital Sun",
+"https://idahocapitalsun.com/2026/02/23/data-centers-and-other-new-large-loads-are-driving-sharp-increases-in-idaho-farmers-electric-bills/"
+],
+[
+"Gemstone, Kuna",
+"620 ac, 600\u2013800 MW",
+"Approved by Kuna",
+"same",
+"https://idahocapitalsun.com/2026/02/23/data-centers-and-other-new-large-loads-are-driving-sharp-increases-in-idaho-farmers-electric-bills/"
+]
+],
+"rules": [
+[
+"BLM Four Rivers Field Office reviewing a data center on public land",
+"https://www.eastidahonews.com/?p=870481"
+]
+]
+}
+}
+}
+}

@@ -1,0 +1,115 @@
+{
+"state": "NH",
+"reviewed": "2026-12-19",
+"utilities": {
+"15472": {
+"headline": "A possible 200 MW data center at the retired Merrimack Station coal plant in Bow drew opposition; the governor now backs a statewide moratorium for 2027.",
+"nerc": [
+"NPCC-New England",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"dc": [
+[
+"Bow (Merrimack Station, Granite Shore Power)",
+"Up to 200 MW, Eversource study",
+"Aug\u2013Sep 2026",
+"Boston Globe",
+"https://www.bostonglobe.com/2026/09/02/metro/bow-nh-data-center/"
+],
+[
+"Existing data centers",
+"10, mostly small, in Manchester",
+"2025",
+"Valley News",
+"https://vnews.com/2026/09/02/bow-ai-data-center-plans/"
+],
+[
+"Hyperscale data centers",
+"None",
+"Sep 2026",
+"NHPR",
+"https://www.nhpr.org/nh-news/2026-09-23/were-not-willing-to-trade-lower-taxes-for-this-bow-residents-speak-out-against-proposed-data-centers"
+]
+],
+"policy": [
+"A 2025 law lowered barriers for private off-grid power that could serve data centers.",
+"Governor Ayotte and legislators plan to seek a moratorium in the 2027 session; Bow is weighing a local one."
+],
+"neighbors": [
+[
+"ISO New England",
+"ISO-NE",
+"Rest of the New England grid"
+],
+[
+"New York ISO",
+"NYISO",
+"Western interface"
+],
+[
+"Hydro-Qu\u00e9bec / New Brunswick",
+"NPCC",
+"Imports from Canada"
+]
+],
+"ghi": [
+1.9,
+2.8,
+4.0,
+4.8,
+5.4,
+5.7,
+5.8,
+5.1,
+4.1,
+2.8,
+1.8,
+1.5
+],
+"ghi_label": "Concord / Manchester",
+"lat": 43.1,
+"wind_cf": 0,
+"wind_note": "Limited ridgeline wind.",
+"notes": [
+"Load shape is ISO-NE\u2019s New Hampshire load zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Merrimack River (former plant cooling source) and municipal systems.",
+"rights": "Riparian; DES registers and permits large withdrawals.",
+"notes": [
+"The governor cited water costs among reasons to oppose data centers."
+],
+"rules": []
+},
+"land": {
+"value": [
+"New Hampshire 2026",
+10100,
+8120
+],
+"sites": [
+[
+"Merrimack Station, Bow",
+"Retired coal plant with grid connection and river access",
+"Local opposition; moratorium considered",
+"Valley News",
+"https://vnews.com/2026/09/02/bow-ai-data-center-plans/"
+]
+],
+"rules": [
+[
+"Bow moratorium deliberations (Dec 2026)",
+"https://www.vermontpublic.org/2026-12-02/as-bow-considers-data-center-moratorium-what-we-know-and-dont-about-the-project-that-prompted-it"
+]
+]
+}
+}
+}
+}

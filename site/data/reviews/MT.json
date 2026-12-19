@@ -1,0 +1,134 @@
+{
+"state": "MT",
+"reviewed": "2026-12-19",
+"utilities": {
+"12825": {
+"headline": "NorthWestern has letters of intent for about 1.4 GW of data centers in Montana, roughly double its average retail load; its large-load tariff is before the PSC.",
+"nerc": [
+"WECC-NW",
+"High"
+],
+"dc": [
+[
+"Data center letters of intent",
+"~1,400 MW (Atlas, Sabey, Quantica)",
+"2025\u201326",
+"Earthjustice complaint to Montana PSC",
+"https://earthjustice.org/document/montana-psc-data-center-complaint"
+],
+[
+"Average retail load (for scale)",
+"~759 MW",
+"2025",
+"same",
+"https://earthjustice.org/document/montana-psc-data-center-complaint"
+],
+[
+"Atlas Power, Butte",
+"75 MW from 2026, growing to 150 MW",
+"Dec 2024",
+"NorthWestern via Business Wire",
+"https://www.businesswire.com/news/home/20241219840833/en"
+],
+[
+"Quantica, Big Sky campus near Billings",
+"500 MW first phase",
+"2026",
+"Montana Free Press via Yahoo",
+"https://www.yahoo.com/news/articles/montana-psc-data-centers-ai-013848402.html"
+]
+],
+"policy": [
+"Large New Load Tariff filed Mar 31, 2026 (loads of 5 MW+); the governor and DEQ intervened to protect existing customers.",
+"Environmental groups asked the PSC to investigate service to data centers given capacity and transmission limits."
+],
+"neighbors": [
+[
+"BPA",
+"BPAT",
+"Western Montana hydro and transmission"
+],
+[
+"Avista / PacifiCorp",
+"WECC-NW",
+"Northwest"
+],
+[
+"WAPA Upper Great Plains",
+"WAUW",
+"Eastern Montana"
+]
+],
+"ghi": [
+1.6,
+2.6,
+3.9,
+5.0,
+6.0,
+6.7,
+7.2,
+6.2,
+4.6,
+3.0,
+1.8,
+1.3
+],
+"ghi_label": "Butte / Billings",
+"lat": 46.0,
+"wind_cf": 0.38,
+"wind_note": "Central and eastern Montana wind, about 35\u201340% (approximate).",
+"notes": [
+"Load shape is the NorthWestern Montana balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Butte: Big Hole River and Basin Creek; Billings: Yellowstone River.",
+"rights": "Prior appropriation (DNRC); many basins closed to new surface-water rights.",
+"notes": [
+"A Butte data center presentation describes adiabatic building cooling and closed-loop liquid cooling."
+],
+"rules": [
+[
+"Legislators\u2019 Water Policy Interim Committee asked to study data center water use",
+"https://www.yahoo.com/news/articles/montana-psc-data-centers-ai-013848402.html"
+]
+]
+},
+"land": {
+"value": [
+"Montana 2026",
+1350,
+940
+],
+"sites": [
+[
+"Atlas Power, Butte",
+"75\u2013150 MW",
+"Existing transmission customer",
+"Business Wire",
+"https://www.businesswire.com/news/home/20241219840833/en"
+],
+[
+"Sabey, Butte",
+"50 MW (2027) growing to 250 MW",
+"Letter of intent",
+"Earthjustice complaint",
+"https://earthjustice.org/document/montana-psc-data-center-complaint"
+]
+],
+"rules": [
+[
+"NorthWestern large new load tariff overview",
+"https://northwesternenergy.com/in-your-community/economic-development/data-centers-and-montanas-energy-future"
+]
+]
+}
+}
+}
+}

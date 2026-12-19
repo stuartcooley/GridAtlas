@@ -1,0 +1,135 @@
+{
+"state": "ND",
+"reviewed": "2026-12-19",
+"utilities": {
+"12199": {
+"headline": "Applied Digital\u2019s Ellendale campus (up to 530 MW) runs on Montana-Dakota Utilities\u2019 system near a wind-collector substation; the company says MDU customers got rebates, not increases.",
+"nerc": [
+"MISO",
+"High"
+],
+"load": "MISO:0001",
+"dc": [
+[
+"Applied Digital, Ellendale (Polaris Forge 1)",
+"250 MW critical IT delivered; up to 530 MW at buildout",
+"Dec 2026",
+"Valley News Live",
+"https://www.valleynewslive.com/2026/12/02/applied-digital-says-first-25-mw-harwood-data-center-is-ready-service/"
+],
+[
+"Benefit to MDU ratepayers claimed",
+">$50M over five years",
+"2026",
+"Data Center Frontier",
+"https://www.datacenterfrontier.com/machine-learning/podcast/55425387/applied-digital-ceo-wes-cummins-on-the-next-gigawatt"
+],
+[
+"Tracked North Dakota capacity",
+"3,927 MW; 2,820 MW not yet running",
+"Aug 2026",
+"Valley News Live",
+"https://www.valleynewslive.com/2026/08/27/where-north-dakotas-data-centers-stand-26-facilities-tracked-statewide/?outputType=amp"
+],
+[
+"Polaris Forge 2, Harwood (for comparison)",
+"280 MW; first 25 MW ready Dec 2026",
+"Dec 2026",
+"Valley News Live",
+"https://www.valleynewslive.com/2026/12/02/applied-digital-says-first-25-mw-harwood-data-center-is-ready-service/"
+]
+],
+"policy": [
+"2025 incentive legislation made North Dakota more attractive to data centers.",
+"Harwood is served by Cass County Electric and Minnkota, not MDU."
+],
+"neighbors": [
+[
+"Otter Tail Power",
+"MISO",
+"Eastern North Dakota"
+],
+[
+"Minnkota / Cass County Electric",
+"MISO",
+"Fargo area (Harwood)"
+],
+[
+"Basin Electric",
+"SPP / WACM",
+"Western North Dakota"
+]
+],
+"ghi": [
+1.7,
+2.8,
+4.1,
+5.2,
+6.0,
+6.5,
+6.7,
+5.8,
+4.4,
+2.9,
+1.8,
+1.4
+],
+"ghi_label": "Ellendale / Bismarck",
+"lat": 46.5,
+"wind_cf": 0.42,
+"wind_note": "Dakotas wind, about 40%+ (approximate).",
+"notes": [
+"Load shape is MISO Local Resource Zone 1 (Minnesota, Dakotas, western Wisconsin), which includes MDU\u2019s eastern system."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Rural water systems and groundwater in the southeast; Missouri River in the west.",
+"rights": "Prior appropriation (Department of Water Resources).",
+"notes": [
+"Applied Digital\u2019s closed-loop cooling uses roughly as much water as one home."
+],
+"rules": [
+[
+"NDSU: AI Data Centers \u2014 what North Dakota needs to know (Aug 2026)",
+"https://www.ndsu.edu/sites/default/files/documents/AIDataCentersWhatNorthDakotaNeedstoKnow.pdf"
+]
+]
+},
+"land": {
+"value": [
+"North Dakota 2026",
+2800,
+1200
+],
+"sites": [
+[
+"Ellendale (Applied Digital)",
+"Up to 530 MW",
+"Near a wind-collector substation",
+"North Dakota Monitor via Yahoo",
+"https://www.yahoo.com/news/articles/north-dakota-town-serves-example-190900812.html"
+],
+[
+"Harwood (Polaris Forge 2)",
+"900 ac, 280 MW",
+"Minnkota/Cass County Electric territory",
+"GovTech",
+"https://www.govtech.com/artificial-intelligence/power-water-needs-shape-3b-north-dakota-data-center"
+]
+],
+"rules": [
+[
+"Oliver County site under review for a third campus",
+"https://www.valleynewslive.com/2026/07/13/applied-digital-expands-north-dakota-eyes-oliver-county-third-data-center/?outputType=amp"
+]
+]
+}
+}
+}
+}

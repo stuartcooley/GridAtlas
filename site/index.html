@@ -39,6 +39,7 @@ button,select,input{font:inherit}
 .logo i{width:14px;height:14px;border-radius:3px;background:var(--sun);display:inline-block}
 .crumb{color:#cfd8d4;font-size:15px}
 .layers{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:14px;margin-top:8px;color:var(--mut)}.layers label{display:inline-flex;gap:6px;align-items:center;color:var(--ink);cursor:pointer;min-height:32px}.layers input{width:18px;height:18px;accent-color:#006A53}
+[hidden]{display:none!important}
 .tlkey{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;font-size:12.5px;color:var(--mut);margin-top:4px}.tlkey i{display:inline-block;width:22px;height:2px;margin-right:5px;vertical-align:middle;border-radius:1px}.tlkey[hidden]{display:none}.tlnote{font-style:italic}
 .homebtn{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;background:var(--sun);color:#13201d;font-weight:700;text-decoration:none;font-size:14px}.homebtn[hidden]{display:none}.homebtn:hover{filter:brightness(1.05)}
 .find{position:relative;margin-left:auto;width:min(420px,100%)}
@@ -374,7 +375,7 @@ header.g .sub{opacity:.88;font-size:15px;margin-top:4px}
   <div class="rvk" id="rvWLk"></div><p class="note" id="rvWLn"></p>
   <div class="rvgrid" style="margin-top:0">
    <div><h3>Water</h3><p id="rvWs" style="margin:0 0 6px"></p><ul id="rvWi" style="margin:0;padding-left:18px"></ul>
-    <h3 style="margin-top:12px">Rules</h3><ul id="rvWr" style="margin:0;padding-left:18px"></ul></div>
+    <h3 id="rvWrH" style="margin-top:12px">Rules</h3><ul id="rvWr" style="margin:0;padding-left:18px"></ul></div>
    <div><h3>Land</h3><p id="rvLv" style="margin:0 0 6px"></p><div class="scroll"><table class="stack" id="rvLs"><thead><tr><th>Site</th><th>Size</th><th>Power and notes</th><th>Source</th></tr></thead><tbody></tbody></table></div>
     <h3 style="margin-top:12px">Siting rules and flood</h3><ul id="rvLr" style="margin:0;padding-left:18px"></ul></div>
   </div>
@@ -544,7 +545,8 @@ function renderReview(rv,me){
   $('#rvWs').innerHTML=WA?`<b>Water stress:</b> ${esc(WA.stress[0])}. ${lnk(WA.stress[1],WA.stress[2])}`:'';
   $('#rvWi').innerHTML=WA?[['Supply',WA.supply],['Water rights',WA.rights]].map(([k,v])=>`<li><b>${k}:</b> ${esc(v)}</li>`).join('')+(WA.notes||[]).map(n=>`<li>${esc(n)}</li>`).join(''):'';
   $('#rvWr').innerHTML=WA?(WA.rules||[]).map(([t,u])=>`<li>${lnk(t,u)}</li>`).join(''):'';
-  $('#rvLv').innerHTML=LA?`<b>Farmland, ${esc(LA.value[0])}:</b> cropland $${fmt(LA.value[1])}/acre, pasture $${fmt(LA.value[2])}/acre (${lnk('USDA NASS Land Values 2026','https://esmis.nal.usda.gov/sites/default/release-files/795999/land0726.txt')}). Industrial sites with power and water usually sell for several times this.`:'';
+  $('#rvLv').innerHTML=LA&&LA.value_note&&!LA.value?`<b>Land value:</b> ${esc(LA.value_note)}`:LA&&LA.value?`<b>Farmland, ${esc(LA.value[0])}:</b> cropland $${fmt(LA.value[1])}/acre, pasture $${fmt(LA.value[2])}/acre (${lnk('USDA NASS Land Values 2026','https://esmis.nal.usda.gov/sites/default/release-files/795999/land0726.txt')}). Industrial sites with power and water usually sell for several times this.`:'';
+  $('#rvWrH').hidden=!(WA&&(WA.rules||[]).length);$('#rvLs').hidden=!(LA&&(LA.sites||[]).length);
   $('#rvLs tbody').innerHTML=LA?(LA.sites||[]).map(([n,a,w,s,u])=>`<tr><td>${esc(n)}</td><td>${esc(a)}</td><td>${esc(w)}</td><td>${lnk(s,u)}</td></tr>`).join(''):'';
   $('#rvLr').innerHTML=LA?(LA.rules||[]).map(([t,u])=>`<li>${lnk(t,u)}</li>`).join('')+`<li>Check the parcel in ${lnk('FEMA flood maps','https://msc.fema.gov/portal/home')}${LA.flood?': '+esc(LA.flood):''}</li>`:'';
  }

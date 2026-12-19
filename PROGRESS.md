@@ -95,9 +95,10 @@ from USDA NASS Land Values 2026. Paused here before the remaining states, as req
   first batch built on template v2 with water and land. CO NERC area rating left unconfirmed.
 
 - Batch 7 (2026-12-19): CA PG&E, FL FPL, NY Con Edison, NJ PSE&G, MD BGE. CA and FL NERC area ratings left unconfirmed.
+- Batch 8 (2026-12-19): WY Cheyenne Light, KS Evergy Kansas Central, ID Idaho Power, MA NSTAR (load ISNE NEMA), MT NorthWestern, ND Montana-Dakota (load MISO Zone 1), SD NSP (load MISO Zone 1), DE Delmarva, DC Pepco, CT CL&P, ME CMP, NH PSNH, RI Narragansett, VT GMP, HI Hawaiian Electric, AK Chugach. AK and HI have no EIA-930 load; land value notes replace USDA figures for AK, HI, DC. Page fix: global [hidden] rule (stale load charts showed for utilities with no load data); empty site tables and rule headings now hide.
 
 Queue (ordered by data center pressure)
-- Batch 8+: remaining 16 states + DC, largest utility first
+- All 50 states + DC now have one reviewed utility. Next: second utilities in big states, intertie ratings, NREL solar data, NERC ratings for CO/CA/FL/WY/New England.
 
 Still open for every review
 - Solar values are approximate typical-year figures; pull NREL site data (the NREL API was unreachable from the cloud

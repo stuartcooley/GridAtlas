@@ -1,0 +1,134 @@
+{
+"state": "WY",
+"reviewed": "2026-12-19",
+"utilities": {
+"3461": {
+"headline": "Cheyenne Light (Black Hills) is executing a 3 GW data center pipeline in a utility with a few hundred megawatts of native load; Google\u2019s campus will be served mostly by a private microgrid.",
+"nerc": [
+"WECC (Rocky Mountain)",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"dc": [
+[
+"Data center pipeline",
+"~3 GW, including 600 MW of Microsoft and Meta",
+"Nov 2026",
+"Utility Dive",
+"https://utilitydive.com/news/cheyenne-light-microsoft-google-data-center-bright-horizon/875739/"
+],
+[
+"Google, Cheyenne",
+"Up to 590 MW grid service plus ~2.1 GW third-party microgrid; 564 MW new gas ($1.8B, 2027\u201329)",
+"Oct 2026",
+"APPA",
+"https://www.publicpower.org/periodical/article/energy-company-signs-agreements-serve-planned-google-data-center-wyoming"
+],
+[
+"Crusoe / Tallgrass (Project Jade)",
+"1.8 GW, scalable to 10 GW, self-powered",
+"2025\u201326",
+"Wyoming Public Media",
+"https://www.wyomingpublicmedia.org/politics-government/2025-08-08/cheyenne-mayor-welcomes-1-8-gigawatt-data-center-as-cities-race-to-fuel-ai"
+],
+[
+"Related Digital / CoreWeave",
+"88 MW initial, up to 302 MW, air-cooled closed loop",
+"Nov 2025",
+"Wyoming Public Media",
+"https://www.wyomingpublicmedia.org/open-spaces/2025-11-03/how-one-data-center-being-built-in-cheyenne-sees-their-role"
+]
+],
+"policy": [
+"Large Power Contract Service (LPCS) tariff: the data center pays for resources bought for it, shielding base retail customers.",
+"Black Hills and NorthWestern Energy have merged; the combined company filed Microsoft infrastructure agreements at FERC."
+],
+"neighbors": [
+[
+"PacifiCorp (Rocky Mountain Power)",
+"PACE",
+"Rest of Wyoming"
+],
+[
+"Public Service Co. of Colorado (Xcel)",
+"PSCO",
+"Front Range, 10 miles south"
+],
+[
+"WAPA Rocky Mountain",
+"WACM",
+"Transmission owner around Cheyenne"
+]
+],
+"ghi": [
+2.6,
+3.5,
+4.8,
+5.9,
+6.6,
+7.3,
+7.2,
+6.3,
+5.3,
+4.0,
+2.8,
+2.3
+],
+"ghi_label": "Cheyenne",
+"lat": 41.1,
+"wind_cf": 0.38,
+"wind_note": "Southeast Wyoming wind is among the best in the U.S., about 38% (approximate).",
+"notes": [
+"Load shape is the WAPA Rocky Mountain balancing area (WACM), which carries Cheyenne Light\u2019s load among others."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Cheyenne Board of Public Utilities: surface water piped from the Snowy Range plus wellfields.",
+"rights": "Prior appropriation (State Engineer); South Platte basin compacts limit new rights.",
+"notes": [
+"Microsoft and Related Digital describe closed-loop or air cooling; Microsoft pledges to replenish more water than it uses."
+],
+"rules": [
+[
+"Microsoft Cheyenne expansion: water-use and replenishment commitments",
+"https://news.microsoft.com/source/2026/04/14/microsoft-announces-intent-to-expand-datacenter-operations-in-cheyenne-accelerating-innovation-and-economic-growth/"
+]
+]
+},
+"land": {
+"value": [
+"Wyoming 2026",
+2080,
+770
+],
+"sites": [
+[
+"Meta, High Plains Business Park",
+"715,000 sq ft",
+"Nearing completion",
+"City of Cheyenne",
+"https://www.cheyennecity.org/Your-Government/Departments/Planning-and-Development-Department/Data-Centers"
+],
+[
+"Project Jade, south of Cheyenne (US-85)",
+"1.8 GW campus",
+"Near a Black Hills substation",
+"Cowboy State Daily",
+"https://cowboystatedaily.com/2026/06/22/how-black-hills-energy-is-preparing-for-surge-of-power-hungry-wyoming-data-centers/"
+]
+],
+"rules": [
+[
+"City data center page: siting and rate-protection overview",
+"https://www.cheyennecity.org/Your-Government/Departments/Planning-and-Development-Department/Data-Centers"
+]
+]
+}
+}
+}
+}

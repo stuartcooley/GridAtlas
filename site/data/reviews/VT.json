@@ -1,0 +1,122 @@
+{
+"state": "VT",
+"reviewed": "2026-12-19",
+"utilities": {
+"7601": {
+"headline": "Green Mountain Power studied 50\u2013200 MW data center loads at specific sites; the legislature\u2019s data center bill (H.727) was vetoed in 2026.",
+"nerc": [
+"NPCC-New England",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"dc": [
+[
+"GMP large-load studies",
+"50\u2013200 MW at Williston (GlobalFoundries campus) and New Haven",
+"Apr 2026",
+"GMP testimony",
+"https://legislature.vermont.gov/Documents/2026/Workgroups/Senate%20Natural%20Resources/Bills/H.727/Witness%20Documents/H.727~Candace%20Morgan~%20Data%20Centers%20~4-22-2026.pdf"
+],
+[
+"Connection threshold",
+"Over 50 MW typically needs the 115 kV system",
+"Apr 2026",
+"same",
+"https://legislature.vermont.gov/Documents/2026/Workgroups/Senate%20Natural%20Resources/Bills/H.727/Witness%20Documents/H.727~Candace%20Morgan~%20Data%20Centers%20~4-22-2026.pdf"
+],
+[
+"H.727 (20 MW+ large load service equity contracts)",
+"Passed; vetoed",
+"2026",
+"Vermont Legislature",
+"https://legislature.vermont.gov/Documents/2026/Docs/BILLS/H-0727/H-0727%20Vetoed%20Bill%20Summary.pdf"
+]
+],
+"policy": [
+"Existing Act 248/Act 250 review and GMP Rate 70 contracts govern large loads today.",
+"Vermont is exposed to regional capacity costs even if data centers locate elsewhere in New England."
+],
+"neighbors": [
+[
+"ISO New England",
+"ISO-NE",
+"Rest of the New England grid"
+],
+[
+"New York ISO",
+"NYISO",
+"Western interface"
+],
+[
+"Hydro-Qu\u00e9bec / New Brunswick",
+"NPCC",
+"Imports from Canada"
+]
+],
+"ghi": [
+1.7,
+2.7,
+3.9,
+4.7,
+5.3,
+5.6,
+5.7,
+5.0,
+3.9,
+2.6,
+1.6,
+1.3
+],
+"ghi_label": "Burlington",
+"lat": 44.5,
+"wind_cf": 0.3,
+"wind_note": "Ridgeline wind, about 30% (approximate), limited by siting.",
+"notes": [
+"Load shape is ISO-NE\u2019s Vermont load zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Lake Champlain and municipal systems in Chittenden County.",
+"rights": "Riparian; public-trust protections on lakes and groundwater.",
+"notes": [
+"H.727 would have defined closed-loop cooling and required water-use reporting."
+],
+"rules": [
+[
+"Act 250 land-use permits for large development",
+"https://legislature.vermont.gov/Documents/2026/Workgroups/House%20Energy%20and%20Digital/Bills/H.727/Witness%20Documents/H.727~TJ%20Poor~Public%20Service%20Department%20Testimony~2-12-2026.pdf"
+]
+]
+},
+"land": {
+"value": [
+"Vermont 2026",
+4450,
+2920
+],
+"sites": [
+[
+"GlobalFoundries campus, Williston",
+"Studied for 50\u2013200 MW",
+"Existing industrial site",
+"GMP testimony",
+"https://legislature.vermont.gov/Documents/2026/Workgroups/Senate%20Natural%20Resources/Bills/H.727/Witness%20Documents/H.727~Candace%20Morgan~%20Data%20Centers%20~4-22-2026.pdf"
+],
+[
+"New Haven VELCO substation",
+"Studied",
+"Adjacent to 345/115 kV substation",
+"same",
+"https://legislature.vermont.gov/Documents/2026/Workgroups/Senate%20Natural%20Resources/Bills/H.727/Witness%20Documents/H.727~Candace%20Morgan~%20Data%20Centers%20~4-22-2026.pdf"
+]
+],
+"rules": []
+}
+}
+}
+}

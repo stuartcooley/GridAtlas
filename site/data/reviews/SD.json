@@ -1,0 +1,121 @@
+{
+"state": "SD",
+"reviewed": "2026-12-19",
+"utilities": {
+"13781": {
+"headline": "South Dakota rejected data center incentives and instead passed a 2026 law making 10 MW+ data centers pay their own grid costs and prove local water is sufficient.",
+"nerc": [
+"MISO",
+"High"
+],
+"load": "MISO:0001",
+"dc": [
+[
+"State data center law (SB 135)",
+"Applies at 10 MW+ peak; signed Mar 2026",
+"Mar 2026",
+"Route Fifty",
+"https://www.route-fifty.com/infrastructure/2026/03/data-center-restrictions-signed-south-dakota-law-after-push-incentives-failed/412358"
+],
+[
+"Large data centers in Xcel South Dakota territory",
+"None announced",
+"Dec 2026",
+"Grid Atlas review",
+"https://www.route-fifty.com/infrastructure/2026/03/data-center-restrictions-signed-south-dakota-law-after-push-incentives-failed/412358"
+],
+[
+"Comparison: Ellendale, ND (2 miles from the SD line)",
+"Up to 530 MW",
+"2026",
+"South Dakota Searchlight via Yahoo",
+"https://www.yahoo.com/news/articles/north-dakota-town-serves-example-190900812.html"
+]
+],
+"policy": [
+"SB 135: providers must set separate terms for data centers, including costs if the center leaves or cuts load.",
+"Companion law lets the PUC charge data centers for its regulatory reviews."
+],
+"neighbors": [
+[
+"Black Hills Power",
+"WACM",
+"Western South Dakota"
+],
+[
+"NorthWestern Energy (SD)",
+"SPP",
+"Eastern South Dakota"
+],
+[
+"East River / Basin Electric co-ops",
+"SPP",
+"Rural eastern SD"
+]
+],
+"ghi": [
+2.0,
+3.0,
+4.3,
+5.4,
+6.1,
+6.7,
+6.8,
+5.9,
+4.7,
+3.3,
+2.1,
+1.7
+],
+"ghi_label": "Sioux Falls",
+"lat": 43.5,
+"wind_cf": 0.42,
+"wind_note": "Eastern South Dakota wind, about 40%+ (approximate).",
+"notes": [
+"Load shape is MISO Local Resource Zone 1; NSP-Minnesota\u2019s South Dakota load (Sioux Falls) is a small part of it."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Sioux Falls: Big Sioux aquifer plus Lewis & Clark Regional Water (Missouri River).",
+"rights": "Prior appropriation (Water Management Board).",
+"notes": [
+"Data centers must semiannually report water use to the Water Management Board."
+],
+"rules": [
+[
+"SB 135 (2026): notify local water providers; written compatibility determination; board can cap use after residential needs",
+"https://mylrc.sdlegislature.gov/api/Documents/SessionLaw/306613.pdf?Year=2026"
+]
+]
+},
+"land": {
+"value": [
+"South Dakota 2026",
+4770,
+1400
+],
+"sites": [
+[
+"Sioux Falls area (Xcel)",
+"No hyperscale proposal public",
+"\u2014",
+"Route Fifty",
+"https://www.route-fifty.com/infrastructure/2026/03/data-center-restrictions-signed-south-dakota-law-after-push-incentives-failed/412358"
+]
+],
+"rules": [
+[
+"SB 135 session law text",
+"https://mylrc.sdlegislature.gov/api/Documents/SessionLaw/306613.pdf?Year=2026"
+]
+]
+}
+}
+}
+}

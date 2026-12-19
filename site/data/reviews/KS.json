@@ -1,0 +1,135 @@
+{
+"state": "KS",
+"reviewed": "2026-12-19",
+"utilities": {
+"22500": {
+"headline": "Evergy has 3 GW of large-load contracts across Kansas and Missouri and a 1.4 GW letter of intent west of Kansas City; customers over 75 MW pay a premium tariff.",
+"nerc": [
+"SPP",
+"Not rated high"
+],
+"load": "SWPP:WR",
+"dc": [
+[
+"Peak demand under large-load contracts (Evergy system)",
+"3 GW (2.5 GW LLPS, ~450\u2013500 MW other)",
+"Q1 2026",
+"Evergy Q1 2026 call",
+"https://www.fool.com/earnings/call-transcripts/2026/05/07/evergy-evrg-q1-2026-earnings-transcript/"
+],
+[
+"Kansas Central contracts",
+"Fifth data center ESA signed in Kansas Central",
+"Q1 2026",
+"same",
+"https://www.fool.com/earnings/call-transcripts/2026/05/07/evergy-evrg-q1-2026-earnings-transcript/"
+],
+[
+"Letter of intent, west of Kansas City",
+"1.4 GW (Digital Realty), ~$4B capital",
+"2026",
+"T&D World",
+"https://www.tdworld.com/utility-business/news/55417145/evergy-ceo-sees-steady-cadence-of-esas-through-2028"
+],
+[
+"Retail sales growth outlook",
+"7\u20138% a year through 2030",
+"2026",
+"Utility Dive (Yahoo)",
+"https://finance.yahoo.com/sectors/energy/articles/evergy-expects-retail-sales-rise-091324018.html"
+]
+],
+"policy": [
+"Large Load Power Service (LLPS) tariff for customers above 75 MW: about 20% premium, minimum bills; premiums pooled to temper other customers\u2019 increases.",
+"Evergy plans more than 5 GW of new generation through 2032 and is keeping some Kansas coal longer."
+],
+"neighbors": [
+[
+"Evergy Metro",
+"SWPP:KCPL",
+"Kansas City metro"
+],
+[
+"Kansas co-ops (Sunflower, KEPCo)",
+"SPP",
+"Western and rural Kansas"
+],
+[
+"OG&E / AEP-PSO",
+"SPP",
+"Oklahoma"
+]
+],
+"ghi": [
+2.8,
+3.6,
+4.7,
+5.7,
+6.3,
+6.9,
+7.0,
+6.2,
+5.1,
+4.0,
+2.9,
+2.5
+],
+"ghi_label": "Topeka / Wichita",
+"lat": 38.5,
+"wind_cf": 0.42,
+"wind_note": "Kansas wind is among the strongest in the country, about 40%+ (approximate).",
+"notes": [
+"Load shape is SPP\u2019s Westar (WR) zone, which is Evergy Kansas Central."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Kansas River and reservoirs in the east; Ogallala aquifer (declining) in the west.",
+"rights": "Prior appropriation (Kansas Division of Water Resources); western Groundwater Management Districts restrict new rights.",
+"notes": [
+"Western Kansas siting must reckon with Ogallala depletion."
+],
+"rules": [
+[
+"Kansas Water Office: state water plan and Ogallala programs",
+"https://kwo.ks.gov/"
+]
+]
+},
+"land": {
+"value": [
+"Kansas 2026",
+3540,
+2400
+],
+"sites": [
+[
+"West of Kansas City (LOI)",
+"1.4 GW",
+"Digital Realty partnership",
+"T&D World",
+"https://www.tdworld.com/utility-business/news/55417145/evergy-ceo-sees-steady-cadence-of-esas-through-2028"
+],
+[
+"Gardner (Beale Infrastructure)",
+"Withdrawn May 2026",
+"Residents opposed; no city incentives",
+"KCTV",
+"https://www.kctv5.com/2026/10/27/evergy-says-data-centers-wont-raise-your-rates-heres-how-that-works/"
+]
+],
+"rules": [
+[
+"Large-load requirements explained by Evergy (KCC-approved)",
+"https://www.kctv5.com/2026/10/28/evergy-executive-answers-questions-about-data-centers-after-email-customers/"
+]
+]
+}
+}
+}
+}

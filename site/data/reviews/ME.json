@@ -1,0 +1,122 @@
+{
+"state": "ME",
+"reviewed": "2026-12-19",
+"utilities": {
+"3266": {
+"headline": "Maine nearly enacted the nation\u2019s first statewide data center moratorium in 2026; the governor vetoed it but signed a ban on business tax incentives for data centers.",
+"nerc": [
+"NPCC-New England",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"dc": [
+[
+"LD 307 moratorium (20 MW+ until Nov 2027)",
+"Passed; vetoed Apr 24, 2026",
+"Apr 2026",
+"Bloomberg Law",
+"https://news.bloomberglaw.com/daily-labor-report/maine-governor-rejects-first-in-nation-bill-pausing-data-centers"
+],
+[
+"Jay mill site (JGT2 Redevelopment)",
+"Up to 25 MW from CMP",
+"Mar 2026",
+"ENR",
+"https://www.enr.com/articles/62842-maine-moves-to-pause-data-centers-before-demand-arrives"
+],
+[
+"ISO-NE large loads in formal study",
+"A couple hundred MW, region-wide",
+"Mar 2026",
+"same",
+"https://www.enr.com/articles/62842-maine-moves-to-pause-data-centers-before-demand-arrives"
+]
+],
+"policy": [
+"Data centers barred from state business-development tax incentives (signed Apr 2026).",
+"Bangor passed a six-month local moratorium."
+],
+"neighbors": [
+[
+"ISO New England",
+"ISO-NE",
+"Rest of the New England grid"
+],
+[
+"New York ISO",
+"NYISO",
+"Western interface"
+],
+[
+"Hydro-Qu\u00e9bec / New Brunswick",
+"NPCC",
+"Imports from Canada"
+]
+],
+"ghi": [
+1.8,
+2.8,
+4.0,
+4.8,
+5.4,
+5.7,
+5.8,
+5.1,
+4.0,
+2.7,
+1.7,
+1.4
+],
+"ghi_label": "Portland / Augusta",
+"lat": 44.3,
+"wind_cf": 0.3,
+"wind_note": "Western and northern Maine ridgeline wind, about 30% (approximate).",
+"notes": [
+"Load shape is ISO-NE\u2019s Maine load zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Abundant surface water; mill sites have river intakes.",
+"rights": "Riparian; DEP regulates large withdrawals.",
+"notes": [
+"Former paper-mill sites (Jay, Loring) offer water, rail and transmission."
+],
+"rules": []
+},
+"land": {
+"value": [
+"Maine 2026",
+4700,
+2700
+],
+"sites": [
+[
+"Jay (former mill)",
+"\u226425 MW",
+"Under the vetoed moratorium\u2019s threshold",
+"ENR",
+"https://www.enr.com/articles/62842-maine-moves-to-pause-data-centers-before-demand-arrives"
+],
+[
+"Former Loring Air Force Base",
+"Proposed",
+"Emera Maine/Versant area, not CMP",
+"Route Fifty",
+"https://www.route-fifty.com/artificial-intelligence/2026/04/maine-set-ban-data-centers-becoming-first-state-nation-do-so/412853/"
+]
+],
+"rules": [
+[
+"Maine Data Center Coordination Council proposed in LD 307",
+"https://news.bloomberglaw.com/daily-labor-report/maine-lawmakers-pass-first-in-nation-data-center-moratorium"
+]
+]
+}
+}
+}
+}

@@ -1,0 +1,98 @@
+{
+"state": "HI",
+"reviewed": "2026-12-19",
+"utilities": {
+"19547": {
+"headline": "Hawaii has no hyperscale proposals; isolated island grids, industrial power near 38\u00a2/kWh, and a legislative study of loads as small as 5 MW make it a poor fit for large data centers.",
+"nerc": [
+"Outside NERC\u2019s assessment areas",
+"Not rated (isolated grid, not in the 2025 LTRA)"
+],
+"kpi": {
+"cust": 472536,
+"ba": "HECO",
+"cust_label": "Customers (all islands, end of 2024)"
+},
+"dc": [
+[
+"Hyperscale proposals",
+"None received",
+"2026",
+"Hawaii Legislature HCR 206",
+"https://data.capitol.hawaii.gov/sessions/session2026/bills/HCR206_HD1_.pdf"
+],
+[
+"Industrial power price",
+"37.6\u00a2/kWh (Jul 2026 YTD)",
+"Oct 2026",
+"AmCompute (EIA data)",
+"https://www.amcompute.com/data-center-site-finder/hawaii"
+],
+[
+"Oahu firm generation",
+"Kahe 650 MW, Waiau 402 MW, CIP 130 MW, Schofield 50 MW",
+"2024",
+"Hawaiian Electric",
+"https://www.hawaiianelectric.com/about-us/power-facts"
+]
+],
+"policy": [
+"Legislature asked the State Energy Office to study data centers of 5 MW+ (water, emissions, island-grid reliability).",
+"Utility is replacing Waiau steam units with aeroderivative turbines; renewables 36% (2024)."
+],
+"neighbors": [
+[
+"Kaua\u02bbi Island Utility Cooperative",
+"KIUC",
+"Kaua\u02bbi (separate grid)"
+]
+],
+"ghi": [
+4.0,
+4.6,
+5.2,
+5.6,
+6.1,
+6.4,
+6.4,
+6.4,
+6.0,
+5.1,
+4.2,
+3.8
+],
+"ghi_label": "Oahu (leeward)",
+"lat": 21.3,
+"wind_cf": 0.35,
+"wind_note": "Trade-wind sites (Kahuku, Kawailoa), about 35% (approximate).",
+"notes": [
+"No EIA-930 hourly load is published for Hawaii; the hourly shape and firming tabs are unavailable."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Oahu: Board of Water Supply aquifers (Pearl Harbor aquifer).",
+"rights": "Public trust; Commission on Water Resource Management; designated water management areas on Oahu.",
+"notes": [
+"The 2021 Red Hill fuel leak shut off part of Honolulu\u2019s supply; aquifer capacity is tightly managed."
+],
+"rules": [
+[
+"HCR 206 (2026): working group to study data center water use and impacts",
+"https://data.capitol.hawaii.gov/sessions/session2026/bills/HCR206_HD1_.pdf"
+]
+]
+},
+"land": {
+"value_note": "Not in USDA\u2019s 2026 land value survey; industrial land on Oahu is scarce and expensive.",
+"sites": [],
+"rules": []
+}
+}
+}
+}

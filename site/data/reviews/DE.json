@@ -1,0 +1,134 @@
+{
+"state": "DE",
+"reviewed": "2026-12-19",
+"utilities": {
+"5027": {
+"headline": "Delmarva says six data center projects would add about 2.1 GW in Delaware, close to the state\u2019s 2.7 GW summer peak, but the 1.2 GW Project Washington was blocked under the Coastal Zone Act.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"dc": [
+[
+"Data center projects in Delmarva\u2019s Delaware review",
+"6 projects, ~2.1 GW",
+"Early 2026",
+"Sierra Club Delaware",
+"https://www.sierraclub.org/delaware/data-centers"
+],
+[
+"Project Washington, Delaware City (Starwood)",
+"1,200 MW; Coastal Zone permit denied",
+"2026",
+"Technical.ly",
+"https://technical.ly/civics/delaware-data-center-foia-reveals-hidden-energy-demands/"
+],
+[
+"Delaware summer peak (for scale)",
+"~2,700 MW",
+"2025",
+"Delaware PSC",
+"https://depsc.delaware.gov/?p=34150"
+],
+[
+"Largest existing data center",
+"~3 MW",
+"2026",
+"Sierra Club Delaware",
+"https://www.sierraclub.org/delaware/proposed-data-center-projects"
+]
+],
+"policy": [
+"New law: Delmarva must create a separate, higher rate class for large data centers (HB 233).",
+"PSC opened a large-load tariff docket and paused new large interconnections (Oct 2025)."
+],
+"neighbors": [
+[
+"PECO",
+"PJM",
+"Philadelphia, across the line"
+],
+[
+"Atlantic City Electric",
+"PJM",
+"Across the Delaware Bay"
+],
+[
+"BGE / Delmarva Maryland",
+"PJM",
+"Maryland"
+]
+],
+"ghi": [
+2.2,
+3.0,
+4.1,
+5.2,
+5.8,
+6.2,
+6.1,
+5.4,
+4.5,
+3.4,
+2.3,
+1.9
+],
+"ghi_label": "Wilmington",
+"lat": 39.7,
+"wind_cf": 0,
+"wind_note": "Little onshore wind; offshore wind serves the system.",
+"notes": [
+"Load shape is the DPL zone of PJM (Delaware and Maryland\u2019s Eastern Shore)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Northern Delaware: Brandywine and Christina rivers and wells; Delaware River tidal.",
+"rights": "Riparian; DNREC allocation permits; Delaware River Basin Commission.",
+"notes": [
+"Residents raised water use at the Delaware City town hall."
+],
+"rules": [
+[
+"Coastal Zone Act: DNREC ruled Project Washington a prohibited heavy-industry use",
+"https://www.sierraclub.org/delaware/data-centers-de"
+]
+]
+},
+"land": {
+"value": [
+"Delaware 2026",
+9550,
+7800
+],
+"sites": [
+[
+"Delaware City (Project Washington)",
+"11 buildings, ~6M sq ft",
+"Blocked under the Coastal Zone Act",
+"Delaware Public Media",
+"https://www.delawarepublic.org/politics-government/2025-07-22/its-craziness-plan-for-vast-data-center-dominates-energy-stakeholders-panel"
+],
+[
+"Newark project",
+"Early approval stage",
+"New Castle County",
+"Daily Record",
+"https://thedailyrecord.com/2025/12/23/delmarva-power-large-load-electric-rates-delaware/"
+]
+],
+"rules": [
+[
+"New Castle County considering data center zoning (2026)",
+"https://thedailyrecord.com/2025/12/23/delmarva-power-large-load-electric-rates-delaware/"
+]
+]
+}
+}
+}
+}

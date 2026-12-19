@@ -1,0 +1,139 @@
+{
+"state": "MA",
+"reviewed": "2026-12-19",
+"utilities": {
+"54913": {
+"headline": "Eversource fields large data center study requests across New England, but Massachusetts now ties permits above 25 MW to a clean-energy and community framework.",
+"nerc": [
+"NPCC-New England",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"load": "ISNE:4008",
+"dc": [
+[
+"Hyperscale study requests (Eversource CT/MA/NH)",
+"50+ in two years; 1\u20135 GW under study",
+"2026",
+"Hartford Business Journal",
+"https://hartfordbusiness.com/article/under-study-developers-explore-hyperscale-data-centers-in-ct-despite-pushback/"
+],
+[
+"Existing smaller data centers (Eversource, 3 states)",
+"~150 sites, ~400 MW",
+"2026",
+"same",
+"https://hartfordbusiness.com/article/under-study-developers-explore-hyperscale-data-centers-in-ct-despite-pushback/"
+],
+[
+"Grandfathered projects",
+"Markey Group, Lowell (40 MW); Westfield (274 MW)",
+"Sep 2026",
+"Axios Boston",
+"https://www.axios.com/local/boston/2026/09/15/massachusetts-data-centers-executive-order"
+],
+[
+"ISO-NE large loads in formal study",
+"A couple hundred MW",
+"Mar 2026",
+"ENR",
+"https://www.enr.com/articles/62842-maine-moves-to-pause-data-centers-before-demand-arrives"
+]
+],
+"policy": [
+"Executive Order 658 (Sep 2026): state permits for data centers above 25 MW require conformance with the June 2026 Statement of Expectations; DPU to set large-load rates.",
+"Sales-tax exemption applications paused June 2026."
+],
+"neighbors": [
+[
+"ISO New England",
+"ISO-NE",
+"Rest of the New England grid"
+],
+[
+"New York ISO",
+"NYISO",
+"Western interface"
+],
+[
+"Hydro-Qu\u00e9bec / New Brunswick",
+"NPCC",
+"Imports from Canada"
+]
+],
+"ghi": [
+1.9,
+2.8,
+3.9,
+4.8,
+5.5,
+5.9,
+5.9,
+5.2,
+4.2,
+3.0,
+1.9,
+1.6
+],
+"ghi_label": "Boston",
+"lat": 42.4,
+"wind_cf": 0,
+"wind_note": "Little onshore wind; offshore wind serves the system.",
+"notes": [
+"Load shape is ISO-NE\u2019s Northeast Massachusetts/Boston (NEMA) load zone; NSTAR also serves southeastern and western Massachusetts."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Greater Boston: MWRA Quabbin and Wachusett reservoirs; elsewhere local systems.",
+"rights": "Riparian with permits under the Water Management Act (MassDEP).",
+"notes": [
+"State framework requires proof of water availability without harming existing users."
+],
+"rules": [
+[
+"Statement of Expectations (Jun 2026): water-efficient cooling and compliance with withdrawal rules",
+"https://www.mass.gov/doc/healey-driscoll-administration-statement-of-expectations-for-responsible-data-center-development-and-operations-in-massachusetts/download"
+],
+[
+"EO 658: permits above 25 MW conditioned on the framework",
+"https://www.mass.gov/executive-orders/no-658-establishing-requirements-for-responsible-data-center-development-and-operations-in-massachusetts-to-protect-and-support-ratepayers-communities-and-the-environment"
+]
+]
+},
+"land": {
+"value": [
+"Massachusetts 2026",
+26600,
+15400
+],
+"sites": [
+[
+"Westfield (Servistar Realties)",
+"274 MW",
+"Grandfathered under EO 658",
+"Axios Boston",
+"https://www.axios.com/local/boston/2026/09/15/massachusetts-data-centers-executive-order"
+],
+[
+"Lowell (Markey Group)",
+"40 MW",
+"Existing",
+"same",
+"https://www.axios.com/local/boston/2026/09/15/massachusetts-data-centers-executive-order"
+]
+],
+"rules": [
+[
+"EO 658 requires community agreements and local approval",
+"https://www.bdlaw.com/publications/massachusetts-conditions-large-data-center-permits-on-community-agreements/"
+]
+]
+}
+}
+}
+}
