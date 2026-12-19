@@ -377,6 +377,15 @@ def add_h8760(pack: dict) -> dict:
     pack["h8760_src"] = _H8.get("source", "") + ", 2025"
     return pack
 
+def _review_loads(st: str) -> set:
+    """Load areas that a hand review assigns to its utilities (site/data/reviews/ST.json, key 'load')."""
+    f = ROOT / "site" / "data" / "reviews" / f"{st}.json"
+    if not f.exists():
+        return set()
+    rv = json.loads(f.read_text())
+    return {u["load"] for u in rv.get("utilities", {}).values() if u.get("load")}
+
+
 def packs(only: list[str] | None = None) -> None:
     import geopandas as gpd
     import pandas as pd
@@ -464,6 +473,9 @@ def packs(only: list[str] | None = None) -> None:
         cs = [c for c in cities if area.contains(shape({"type": "Point", "coordinates": [c[4], c[3]]}))]
         cs = [[c[0], FIPS.get(c[1], c[1]), c[2], c[3], c[4]] for c in sorted(cs, key=lambda c: -c[2])]
         loads = {u["load"]: prof[u["load"]] for u in utils if u["load"] and u["load"] in prof}
+        for k in _review_loads(st):  # zones chosen in hand reviews (e.g. MISO:0035, ERCO:NCEN)
+            if k in prof:
+                loads[k] = prof[k]
         land = []
         for i in land_tree.sindex.query(area, predicate="intersects"):
             land += _rings(land_all[i].intersection(clip), tol * 2)

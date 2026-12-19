@@ -8,6 +8,7 @@
 "MISO",
 "High from winter 2028"
 ],
+"load": "MISO:8910",
 "dc": [
 [
 "Amazon investment in Mississippi",
@@ -32,10 +33,10 @@
 ],
 [
 "Campus megawatts",
-"Not disclosed",
-"",
-"",
-""
+"Not disclosed; Entergy CEO declined to give the load (AWS Madison Co. and AVAIO Rankin Co. both served)",
+"Sep 2025",
+"Mississippi Today interview",
+"https://mississippitoday.org/2025/09/17/entergy-mississippi-ceo-fisackerly-answers-questions-on-data-centers-and-electricity-rates/"
 ]
 ],
 "policy": [
@@ -83,7 +84,8 @@
 "wind_cf": 0,
 "wind_note": "Little usable onshore wind.",
 "notes": [
-"Load shape shown is all of MISO."
+"Load shape shown is all of MISO.",
+"Load shape: MISO Zones 8, 9 and 10 (Arkansas, Louisiana, Mississippi, east Texas), EIA-930 2025. Closer to this utility than the whole-MISO curve; zone data is gross load only (wind and solar are reported for the whole balancing area)."
 ],
 "reviewed": "2026-12-15",
 "ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."

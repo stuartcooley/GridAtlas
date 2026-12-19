@@ -8,6 +8,7 @@
 "MISO",
 "High from winter 2028"
 ],
+"load": "MISO:0035",
 "dc": [
 [
 "Proposed large-load threshold",
@@ -21,7 +22,7 @@
 "5 GW+ each",
 "Dec 2026",
 "Iowa Capital Dispatch, via same",
-""
+"https://mgrid.org/2026/12/12/midamerican-asks-iowa-regulators-to-make-loads-over-50-mw-pay-for-the-new-generation-and-transmission-they-need/"
 ],
 [
 "New supply proposed",
@@ -82,7 +83,8 @@
 "wind_cf": 0.4,
 "wind_note": "Iowa wind, about 40% capacity factor (approximate).",
 "notes": [
-"Strong wind makes Iowa the best wind-plus-battery firming case in the reviews so far; try adding wind in the calculator."
+"Strong wind makes Iowa the best wind-plus-battery firming case in the reviews so far; try adding wind in the calculator.",
+"Load shape: MISO Zones 3 and 5 (Iowa and Missouri), EIA-930 2025. Closer to this utility than the whole-MISO curve; zone data is gross load only (wind and solar are reported for the whole balancing area)."
 ],
 "reviewed": "2026-12-15",
 "ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."

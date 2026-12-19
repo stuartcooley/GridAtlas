@@ -1,0 +1,100 @@
+{
+"state": "NM",
+"reviewed": "2026-12-19",
+"utilities": {
+"15473": {
+"headline": "PNM serves Meta's Los Lunas campus and a dozen smaller data centers; nearly half of new large-load requests are now data centers.",
+"nerc": [
+"WECC-Southwest",
+"Normal"
+],
+"dc": [
+[
+"Economic development requests (2024)",
+"4,166 MW, 39% data centers (47% in 2025)",
+"2026",
+"PNM 2026 IRP workshop",
+"https://www.pnm.com/documents/d/pnm.com/forecasts-demand-markets-"
+],
+[
+"Data centers served",
+"About a dozen, \"hundreds of megawatts\" combined",
+"2025",
+"PNM spokesperson (via Yahoo/Santa Fe New Mexican)",
+"https://www.yahoo.com/news/articles/calculating-cost-data-center-gold-045900386.html"
+],
+[
+"Meta Los Lunas",
+"Expanded under special service contracts with dedicated renewables and storage",
+"Jul 2026",
+"NM PRC presentation",
+"https://www.nmlegis.gov/handouts/WNR%20071326%20Item%207%20PRC%20Data%20Centers%20Large%20Load%20Energy%20Use.pdf"
+],
+[
+"Margarita Data Center, Mesa del Sol",
+"Up to 500 MW (generation permitting)",
+"Sep 2025",
+"NM Economic Development certification request",
+"https://edd.newmexico.gov/wp-content/uploads/2025/10/NMEDD-Cert.-Letter-Request-PNM-Mesa-del-Sol-9.11.2025-Exhibit-Amendments.pdf"
+],
+[
+"New resources sought",
+"At least 900 MW for 2029-2032 (500 MW by 2030)",
+"2026",
+"PNM RFP",
+"https://www.pnm.com/rfp"
+]
+],
+"policy": [
+"Energy Transition Act: 100% carbon-free by 2045, so new data center supply leans on solar, storage and geothermal.",
+"PNM proposed a data center tariff in its rate case; a statewide large data center moratorium bill is planned for 2027."
+],
+"neighbors": [
+[
+"El Paso Electric",
+"WECC-Southwest",
+"Southern New Mexico (Project Jupiter is there)"
+],
+[
+"Southwestern Public Service (Xcel)",
+"SPP",
+"Eastern New Mexico"
+],
+[
+"Tri-State",
+"WECC-Rockies",
+"Rural co-ops"
+],
+[
+"APS / TEP",
+"WECC-Southwest",
+"Arizona"
+]
+],
+"ghi": [
+3.3,
+4.2,
+5.6,
+6.9,
+7.6,
+8.0,
+7.4,
+6.8,
+5.9,
+4.7,
+3.6,
+3.0
+],
+"ghi_label": "Albuquerque",
+"lat": 35.1,
+"wind_cf": 0.38,
+"wind_note": "Eastern New Mexico wind, about 38% (approximate), delivered over long lines.",
+"notes": [
+"Record peak 2,264 MW, reported by the Albuquerque Journal (year to confirm).",
+"Meta's 150 MW geothermal deal with XGS Energy supports Los Lunas."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+}
+}
+}

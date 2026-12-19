@@ -1,0 +1,100 @@
+{
+"state": "KY",
+"reviewed": "2026-12-19",
+"utilities": {
+"10171": {
+"headline": "KU and LG&E carry a 14.7 GW development pipeline, almost all data centers, but no data center has signed a service agreement yet.",
+"nerc": [
+"SERC-Central",
+"High (2026-2030)"
+],
+"dc": [
+[
+"Development pipeline, LG&E and KU",
+"14.7 GW through 2032 (12.8 GW data centers)",
+"Q3 2026",
+"PPL Q3 2026 (via Utility Dive)",
+"https://www.utilitydive.com/news/ppl-increases-capital-plan-to-25b-with-proposed-kentucky-gas-plant/874129/"
+],
+[
+"Probability-weighted new load by 2032",
+"3.7 GW (vs. 1.75 GW in the 2025 CPCN)",
+"Q2 2026",
+"PPL Q2 2026 (via Zacks)",
+"https://www.zacks.com/stock/news/2989406/"
+],
+[
+"Projects with signed reimbursement agreements",
+"1.3 GW",
+"Q2 2026",
+"same",
+"https://www.zacks.com/stock/news/2989406/"
+],
+[
+"Next generation",
+"645 MW gas plant proposed (in service Q2 2032); next CPCN after a data center ESA is signed",
+"Nov 2026",
+"same as row 1",
+"https://www.utilitydive.com/news/ppl-increases-capital-plan-to-25b-with-proposed-kentucky-gas-plant/874129/"
+],
+[
+"First hyperscale campus (LG&E side)",
+"Poe Companies / PowerHouse Data Centers",
+"Jan 2025",
+"LG&E",
+"https://lge-ku.com/newsroom/press-releases/2025/01/16/lge-announces-first-major-data-center-electric-customer"
+]
+],
+"policy": [
+"2025 approval of Mill Creek 6 and Brown 12 (over 1.2 GW) was tied to economic development load; semiannual load updates go to the PSC.",
+"Kentucky's EPIC commission (June 2026) advises the legislature on data center cost allocation."
+],
+"neighbors": [
+[
+"LG&E",
+"SERC-Central",
+"Same LGEE balancing area (Louisville)"
+],
+[
+"Kentucky Power / Duke Energy Kentucky / EKPC",
+"PJM",
+"East and north"
+],
+[
+"TVA",
+"SERC-Central",
+"South"
+],
+[
+"Big Rivers",
+"MISO",
+"West Kentucky"
+]
+],
+"ghi": [
+2.2,
+3.0,
+4.0,
+5.1,
+5.8,
+6.2,
+6.1,
+5.5,
+4.6,
+3.5,
+2.4,
+1.9
+],
+"ghi_label": "Lexington / Louisville",
+"lat": 38.1,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape is the LGEE balancing area (KU and LG&E together).",
+"Coal-heavy system; new data center load is planned around gas combined cycle."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+}
+}
+}

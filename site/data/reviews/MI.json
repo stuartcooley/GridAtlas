@@ -8,6 +8,7 @@
 "MISO",
 "High from winter 2028"
 ],
+"load": "MISO:0027",
 "dc": [
 [
 "Executed data center agreements",
@@ -83,7 +84,8 @@
 "wind_cf": 0.33,
 "wind_note": "Michigan Thumb wind, about 33% (approximate).",
 "notes": [
-"DTE says its existing plants plus the customer-funded storage can serve Saline without new baseload generation."
+"DTE says its existing plants plus the customer-funded storage can serve Saline without new baseload generation.",
+"Load shape: MISO Zones 2 and 7 (Wisconsin, Upper Peninsula and Lower Michigan), EIA-930 2025. Closer to this utility than the whole-MISO curve; zone data is gross load only (wind and solar are reported for the whole balancing area)."
 ],
 "reviewed": "2026-12-15",
 "ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."

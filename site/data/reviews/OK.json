@@ -1,0 +1,93 @@
+{
+"state": "OK",
+"reviewed": "2026-12-19",
+"utilities": {
+"15474": {
+"headline": "PSO is adding capacity for an aluminum smelter and data centers in northeast Oklahoma, under a new large-load tariff for customers over 75 MW.",
+"nerc": [
+"SPP",
+"Not rated high"
+],
+"dc": [
+[
+"Large-load pipeline",
+"Not published as a single figure; Meta Project Anthem (Tulsa-Coweta) under construction",
+"Jul 2026",
+"Fox 25 / Tulsa",
+"https://okcfox.com/news/local/as-ai-data-centers-expand-oklahoma-moves-to-protect-residential-ratepayers-07-25-2026"
+],
+[
+"New capacity preapproved for large loads",
+"About $1.2-1.3 billion of generation and storage, costs mainly on large-load customers",
+"May 2026",
+"KGOU",
+"https://www.kgou.org/energy/2026-05-13/pso-to-invest-1-2-billion-in-new-energy-projects-to-meet-growing-demand"
+],
+[
+"Large-load tariff threshold",
+"75 MW (approved Nov 5, 2026, details still under study)",
+"Nov 2026",
+"GCN",
+"https://gcn.com/oklahoma-regulators-approve-pso-rate-hike/23300/"
+],
+[
+"Other large load",
+"$4 billion Emirates Global Aluminium smelter, Inola",
+"Jun 2026",
+"Oklahoma House (Rep. Gann)",
+"https://www.okhouse.gov/posts/news-20260602_2"
+]
+],
+"policy": [
+"Data Center Customer Ratepayer Protection Act (HB 2992) took effect July 1, 2026 for new loads of 75 MW and up.",
+"PSO and OG&E signed the Ratepayer Protection Pledge (July 2026)."
+],
+"neighbors": [
+[
+"OG&E",
+"SPP",
+"Central and western Oklahoma"
+],
+[
+"SWEPCO (AEP)",
+"SPP",
+"Same CSWS zone; Arkansas, Louisiana, east Texas"
+],
+[
+"Grand River Dam Authority",
+"SPP",
+"Northeast Oklahoma"
+],
+[
+"Western Farmers / Liberty (Empire)",
+"SPP",
+"West; Missouri border"
+]
+],
+"ghi": [
+2.8,
+3.6,
+4.7,
+5.7,
+6.1,
+6.7,
+6.9,
+6.1,
+5.0,
+3.9,
+2.9,
+2.5
+],
+"ghi_label": "Tulsa",
+"lat": 36.2,
+"wind_cf": 0.4,
+"wind_note": "Oklahoma wind, about 40% capacity factor (approximate).",
+"notes": [
+"Load shape is the SPP CSWS zone (PSO and SWEPCO together).",
+"OG&E, not PSO, serves Google's Stillwater and Muskogee data centers."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+}
+}
+}

@@ -8,7 +8,20 @@
 "ERCOT",
 "High from 2029"
 ],
-"load": "ERCO",
+"load": "ERCO:NCEN",
+"kpi": {
+"cust": 4100000,
+"cust_label": "homes and businesses served (Oncor, Feb 2026)",
+"sales": {
+"res_mwh": 46588719,
+"com_mwh": 49907371,
+"ind_mwh": 65710986,
+"tot_mwh": 162207076
+},
+"sales_label": "2024 deliveries (Oncor sustainability data)",
+"src": "https://devwww.oncor.com/content/oncorwww/us/en/home/investors/sustainability.html",
+"ba": "ERCO"
+},
 "dc": [
 [
 "Data center load in Oncor's queue",
@@ -36,7 +49,7 @@
 "$6.0 billion",
 "Sep 30, 2026",
 "Oncor Q3 2026 results",
-""
+"https://finviz.com/news/416930/oncor-reports-third-quarter-2026-results"
 ],
 [
 "ERCOT-wide large-load requests",
@@ -86,7 +99,9 @@
 "wind_cf": 0.35,
 "wind_note": "West Texas and Panhandle wind, about 35% capacity factor (approximate).",
 "notes": [
-"Oncor sells delivery, not energy, so EIA-861 shows no sales for it; load shown is all of ERCOT."
+"Oncor sells delivery, not energy, so EIA-861 shows no sales for it; load shown is all of ERCOT.",
+"Load shape: ERCOT North Central weather zone (Dallas-Fort Worth); Oncor also serves parts of the North, West, Far West and East zones, EIA-930 2025. Closer to this utility than the whole-ERCO curve; zone data is gross load only (wind and solar are reported for the whole balancing area).",
+"Customers and deliveries come from Oncor, not EIA-861 (Texas retail providers report sales instead). Commercial includes \"other retail\" (lighting, 0.36 TWh). Deliveries rose to about 171 TWh in 2025, mostly industrial."
 ],
 "reviewed": "2026-12-15",
 "ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."

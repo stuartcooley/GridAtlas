@@ -1,0 +1,87 @@
+{
+"state": "SC",
+"reviewed": "2026-12-19",
+"utilities": {
+"17539": {
+"headline": "Dominion Energy South Carolina keeps its data center pipeline confidential; the visible signal is a 2,180 MW gas plant it is building with Santee Cooper.",
+"nerc": [
+"SERC-East",
+"Elevated"
+],
+"dc": [
+[
+"Canadys Station (with Santee Cooper)",
+"2,180 MW gas combined cycle, approved May 14, 2026",
+"May 2026",
+"Dominion Energy / Santee Cooper release",
+"https://s205.q4cdn.com/611413639/files/doc_news/2026/05/Dominion-Energy-Santee-Cooper-Joint-Project-Receives-Key-Regulatory-Approval.pdf"
+],
+[
+"Economic development pipeline in High Load forecast",
+"Filed as confidential (2026 IRP, Docket 2026-9-E)",
+"Aug 2026",
+"Sierra Club testimony (Metz), table 5 redacted",
+"https://www.sierraclub.org/sites/default/files/2026-08/public-desc-2026-irp-direct-testimony-metz.pdf"
+],
+[
+"Santee Cooper (same balancing area) winter peak growth",
+"+1,250 MW by 2030 vs. its 2023 plan",
+"Sep 2026",
+"APPA",
+"https://www.publicpower.org/node/31333"
+],
+[
+"2026 IRP hearing",
+"Began Nov 9, 2026",
+"Nov 2026",
+"SC Public Service Commission",
+"https://www.psc.sc.gov/sites/psc/files/Documents/PINs/PIN--DESC%20IRP%20Hearing%20(November%202026).pdf"
+]
+],
+"policy": [
+"Canadys is being permitted as an Energy Infrastructure Project under the 2025 South Carolina Energy Security Act (Act 41).",
+"DESC residential rates were about 12% below the national average (Dominion, Feb 2026)."
+],
+"neighbors": [
+[
+"Santee Cooper",
+"SERC-East",
+"Same SC balancing area; Canadys partner"
+],
+[
+"Duke Energy Carolinas / Progress",
+"SERC-East",
+"North and east"
+],
+[
+"Georgia Power (Southern Co.)",
+"SERC-Southeast",
+"Across the Savannah River"
+]
+],
+"ghi": [
+2.9,
+3.7,
+4.8,
+5.9,
+6.2,
+6.3,
+6.1,
+5.6,
+4.9,
+4.0,
+3.1,
+2.6
+],
+"ghi_label": "Columbia",
+"lat": 34.0,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind; offshore wind is not planned for this system.",
+"notes": [
+"Large-load figures are filed confidentially; ask DESC economic development for site-specific capacity."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+}
+}
+}
