@@ -91,9 +91,11 @@ docs/REVIEW_TEMPLATE.md). Oklahoma trial first, then all 25 states / 26 utilitie
 cooling water at WUE 0.1-0.36 L/kWh (EPRI 2025), campus land 20-110 ac per 100 MW (public projects), farmland values
 from USDA NASS Land Values 2026. Paused here before the remaining states, as requested.
 
+- Batch 6 (2026-12-19): AL Alabama Power, MN Xcel NSP (MISO Zone 1), CO Xcel PSCo, AR Entergy Arkansas (MISO 8-10), NE OPPD;
+  first batch built on template v2 with water and land. CO NERC area rating left unconfirmed.
+
 Queue (ordered by data center pressure)
-- Batch 6+: remaining states, largest utility first
-- Candidate batch 6: AL Alabama Power, MN Xcel (NSP), CO Xcel (PSCo), AR Entergy Arkansas, NE OPPD
+- Batch 7+: remaining states, largest utility first
 
 Still open for every review
 - Solar values are approximate typical-year figures; pull NREL site data (the NREL API was unreachable from the cloud

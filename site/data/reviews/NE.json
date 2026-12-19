@@ -1,0 +1,149 @@
+{
+"state": "NE",
+"reviewed": "2026-12-19",
+"utilities": {
+"14127": {
+"headline": "OPPD is nearly out of room: data centers grew to about a fifth of its sales, and it reports under 100 MW of spare capacity for new large customers.",
+"nerc": [
+"SPP",
+"Not rated high"
+],
+"dc": [
+[
+"Spare capacity for new or expanding customers",
+"Under 100 MW for the next few years",
+"Nov 2026",
+"Flatwater (via Planetizen)",
+"https://www.planetizen.com/node/138812"
+],
+[
+"Data center share of OPPD sales",
+"1% (2018) \u2192 21% (2024) \u2192 41% (2035 projection)",
+"2026",
+"Archyde (summarizing OPPD figures)",
+"https://www.archyde.com/nebraska-power-grid-strains-under-data-center-boom-and-growing-demand-prompting-rate-hikes/"
+],
+[
+"Expected load growth",
+"~100 MW a year for the foreseeable future",
+"2026",
+"Greater Omaha Chamber (OPPD 2026 plan)",
+"https://www.newsfromthestates.com/node/438398"
+],
+[
+"OPPD system peak",
+"2,789 MW",
+"2025",
+"OPPD quick facts",
+"https://oppd.com/about/quick-facts"
+],
+[
+"Google proposal with private gas plant",
+"Power use above all of Lincoln",
+"Mar 2026",
+"WOWT",
+"https://www.wowt.com/2026/03/13/google-proposes-nebraska-data-center-requiring-more-power-than-all-lincoln/"
+]
+],
+"policy": [
+"OPPD and LES make large customers pay for their own substations and grid infrastructure.",
+"2026 law opens a path for privately built plants serving large loads (Tenaska/Google), off public-power rate base."
+],
+"neighbors": [
+[
+"Nebraska Public Power District",
+"SPP",
+"Rest of eastern Nebraska"
+],
+[
+"Lincoln Electric System",
+"SPP",
+"Lincoln"
+],
+[
+"MidAmerican Energy",
+"MISO",
+"Council Bluffs, across the river"
+]
+],
+"ghi": [
+2.4,
+3.3,
+4.4,
+5.4,
+6.0,
+6.6,
+6.6,
+5.8,
+4.7,
+3.4,
+2.3,
+2.0
+],
+"ghi_label": "Omaha",
+"lat": 41.3,
+"wind_cf": 0.42,
+"wind_note": "Nebraska wind, about 42% (approximate).",
+"notes": [
+"Load shape is OPPD\u2019s own SPP zone (EIA-930 2025)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Omaha: Metropolitan Utilities District, from the Missouri River and Platte River well fields.",
+"rights": "Surface water: prior appropriation (DNR). Groundwater: managed by local Natural Resources Districts.",
+"notes": [
+"Google\u2019s Nebraska data centers used about 732 million gallons in 2025, more than Omaha MUD customers use in a week.",
+"Meta Sarpy County withdrew 26.7\u201337.5 million gallons a year (2020\u20132024), with evaporative plus closed-loop cooling."
+],
+"rules": [
+[
+"2026 law: the Department of Water, Energy and Environment collects annual data center water and power data",
+"https://www.thecooldown.com/green-tech/google-water-use-nebraska-drought-concerns/"
+]
+]
+},
+"land": {
+"value": [
+"Nebraska 2026",
+6960,
+1590
+],
+"sites": [
+[
+"Meta Sarpy County (OPPD)",
+"4 million sq ft",
+"Evaporative plus closed-loop",
+"Grist (via Route Fifty)",
+"https://www.route-fifty.com/infrastructure/2026/07/nebraska-wants-data-centers-come-clean-about-water-usage/414775/"
+],
+[
+"Google Papillion and Omaha (OPPD)",
+"Two campuses",
+"OPPD territory",
+"Flatwater Free Press",
+"https://flatwaterfreepress.org/data-centers-can-guzzle-serious-water-as-some-nebraskans-worry-tech-giants-seek-solutions/"
+],
+[
+"Tenaska land options, southeast Nebraska",
+"Hundreds of acres",
+"Possible private gas plant for Google",
+"WOWT",
+"https://www.wowt.com/2026/03/13/google-proposes-nebraska-data-center-requiring-more-power-than-all-lincoln/"
+]
+],
+"rules": [
+[
+"Public power districts cannot condemn private plants built for large loads (bill heard Feb 2026)",
+"https://update.legislature.ne.gov/?p=39863"
+]
+]
+}
+}
+}
+}

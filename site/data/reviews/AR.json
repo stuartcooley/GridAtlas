@@ -1,0 +1,136 @@
+{
+"state": "AR",
+"reviewed": "2026-12-19",
+"utilities": {
+"814": {
+"headline": "Entergy Arkansas is building around Google\u2019s 1,100-acre West Memphis campus, with Google paying for new solar, storage and a 500 kV substation.",
+"nerc": [
+"MISO",
+"High from winter 2028"
+],
+"load": "MISO:8910",
+"dc": [
+[
+"Google West Memphis campus",
+"$4 billion; ~600 MW under development",
+"2025\u20132026",
+"Data Center Dynamics",
+"https://datacenterdynamics.com/en/news/google-expands-partnership-with-entergy-arkansas-will-fund-renewable-energy-and-grid-upgrades-for-west-memphis-data-center"
+],
+[
+"Second phase (Oct 2026)",
+"~$600 million of generation and transmission paid by Google, incl. 440 MW solar PPA",
+"Oct 2026",
+"Baxtel",
+"https://baxtel.com/news/entergy-adds-440mw-solar-ppa-for-google-west-memphis-expansion"
+],
+[
+"Customer savings claimed (Google + AVAIO)",
+"$2.2 billion over two decades",
+"2026",
+"Entergy",
+"https://www.entergy.com/datacenters/arkansas"
+],
+[
+"Entergy data center pipeline (all states)",
+"7\u201312 GW",
+"2025",
+"Utility Dive",
+"https://www.utilitydive.com/news/gas-continues-to-dominate-entergy-plans-as-data-center-pipeline-grows/804521/"
+]
+],
+"policy": [
+"Entergy \u201cFair Share Plus\u201d terms: data centers fund upgrades and carry minimum bills.",
+"Contract terms with Google are partly redacted at the Arkansas PSC."
+],
+"neighbors": [
+[
+"TVA / MLGW",
+"SERC-Central",
+"Across the river in Memphis"
+],
+[
+"SWEPCO / OG&E",
+"SPP",
+"West Arkansas"
+],
+[
+"Arkansas Electric Cooperative Corp.",
+"MISO",
+"Rural Arkansas"
+]
+],
+"ghi": [
+2.7,
+3.5,
+4.6,
+5.6,
+6.1,
+6.6,
+6.5,
+6.0,
+5.0,
+3.9,
+2.8,
+2.4
+],
+"ghi_label": "Little Rock / West Memphis",
+"lat": 35.0,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape: MISO Zones 8\u201310 (Arkansas, Louisiana, Mississippi, east Texas), EIA-930 2025; gross load only."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "East Arkansas: Mississippi River alluvial and Sparta aquifers; Central Arkansas Water serves Little Rock.",
+"rights": "Riparian; the state Natural Resources Commission registers large withdrawals.",
+"notes": [
+"Google says West Memphis water use will be limited to domestic needs.",
+"Central Arkansas Water said one proposed Little Rock area data center could use about 4 million gallons a day."
+],
+"rules": [
+[
+"Pulaski County adopted data center rules requiring water and wastewater plans (veto overridden, Oct 2026)",
+"https://www.newsfromthestates.com/node/435143"
+]
+]
+},
+"land": {
+"value": [
+"Arkansas 2026",
+3850,
+3500
+],
+"sites": [
+[
+"Google West Memphis (Entergy Arkansas)",
+"1,100 ac",
+"Galet 500/230 kV substation expansion",
+"Arkansas Advocate",
+"https://www.route-fifty.com/artificial-intelligence/2025/10/google-state-and-local-officials-mark-start-4-billion-ai-data-center-west-memphis/408587/"
+],
+[
+"AVAIO, Little Rock area",
+"Planned",
+"One of six planned Arkansas projects",
+"Arkansas Advocate",
+"https://www.newsfromthestates.com/node/428991"
+]
+],
+"rules": [
+[
+"Several counties have moratoria; Fayetteville and Little Rock adopted stricter rules",
+"https://talkbusiness.net/2026/08/fort-smith-water-surcharge-one-idea-in-crafting-data-center-development-rules/"
+]
+]
+}
+}
+}
+}

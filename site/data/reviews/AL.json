@@ -1,0 +1,142 @@
+{
+"state": "AL",
+"reviewed": "2026-12-19",
+"utilities": {
+"195": {
+"headline": "Alabama Power shares Southern Company\u2019s 17 GW of contracted large load; a 2026 state law now sets the approval test for data center contracts of 150 MW and up.",
+"nerc": [
+"SERC-Southeast",
+"Normal"
+],
+"dc": [
+[
+"Southern Co. contracted large load (GA, AL, MS)",
+"17 GW through the mid-2030s",
+"Q2 2026",
+"Utility Dive",
+"https://www.utilitydive.com/news/southern-co-contracted-large-load-data-centers/826919/?.tsrc=rss"
+],
+[
+"Southern Co. data center load on the system",
+"1.2 GW+, up 55% year over year",
+"Q2 2026",
+"same",
+"https://www.utilitydive.com/news/southern-co-contracted-large-load-data-centers/826919/?.tsrc=rss"
+],
+[
+"Southern Co. prospective pipeline",
+"75 GW",
+"Q2 2026",
+"AJC",
+"https://www.ajc.com/business/2026/07/southern-companys-data-center-pipeline-keeps-filling-up/"
+],
+[
+"Project Marvel, Bessemer",
+"~700 ac, $14.5 billion; water supply needs \u201csignificant upgrades\u201d",
+"2025\u20132026",
+"Inside Climate News",
+"https://insideclimatenews.org/news/12072025/bessemer-alabama-water-utility-data-center-upgrades/"
+],
+[
+"Birmingham data center under construction",
+"300 MW",
+"Aug 2026",
+"Inside Climate News",
+"https://insideclimatenews.org/news/19082026/alabama-power-proposed-data-centers-utility-bills/"
+]
+],
+"policy": [
+"Act 610 (from Oct 1, 2026): state approval standard for data center contracts of 150 MW+; PSC reviews unredacted terms.",
+"Alabama Power requires full cost recovery, minimum bills and minimum terms from data centers."
+],
+"neighbors": [
+[
+"Georgia Power / Mississippi Power",
+"SERC-Southeast",
+"Same Southern Company balancing area"
+],
+[
+"TVA",
+"SERC-Central",
+"North Alabama"
+],
+[
+"PowerSouth",
+"SERC-Southeast",
+"South Alabama co-ops"
+]
+],
+"ghi": [
+2.8,
+3.6,
+4.7,
+5.8,
+6.2,
+6.3,
+6.0,
+5.6,
+4.9,
+4.0,
+3.0,
+2.5
+],
+"ghi_label": "Birmingham",
+"lat": 33.5,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape is the whole Southern Company (SOCO) balancing area; Alabama Power is not reported separately."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Birmingham area: Black Warrior River (Mulberry Fork) and Cahaba systems via Central Alabama Water and smaller authorities.",
+"rights": "Riparian; Alabama has no comprehensive state water plan.",
+"notes": [
+"The Bessemer project\u2019s water use was never disclosed; the local authority said it could not supply it without major upgrades.",
+"Endangered darters near Bessemer were raised against the project."
+],
+"rules": [
+[
+"No state data center water law; Alabama Power says cooling and water use vary by design",
+"https://www.alabamapower.com/company/media-room/energy-answers/data-center-facts-for-alabama-communities.html"
+]
+]
+},
+"land": {
+"value": [
+"Alabama 2026",
+4650,
+3500
+],
+"sites": [
+[
+"Project Marvel, Bessemer (Alabama Power)",
+"~700 ac wooded site; 18 buildings planned",
+"Rezoning delayed amid water concerns",
+"Broadband Breakfast",
+"https://broadbandbreakfast.com/bessemer-ala-delays-vote-on-14-5-billion-data-center/"
+],
+[
+"Birmingham site (Alabama Power)",
+"300 MW, under construction",
+"Opposed by neighbors",
+"Inside Climate News",
+"https://insideclimatenews.org/news/19082026/alabama-power-proposed-data-centers-utility-bills/"
+]
+],
+"rules": [
+[
+"Data centers became an Alabama election issue in 2026; local NDAs drew criticism",
+"https://www.newsfromthestates.com/node/420415"
+]
+]
+}
+}
+}
+}
