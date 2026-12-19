@@ -87,7 +87,55 @@
 "Load shape shown is the whole AEP zone of PJM."
 ],
 "reviewed": "2026-12-15",
-"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "New Carlisle draws on the Kankakee Aquifer, also used for town supply and farm irrigation.",
+"rights": "Riparian; Indiana DNR registers significant withdrawals; Lake Michigan basin falls under the Great Lakes Compact.",
+"notes": [
+"AWS expects New Carlisle to cool with outside air ~98% of the year and use ~18 million gallons a year.",
+"Construction dewatering at New Carlisle may pump up to 19 billion gallons (Purdue/CAC)."
+],
+"rules": [
+[
+"HEA 1406 (2026) ordered a state report on data center water and utility effects (Dec 2026)",
+"https://indianacapitalchronicle.com/wp-content/uploads/2026/12/HEA1406%C2%A727-DataCenterReport_.pdf"
+]
+]
+},
+"land": {
+"value": [
+"Indiana 2026",
+8600,
+2850
+],
+"sites": [
+[
+"AWS Project Rainier, New Carlisle (I&M)",
+"~1,200 ac, $11 billion",
+"Indiana Enterprise Center; 2.2 GW+ expected",
+"Circle of Blue",
+"https://www.circleofblue.org/2026/water-energy/inside-americas-first-data-center-only-utility/"
+],
+[
+"Microsoft, eastern St. Joseph County",
+"Planned",
+"I&M territory",
+"ABC57",
+"https://abc57.com/news/rising-water-demands-amid-influx-of-data-centers-alliance-for-the-great-lakes"
+]
+],
+"rules": [
+[
+"Siting is decided by counties and towns; hyperscale campuses run 200 to 1,000+ acres (IU ERI)",
+"https://eri.iu.edu/resources/fact-sheets/data-centers.html"
+]
+]
+}
 }
 }
 }

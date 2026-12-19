@@ -79,7 +79,52 @@
 "Dark, wet winters make solar a poor fit for firming here; hydro and wind carry the region."
 ],
 "reviewed": "2026-12-15",
-"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Hillsboro and the Joint Water Commission draw on the Tualatin basin; Hillsboro has a single main source.",
+"rights": "Prior appropriation (Oregon Water Resources Department).",
+"notes": [
+"Hillsboro data centers used 112 million gallons in 2025, 3% of industrial use.",
+"Data centers took about 13% of PGE energy deliveries in 2025."
+],
+"rules": [
+[
+"POWER Act: PGE large-load rules approved (Order 26-239)",
+"https://www.oregon.gov/puc/forms/Forms%20and%20Reports/2026%20POWER%20Act%20Legislative%20Report.pdf"
+],
+[
+"Hillsboro paused new AI data centers for 120 days (2026)",
+"https://katu.com/news/local/story/hillsboro-pauses-new-ai-data-centers-whats-next-over-the-next-120-days-portland-oregon-big-tech-green-environment-climate-change-water-local-community-utilities-money"
+]
+]
+},
+"land": {
+"value": [
+"Oregon 2026",
+4540,
+1120
+],
+"sites": [
+[
+"North Hillsboro Industrial Area (PGE)",
+"18 sites, ~429 ac (8% of the area); average ~22 ac, largest ~90 ac",
+"Submarine-cable landings",
+"City of Hillsboro",
+"https://www.hillsboro-oregon.gov/community/data-centers"
+]
+],
+"rules": [
+[
+"Data centers allowed in most industrial zones, limited in some (Hillsboro)",
+"https://www.oregon.gov/energy/get-involved/Documents/2026-04-24-3-Dan-Dias-City-of-Hillsboro-OR-DCAC-Land-Use-Presentation.pdf"
+]
+]
+}
 }
 }
 }

@@ -88,7 +88,58 @@
 "Load shape: MISO Zones 3 and 5 (Iowa and Missouri), EIA-930 2025. Closer to this utility than the whole-MISO curve; zone data is gross load only (wind and solar are reported for the whole balancing area)."
 ],
 "reviewed": "2026-12-15",
-"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "St. Louis region: Missouri and Mississippi rivers via city and county water systems.",
+"rights": "Riparian; DNR registers major water users.",
+"notes": [
+"St. Charles residents opposed Project Cumulus partly over water supply."
+],
+"rules": [
+[
+"State data center water and power bills failed in the 2026 session",
+"https://missouriindependent.com/2026/06/05/theyre-already-here-regulating-data-centers-stalls-in-missouri/"
+]
+]
+},
+"land": {
+"value": [
+"Missouri 2026",
+5310,
+2850
+],
+"sites": [
+[
+"TerraWatt Midtown St. Louis (Ameren)",
+"$3 billion",
+"City\u2019s first large-scale data center",
+"St. Louis Public Radio",
+"https://www.stlpr.org/health-science-environment/2026-09-30/data-centers-power-plant-buildout-ameren-missouri-20-year-plan"
+],
+[
+"Festus (Ameren)",
+"$6 billion, approved Mar 2026",
+"Council slate ousted in April vote",
+"St. Louis Public Radio",
+"https://www.stlpr.org/government-politics-issues/2026-09-02/data-center-backlash-unites-missouri-towns-lawmakers-big-tech"
+]
+],
+"rules": [
+[
+"City of St. Charles ban (May 2026) after a 440-ac proposal; St. Charles County six-month ban (Jul 2026)",
+"https://www.stlpr.org/government-politics-issues/2026-07-14/st-charles-county-officials-approve-half-year-ban-on-data-center-projects-alter-senior-tax-freeze"
+],
+[
+"Missouri DNR: data centers need 10 to 100+ ac",
+"https://dnr.mo.gov/data-e-services/centers"
+]
+]
+}
 }
 }
 }

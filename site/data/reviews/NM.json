@@ -94,7 +94,62 @@
 "Meta's 150 MW geothermal deal with XGS Energy supports Los Lunas."
 ],
 "reviewed": "2026-12-19",
-"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Extremely high: New Mexico is the only U.S. state in WRI\u2019s top category",
+"WRI via Business Insider",
+"https://www.businessinsider.nl/new-mexico-faces-extreme-water-stress-2019-8/"
+],
+"supply": "Middle Rio Grande surface water and groundwater; new users usually buy existing rights.",
+"rights": "Prior appropriation (Office of the State Engineer).",
+"notes": [
+"Meta Los Lunas uses about 75,000 gallons a day (advocacy group figure).",
+"Project Jupiter (El Paso Electric area) bought sod-farm rights of 2,400 acre-feet a year and says it uses closed-loop cooling."
+],
+"rules": [
+[
+"State Engineer briefing to lawmakers on data center water (Aug 2026)",
+"https://www.nmlegis.gov/handouts/CCJ%20100526%20Item%2011%20Data%20Center%20Water%20Use.pdf"
+]
+]
+},
+"land": {
+"value": [
+"New Mexico 2026",
+2090,
+650
+],
+"sites": [
+[
+"Meta Los Lunas (PNM)",
+"750 ac",
+"Expanded several times since 2016",
+"Sierra Club",
+"https://sierraclub.org/sierra/rural-louisiana-meta-s-new-data-center-promises-growth-what-cost"
+],
+[
+"Margarita Data Center, Mesa del Sol (PNM)",
+"Up to 500 MW",
+"Generation permitting",
+"NM EDD",
+"https://edd.newmexico.gov/wp-content/uploads/2025/10/NMEDD-Cert.-Letter-Request-PNM-Mesa-del-Sol-9.11.2025-Exhibit-Amendments.pdf"
+],
+[
+"Project Jupiter, Santa Teresa (for comparison)",
+"1,400 ac, 2.5 GW",
+"El Paso Electric area",
+"NPR",
+"https://www.wlrn.org/npr-breaking-news/2026-06-14/worries-over-water-as-a-giant-data-center-moves-into-the-new-mexico-desert"
+]
+],
+"rules": [
+[
+"Industrial revenue bonds abate 95% of property tax for large campuses (Project Jupiter example)",
+"https://www.nmlegis.gov/handouts/WNR%20102925%20Item%205%20EDD%20Data%20Center%20Economic%20Incentives.pdf"
+]
+]
+}
 }
 }
 }

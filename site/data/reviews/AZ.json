@@ -93,7 +93,59 @@
 "Summer-peaking system: solar lines up with peak, but evening demand stays high after sunset."
 ],
 "reviewed": "2026-12-15",
-"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"High to extremely high: WRI ranked Arizona the most water-stressed U.S. state (2023)",
+"WRI via Phys.org",
+"https://phys.org/news/2023-08-colorado-river-basin-world-water-stressed.pdf"
+],
+"supply": "Phoenix area: Colorado River (CAP canal), Salt and Verde rivers, and groundwater under the Phoenix Active Management Area.",
+"rights": "Surface water: prior appropriation. Groundwater: Active Management Areas and Assured Water Supply rules (ADWR).",
+"notes": [
+"A midsize closed-loop site may use ~120,000 gallons once to fill; an open-loop site can exceed a million gallons a day (KJZZ).",
+"Google\u2019s Mesa-area campus uses air cooling for the facility."
+],
+"rules": [
+[
+"Local rules: Tucson bans drinking water for cooling; Marana will not supply potable water; Gilbert proposes no potable water and no open-loop cooling",
+"https://www.kjzz.org/text/politics/2026-10-30/communities-across-arizona-consider-stronger-rules-for-data-center-development"
+],
+[
+"Arizona paused certain data center tax incentives for three years (2026)",
+"https://axios.com/2026/06/18/arizona-ai-data-center-water-power"
+]
+]
+},
+"land": {
+"value": [
+"Arizona 2026",
+8300,
+980
+],
+"sites": [
+[
+"Google campus ~30 mi east of downtown Phoenix",
+"185 ac",
+"Air-cooled; first came online 2025",
+"Axios",
+"https://axios.com/2026/06/18/arizona-ai-data-center-water-power"
+],
+[
+"West Valley cluster (Avondale, Tolleson)",
+"Prime, Aligned campuses under construction",
+"Closed-loop designs reported",
+"KJZZ",
+"https://www.kjzz.org/business/2026-09-19/dont-blame-data-centers-for-arizonas-colorado-river-cuts-water-experts-say"
+]
+],
+"rules": [
+[
+"Developers must meet municipal water ordinances and Assured Water Supply standards",
+"https://www.kold.com/2026/09/24/data-centers-expand-across-arizona-experts-weigh-water-concerns-evolving-technology/"
+]
+]
+}
 }
 }
 }

@@ -81,7 +81,47 @@
 "Millard County campuses sit near the retiring Intermountain coal plant's transmission lines."
 ],
 "reviewed": "2026-12-15",
-"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"High: all seven Colorado River states face high or extremely high stress (WRI, 2023)",
+"WRI via Phys.org",
+"https://phys.org/news/2023-08-colorado-river-basin-world-water-stressed.pdf"
+],
+"supply": "Wasatch Front municipal systems and conservancy districts; Utah Lake and groundwater for Eagle Mountain.",
+"rights": "Prior appropriation (Utah Division of Water Rights).",
+"notes": [
+"Salt Lake City bars industries using over 200,000 gallons a day (2022 ordinance)."
+],
+"rules": [
+[
+"HB 76 (in force Jul 1, 2026): new data centers drawing 75 acre-feet a year or more must notify the Division of Water Rights and report use; the state publishes it",
+"https://waterrights.utah.gov/data-centers/"
+]
+]
+},
+"land": {
+"value": [
+"Utah 2026",
+6040,
+2000
+],
+"sites": [
+[
+"Eagle Mountain (Rocky Mountain Power)",
+"Meta campus; QTS building next door",
+"Utah County",
+"Salt Lake Tribune",
+"https://www.sltrib.com/news/politics/2026/01/12/does-utah-have-enough-water-be/www.facebook.com/leiainthefield"
+]
+],
+"rules": [
+[
+"Loads of 100 MW+ get separate electric service terms; sales-tax exemption for 150,000 sq ft+",
+"https://le.utah.gov/interim/2026/pdf/PB_DataCenters.pdf"
+]
+]
+}
 }
 }
 }

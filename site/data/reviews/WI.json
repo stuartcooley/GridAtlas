@@ -88,7 +88,59 @@
 "Load shape: MISO Zones 2 and 7 (Wisconsin, Upper Peninsula and Lower Michigan), EIA-930 2025. Closer to this utility than the whole-MISO curve; zone data is gross load only (wind and solar are reported for the whole balancing area)."
 ],
 "reviewed": "2026-12-15",
-"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Lake Michigan for lakeshore cities (Racine, Port Washington); most of the state lies outside the Great Lakes basin and relies on groundwater.",
+"rights": "Riparian; DNR permits; Great Lakes Compact limits diversions outside the basin.",
+"notes": [
+"Microsoft Mount Pleasant: up to 8.4 million gallons a year, supplied by Racine under a diversion.",
+"Port Washington campus developers claim 22,000 gallons on a peak day with closed-loop cooling."
+],
+"rules": [
+[
+"In the Great Lakes basin, withdrawals over 100,000 gallons a day must be registered and permitted",
+"https://urbanmilwaukee.com/?p=898663"
+],
+[
+"Sierra Club suit challenges DNR permits for the Port Washington campus",
+"https://www.sierraclub.org/wisconsin/we-energies-and-wps-give-customers-break-greed-and-pollution"
+]
+]
+},
+"land": {
+"value": [
+"Wisconsin 2026",
+7600,
+3500
+],
+"sites": [
+[
+"Microsoft Fairwater, Mount Pleasant (We Energies)",
+"Former Foxconn site",
+"First building operating; second $4 billion phase",
+"WPR",
+"https://www.wpr.org/news/microsoft-4-billion-investment-data-center-racine-county-mount-pleasant"
+],
+[
+"Vantage / OpenAI / Oracle, Port Washington (We Energies)",
+"Hundreds of acres (reports differ)",
+"3.5 GW planned",
+"Daily Cardinal",
+"https://www.dailycardinal.com/article/2025/11/wisconsins-new-ai-data-centers-spark-transparency-environmental-concerns"
+]
+],
+"rules": [
+[
+"Local approvals plus DNR permits; litigation over environmental review",
+"https://www.sierraclub.org/wisconsin/we-energies-and-wps-give-customers-break-greed-and-pollution"
+]
+]
+}
 }
 }
 }

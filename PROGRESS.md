@@ -86,6 +86,11 @@ their MISO/ERCOT zones (IA, MO, WI, MI, LA, MS, TX); Oncor gets customers and de
 - Batch 5 (2026-12-19): SC Dominion SC, KY Kentucky Utilities, TN Memphis (MLGW, for TVA), OK PSO, NM PNM
   (SC pipeline is confidential in the 2026 IRP; PSO publishes no single pipeline figure.)
 
+Water and land (2026-12-19): new "Water and land" card on every reviewed page (review keys `water`, `land`; template in
+docs/REVIEW_TEMPLATE.md). Oklahoma trial first, then all 25 states / 26 utilities. Estimator uses the firming load:
+cooling water at WUE 0.1-0.36 L/kWh (EPRI 2025), campus land 20-110 ac per 100 MW (public projects), farmland values
+from USDA NASS Land Values 2026. Paused here before the remaining states, as requested.
+
 Queue (ordered by data center pressure)
 - Batch 6+: remaining states, largest utility first
 - Candidate batch 6: AL Alabama Power, MN Xcel (NSP), CO Xcel (PSCo), AR Entergy Arkansas, NE OPPD

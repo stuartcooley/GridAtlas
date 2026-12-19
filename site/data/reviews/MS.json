@@ -88,7 +88,55 @@
 "Load shape: MISO Zones 8, 9 and 10 (Arkansas, Louisiana, Mississippi, east Texas), EIA-930 2025. Closer to this utility than the whole-MISO curve; zone data is gross load only (wind and solar are reported for the whole balancing area)."
 ],
 "reviewed": "2026-12-15",
-"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Jackson area groundwater and municipal systems (Ridgeland, Canton).",
+"rights": "Permit system run by MDEQ for surface water and groundwater.",
+"notes": [
+"Amazon Ridgeland: ~93 million gallons a year from city groundwater.",
+"Amazon says Madison County sites use outside air ~91% of the year."
+],
+"rules": [
+[
+"Legislature authorized $215.1 million in Madison County borrowing for roads and water and sewer extensions",
+"https://www.industrialinfo.com/news/article/mississippi-incentives-package-paves-way-for-two-amazon-data-centers--327803"
+]
+]
+},
+"land": {
+"value": [
+"Mississippi 2026",
+4060,
+3310
+],
+"sites": [
+[
+"AWS Madison County Mega Site + Ridgeland (Entergy Mississippi)",
+"~1,700 ac on two sites",
+"Expanding past 1 GW",
+"Baxtel",
+"https://baxtel.com/campus/aws-madison-county-mega-site-canton-campus"
+],
+[
+"AWS Clinton (former Delphi plant), Hinds County",
+"$1 billion reuse of an industrial site",
+"Entergy Mississippi",
+"Amazon",
+"https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers"
+]
+],
+"rules": [
+[
+"Mississippi Major Economic Impact Authority funds support the Amazon projects",
+"https://governorreeves.ms.gov/?p=1600"
+]
+]
+}
 }
 }
 }

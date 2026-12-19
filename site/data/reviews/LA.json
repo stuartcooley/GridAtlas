@@ -88,7 +88,48 @@
 "Load shape: MISO Zones 8, 9 and 10 (Arkansas, Louisiana, Mississippi, east Texas), EIA-930 2025. Closer to this utility than the whole-MISO curve; zone data is gross load only (wind and solar are reported for the whole balancing area)."
 ],
 "reviewed": "2026-12-15",
-"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Northeast Louisiana: Boeuf, Tensas and Lower Mississippi watersheds; local systems upgraded with Meta funding.",
+"rights": "Riparian under Louisiana civil law; groundwater use is overseen by the state.",
+"notes": [
+"Meta committed to restore 100% of Richland Parish water use to local watersheds and fund over $300 million in roads, water and wastewater."
+],
+"rules": [
+[
+"Governor directed LED to set ratepayer protections for incentive-backed data centers (2026)",
+"https://axios.com/local/new-orleans/2026/07/13/meta-expansion-data-center-richland-parish"
+]
+]
+},
+"land": {
+"value": [
+"Louisiana 2026",
+3660,
+3600
+],
+"sites": [
+[
+"Meta Hyperion, Richland Parish (Entergy Louisiana)",
+"2,250 ac + 1,400 ac added (late 2025)",
+"Expanding to 5 GW",
+"Data Center Dynamics",
+"https://www.datacenterdynamics.com/en/news/meta-expands-data-center-campus-in-richland-parish-louisiana-to-5gw-will-invest-50bn/"
+]
+],
+"rules": [
+[
+"Former state-owned farmland; state equipment-tax rebates enabled 2024",
+"https://www.axios.com/2024/11/19/meta-louisiana-data-center"
+]
+],
+"flood": "Delta lowlands; check parcels in the Mississippi floodplain."
+}
 }
 }
 }

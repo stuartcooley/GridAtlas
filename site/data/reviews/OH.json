@@ -86,7 +86,63 @@
 "Several large Ohio campuses plan their own gas plants (see the national view)."
 ],
 "reviewed": "2026-12-15",
-"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Central Ohio: Columbus Water & Power (Scioto River reservoirs and wells) serves the New Albany cluster.",
+"rights": "Riparian (reasonable use); Lake Erie basin withdrawals fall under the Great Lakes Compact.",
+"notes": [
+"The 12,000-acre New Albany business park used about 9 million gallons a day in late 2025, 56% of its 16 MGD allocation.",
+"Google New Albany used over 1 billion gallons in 2025; data centers are about 3% of Columbus water use.",
+"Columbus is studying new sources, including sewer mining, for data centers."
+],
+"rules": [
+[
+"No state data center water law; AEP Ohio data center tariff governs power",
+"https://www.occ.ohio.gov/sites/default/files/2026-04/OCC-Data-Centers-in-Ohio_2.pdf"
+]
+]
+},
+"land": {
+"value": [
+"Ohio 2026",
+10100,
+4250
+],
+"sites": [
+[
+"New Albany International Business Park (AEP Ohio)",
+"12,000 ac; ~40 data centers",
+"Amazon, Google, Meta, Microsoft, QTS, CyrusOne",
+"WCPO / Scripps",
+"https://www.wcpo.com/the-price-of-data/how-much-water-do-data-centers-really-use-heres-what-we-learned-from-public-records"
+],
+[
+"Microsoft New Albany",
+"197 ac",
+"15-year tax abatement; also Hebron and Heath sites",
+"ENR",
+"https://www.enr.com/articles/59633-microsoft-announces-1b-ohio-data-center-spend-despite-utility-tariffs"
+],
+[
+"Big Tech land in central Ohio",
+"Over 5,000 ac combined (Amazon ~39%)",
+"Colliers figures",
+"WSYX",
+"https://local12.com/news/nation-world/ohio-data-center-surge-powering-devices-growing-debate-building-growth-acres-80-more-microsoft-intel-meta-facebook-google-amazon-aws"
+]
+],
+"rules": [
+[
+"Zoning and tax abatements are local (city and township) decisions",
+"https://www.occ.ohio.gov/sites/default/files/2026-04/OCC-Data-Centers-in-Ohio_2.pdf"
+]
+]
+}
 }
 }
 }

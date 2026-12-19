@@ -90,7 +90,55 @@
 "Nashville (NES) is the other large TVA distributor; Metro Council began regulating data center sites in Dec 2026."
 ],
 "reviewed": "2026-12-19",
-"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Memphis Sand Aquifer, the sole drinking-water source for Memphis, pumped by MLGW.",
+"rights": "Riparian; TDEC.",
+"notes": [
+"xAI draws about 812,500 gallons a day from the aquifer (Protect Our Aquifer, 2026).",
+"The 13 MGD Colossus Water Recycling Plant stalled in 2026; xAI says work resumes by Q1 2027."
+],
+"rules": [
+[
+"State operating permit for treated-wastewater reuse (Colossus Water Recycling Plant)",
+"https://www.tn.gov/content/dam/tn/environment/water/water-public-notices/ppo_water_2025-06-25-ctc-sop-fact-sheet.pdf"
+]
+]
+},
+"land": {
+"value": [
+"Tennessee 2026",
+6400,
+5910
+],
+"sites": [
+[
+"Colossus 1, Paul R. Lowry Rd. (MLGW)",
+"Former Electrolux plant",
+"300 MW via MLGW",
+"Commercial Appeal",
+"https://www.yahoo.com/news/unpacking-elon-musks-xai-supercomputer-100204089.html"
+],
+[
+"Water recycling plant site",
+"13 ac bought from the city",
+"$80 million plant",
+"Commercial Appeal",
+"https://www.yahoo.com/news/xai-rep-city-land-deal-181752467.html"
+]
+],
+"rules": [
+[
+"Nashville Metro Council began regulating data center sites (Dec 2026)",
+"https://www.nashvillescene.com/news/pithinthewind/tva-data-center-power-demand/article_ded472a2-44ef-45b4-b461-c43dee76bdba.html"
+]
+]
+}
 }
 }
 }

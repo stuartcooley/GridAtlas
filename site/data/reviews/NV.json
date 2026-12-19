@@ -87,7 +87,62 @@
 "Southern Nevada bans evaporative cooling, which raises data center electricity use."
 ],
 "reviewed": "2026-12-15",
-"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"High: all seven Colorado River states face high or extremely high stress (WRI, 2023)",
+"WRI via Phys.org",
+"https://phys.org/news/2023-08-colorado-river-basin-world-water-stressed.pdf"
+],
+"supply": "Las Vegas: Colorado River via the Southern Nevada Water Authority. Reno area: Truckee River and groundwater; TRIC\u2019s district holds rights to over 4 billion gallons a year.",
+"rights": "Prior appropriation (State Engineer); more than half of Nevada\u2019s groundwater basins are over-allocated.",
+"notes": [
+"Google Henderson used ~352 million gallons in 2024, the largest data center account in Southern Nevada.",
+"A 4,000 acre-foot-a-year effluent pipeline serves TRIC."
+],
+"rules": [
+[
+"Southern Nevada: new data centers may not use evaporative cooling",
+"https://thenevadaindependent.com/article/worried-over-how-much-water-data-centers-use-heres-why-nevada-water-managers-arent"
+]
+]
+},
+"land": {
+"value": [
+"Nevada 2026",
+3090,
+870
+],
+"sites": [
+[
+"Tahoe-Reno Industrial Center, Storey County (Sierra Pacific)",
+"Larger than Reno; Switch, Google, Tract, Vantage, Novva",
+"~6 GW of requests, mostly here",
+"Nevada Legislature",
+"https://www.leg.state.nv.us/App/InterimCommittee/REL/Document/32531"
+],
+[
+"Switch Core Campus, Las Vegas (Nevada Power)",
+"11 data centers, 2 million+ sq ft",
+"Subject to the Southern Nevada ban on evaporative cooling for new sites",
+"FOX5",
+"https://www.fox5vegas.com/2026/07/07/fox5-investigates-nevada-data-center-boom-strains-energy-water-land-resources/"
+],
+[
+"Mason Valley, Lyon County",
+"500+ ac rezoned",
+"Near Yerington",
+"Nevada Current",
+"https://www.yahoo.com/news/articles/data-center-water-power-needs-130041180.html"
+]
+],
+"rules": [
+[
+"Storey County industrial framework (since 2000) pre-zones power, water and land at TRIC",
+"https://www.fox5vegas.com/2026/07/07/fox5-investigates-nevada-data-center-boom-strains-energy-water-land-resources/"
+]
+]
+}
 },
 "17166": {
 "headline": "NV Energy (Sierra Pacific in the north) has signed about 6 GW of large-load agreements against roughly 22 GW of inquiries, on a system that peaks near 9 GW. It says it probably cannot serve them without new fossil generation.",
@@ -174,7 +229,62 @@
 "Southern Nevada bans evaporative cooling, which raises data center electricity use."
 ],
 "reviewed": "2026-12-15",
-"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"High: all seven Colorado River states face high or extremely high stress (WRI, 2023)",
+"WRI via Phys.org",
+"https://phys.org/news/2023-08-colorado-river-basin-world-water-stressed.pdf"
+],
+"supply": "Las Vegas: Colorado River via the Southern Nevada Water Authority. Reno area: Truckee River and groundwater; TRIC\u2019s district holds rights to over 4 billion gallons a year.",
+"rights": "Prior appropriation (State Engineer); more than half of Nevada\u2019s groundwater basins are over-allocated.",
+"notes": [
+"Google Henderson used ~352 million gallons in 2024, the largest data center account in Southern Nevada.",
+"A 4,000 acre-foot-a-year effluent pipeline serves TRIC."
+],
+"rules": [
+[
+"Southern Nevada: new data centers may not use evaporative cooling",
+"https://thenevadaindependent.com/article/worried-over-how-much-water-data-centers-use-heres-why-nevada-water-managers-arent"
+]
+]
+},
+"land": {
+"value": [
+"Nevada 2026",
+3090,
+870
+],
+"sites": [
+[
+"Tahoe-Reno Industrial Center, Storey County (Sierra Pacific)",
+"Larger than Reno; Switch, Google, Tract, Vantage, Novva",
+"~6 GW of requests, mostly here",
+"Nevada Legislature",
+"https://www.leg.state.nv.us/App/InterimCommittee/REL/Document/32531"
+],
+[
+"Switch Core Campus, Las Vegas (Nevada Power)",
+"11 data centers, 2 million+ sq ft",
+"Subject to the Southern Nevada ban on evaporative cooling for new sites",
+"FOX5",
+"https://www.fox5vegas.com/2026/07/07/fox5-investigates-nevada-data-center-boom-strains-energy-water-land-resources/"
+],
+[
+"Mason Valley, Lyon County",
+"500+ ac rezoned",
+"Near Yerington",
+"Nevada Current",
+"https://www.yahoo.com/news/articles/data-center-water-power-needs-130041180.html"
+]
+],
+"rules": [
+[
+"Storey County industrial framework (since 2000) pre-zones power, water and land at TRIC",
+"https://www.fox5vegas.com/2026/07/07/fox5-investigates-nevada-data-center-boom-strains-energy-water-land-resources/"
+]
+]
+}
 }
 }
 }

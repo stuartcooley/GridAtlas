@@ -94,7 +94,51 @@
 "A worked 1 GW site screen for Loudoun / Prince William exists (Dec 2026)."
 ],
 "reviewed": "2026-12-15",
-"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states, but 10 of 11 Virginia drought zones have been under drought warning since May 2026",
+"VPM",
+"https://www.vpm.org/generalassembly/2026-06-25/virginia-data-centers-water-usage-srinivasan-yob-wortzel"
+],
+"supply": "Northern Virginia relies on the Potomac and local reservoirs; Loudoun Water delivered over 750 million gallons of reclaimed water to about 40 customers in 2025.",
+"rights": "Riparian; DEQ permits large withdrawals, with a groundwater management area east of I-95.",
+"notes": [
+"On an average day, data centers are 9% of Loudoun County potable water use."
+],
+"rules": [
+[
+"New law: local water authorities report data center water use; public reporting site expected Jan 1, 2027",
+"https://www.wvtf.org/news/2026-06-11/new-virginia-law-requires-data-center-water-usage-be-made-public"
+],
+[
+"2026 budget: before 2032, data centers in scarcity areas or the Eastern Virginia Groundwater Management Area must show they minimized cooling water",
+"https://virginiamercury.com/2026/06/30/virginia-has-a-new-two-year-budget-heres-what-lawmakers-now-require-of-data-centers/"
+]
+]
+},
+"land": {
+"value": [
+"Virginia 2026",
+6400,
+5430
+],
+"sites": [
+[
+"Loudoun County \u201cData Center Alley\u201d (Dominion)",
+"County map of existing and proposed sites",
+"Reclaimed-water service from Loudoun Water",
+"Loudoun County",
+"https://www.loudoun.gov/6402/Data-Centers-Water-Considerations"
+]
+],
+"rules": [
+[
+"High Energy Use Facilities (100 MW+): rezonings need a site assessment of water, farmland, parks and historic sites (state law, applied by Loudoun Oct 2026)",
+"https://www.loudoun.gov/m/newsflash/home/detail/10948"
+]
+]
+}
 }
 }
 }

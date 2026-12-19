@@ -93,7 +93,59 @@
 "ComEd is wires-only; customers buy energy in the PJM market, so capacity prices hit bills directly."
 ],
 "reviewed": "2026-12-15",
-"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Chicago region: Lake Michigan (allocated by IDNR) and deep aquifers that are drawing down in the southwest suburbs.",
+"rights": "Riparian; Lake Michigan allocations by IDNR; little state groundwater control.",
+"notes": [
+"A single large data center can use 1 to 5 million gallons a day (Alliance for the Great Lakes).",
+"State law requires little water-use reporting or watershed review before new uses."
+],
+"rules": [
+[
+"Joliet bans once-through cooling and requires connection to its future Lake Michigan supply",
+"https://ler.illinois.edu/climate-jobs-institute-archive/data-center-growth-in-illinois-spurs-debate-over-energy-reliability-and-affordability/"
+],
+[
+"Pending bills: annual energy and water reporting (SB 2181); Mahomet Aquifer ban (SB 4004)",
+"https://www.ilga.gov/documents/legislation/104/SB/PDF/10400SB4004.pdf"
+]
+]
+},
+"land": {
+"value": [
+"Illinois 2026",
+10200,
+4300
+],
+"sites": [
+[
+"DeKalb (ComEd)",
+"500+ ac rezoned industrial",
+"Growth-hub approach",
+"UIUC LER",
+"https://ler.illinois.edu/climate-jobs-institute-archive/data-center-growth-in-illinois-spurs-debate-over-energy-reliability-and-affordability/"
+],
+[
+"Minooka (ComEd)",
+"700 MW project",
+"Grundy County",
+"EEI large-load list",
+"https://www.eei.org/-/media/Project/EEI/Documents/Issues%20and%20Policy/List%20of%20Large%20Customer%20Projects%20and%20Tariffs"
+]
+],
+"rules": [
+[
+"Governor proposed pausing data center tax incentives (2026 budget address)",
+"https://www.stlpr.org/health-science-environment/2026-05-01/illinois-lawmakers-debate-data-center-regulations-in-response-to-growing-energy-and-water-use-concerns"
+]
+]
+}
 }
 }
 }

@@ -55,7 +55,8 @@ Uses the load in the firming calculator:
 - Cooling water = load × 24 h × WUE, at 0.1 L/kWh (closed-loop or dry) to 0.36 L/kWh (2023 U.S. average, EPRI 2025).
   Evaporative sites run several times higher in summer and can pass 1 million gallons a day.
 - Acre-feet per year at the U.S. average (Mgal/d × 1,120).
-- Campus land: 50–100 acres per 100 MW. This is a Grid Atlas assumption; calibrate against local projects.
+- Campus land: 20–110 acres per 100 MW, the range of public projects (Stargate Saline 250 ac / 1.4 GW;
+  Project Jupiter 1,400 ac / 2.5 GW; Meta Hyperion 2,250 ac / first 2 GW). Buffers and on-site power push it higher.
 - Solar and wind land: the firming mix (6 ac per MW solar, 1 ac per MW wind footprint, plus batteries).
 
 ## Checks before a review is done

@@ -86,7 +86,62 @@
 "Duke figures above are for all Duke utilities; North Carolina has the largest share."
 ],
 "reviewed": "2026-12-15",
-"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Catawba River reservoirs serve the Charlotte-Hickory corridor; eastern sites look to the Tar and other rivers.",
+"rights": "Riparian; NC DEQ registers large withdrawals.",
+"notes": [
+"Catawba County\u2019s old textile mills offer existing water systems, a draw for data centers.",
+"A proposed 900 MW Edgecombe County site would cool with Tar River water."
+],
+"rules": [
+[
+"No state data center water law; concerns include PFAS in cooling discharge",
+"https://www.wunc.org/environment/2026-04-10/data-centers-water-quality-pfas-drought-climate-change"
+]
+]
+},
+"land": {
+"value": [
+"North Carolina 2026",
+5580,
+6380
+],
+"sites": [
+[
+"Catawba County \u201cdata center corridor\u201d (Duke Energy Carolinas)",
+"Apple, Microsoft (4 sites), Google nearby",
+"Existing mill water and power",
+"UNC Media Hub",
+"https://mediahub.unc.edu/?p=14691"
+],
+[
+"PowerHouse, University City, Charlotte",
+"130 ac",
+"Duke Energy Carolinas",
+"WFAE",
+"https://www.wfae.org/energy-environment/2023-08-25/charlottes-lower-carbon-energy-mix-attracts-development"
+],
+[
+"AWS Richmond County (for comparison)",
+"800 ac, $10 billion",
+"Duke Energy Progress territory",
+"Canary Media",
+"https://www.canarymedia.com/articles/utilities/north-carolina-duke-plans-data-center-demand"
+]
+],
+"rules": [
+[
+"Local opposition to farmland campuses (Apex, Stokes County)",
+"https://www.canarymedia.com/articles/utilities/north-carolina-duke-plans-data-center-demand"
+]
+]
+}
 }
 }
 }

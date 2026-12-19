@@ -94,7 +94,61 @@
 "Coal-heavy system; new data center load is planned around gas combined cycle."
 ],
 "reviewed": "2026-12-19",
-"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Ohio and Kentucky rivers and municipal systems (Louisville Water, Kentucky American Water).",
+"rights": "Riparian; Energy and Environment Cabinet (Division of Water) permits withdrawals.",
+"notes": [
+"The withdrawn Oldham County campus was projected to use about 1.5 million gallons a day."
+],
+"rules": [
+[
+"HB 856 (2026) proposed data center water-use reporting",
+"https://apps.legislature.ky.gov/recorddocuments/bill/26RS/hb856/orig_bill.pdf"
+]
+]
+},
+"land": {
+"value": [
+"Kentucky 2026",
+6630,
+4050
+],
+"sites": [
+[
+"Poe / PowerHouse, Carroll County",
+"$9.6 billion, near the Kentucky River",
+"Announced Jul 2026",
+"Kentucky Lantern",
+"https://www.newsfromthestates.com/article/see-where-data-center-developers-are-looking-build-kentucky"
+],
+[
+"Project Lincoln, Oldham County",
+"267 ac, 600 MW",
+"Blocked by county moratorium",
+"WPLN",
+"https://wpln.org/?p=194475"
+],
+[
+"Mason County (Meta)",
+"2,000+ ac rezoned",
+"Near EKPC\u2019s Spurlock plant, outside KU",
+"Spectrum News",
+"https://spectrumnews1.com/ky/bowling-green/news/2026/07/09/kentucky-counties-weigh-data-center-growth-as-moratoriums-spread"
+]
+],
+"rules": [
+[
+"County moratoria spreading (Oldham, Cave City); Cave City sued",
+"https://www.newsfromthestates.com/article/see-where-data-center-developers-are-looking-build-kentucky"
+]
+]
+}
 }
 }
 }

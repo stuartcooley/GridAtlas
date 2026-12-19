@@ -92,7 +92,62 @@
 "The Southern Company balancing area (SOCO) had one spike error in its 2025 EIA-930 data; it has been removed."
 ],
 "reviewed": "2026-12-15",
-"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states; metro Atlanta has been in drought, and planners asked data centers to cut water use (Jun 2026)",
+"Bloomberg Government",
+"https://news.bgov.com/environment-and-energy/drought-ravaged-georgia-asks-data-centers-to-cut-water-use"
+],
+"supply": "Metro Atlanta depends on the Chattahoochee and Lake Lanier; coastal Georgia on the Floridan aquifer.",
+"rights": "Regulated riparian; Georgia EPD permits large withdrawals.",
+"notes": [
+"Generating the power uses roughly 10 times more water than closed-loop cooling on site (Georgia Tech).",
+"Some local utilities have declined data center requests for millions of gallons a day."
+],
+"rules": [
+[
+"No state data center water law yet; 2026 bills sought water disclosure and tax-credit conditions",
+"https://www.wabe.org/outrage-over-surge-of-data-centers-in-georgia-inspires-wave-of-bipartisan-bills/"
+]
+]
+},
+"land": {
+"value": [
+"Georgia 2026",
+4670,
+5100
+],
+"sites": [
+[
+"OpenAI \u201cProject Camellia,\u201d Effingham County",
+"3.2 GW campus",
+"Near Savannah; Georgia Power",
+"Sen. Warnock letter",
+"https://www.warnock.senate.gov/?p=78385"
+],
+[
+"Microsoft / EdgeConneX, Union City",
+"136 ac, ~$2 billion",
+"Under construction",
+"AJC",
+"https://www.ajc.com/politics/2026/01/data-center-tax-breaks-energy-costs-emerge-as-targets-for-georgia-lawmakers"
+],
+[
+"Coweta County proposal near Newnan",
+"~900 MW",
+"Strong local opposition",
+"AJC",
+"https://www.ajc.com/news/2025/08/data-centers-need-a-lot-more-juice-georgia-consumers-fear-being-squeezed/"
+]
+],
+"rules": [
+[
+"Local fights over rezoning (Coweta, Fayette, Mitchell counties)",
+"https://www.gpb.org/news/2026/10/13/data-centers-do-use-lots-and-lots-of-water-maybe-not-where-or-how-you-think"
+]
+]
+}
 }
 }
 }

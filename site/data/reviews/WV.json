@@ -87,7 +87,61 @@
 "Load shape shown is the whole AEP zone."
 ],
 "reviewed": "2026-12-15",
-"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Ohio and Kanawha rivers along the western border; small municipal systems inland.",
+"rights": "Riparian; DEP registers large-quantity users.",
+"notes": [
+"A large data center can use 3 to 5 million gallons a day, about 5\u20138% of all public-supply withdrawals in the state (2023 DEP data)."
+],
+"rules": [
+[
+"HB 2014 (2025) lets certified microgrid data center districts bypass local ordinances; 2026 rules passed without water protections",
+"https://www.yahoo.com/news/articles/wv-house-passes-data-center-110011930.html"
+]
+]
+},
+"land": {
+"value": [
+"West Virginia 2026",
+4400,
+2400
+],
+"sites": [
+[
+"Google, near Buffalo, Putnam County (Appalachian Power)",
+"~1,700 ac",
+"86 MW of Kanawha County solar via the grid",
+"Sierra Club WV",
+"https://www.sierraclub.org/west-virginia/blog/2026/06/data-centers-mountain-state-dividing-spoils"
+],
+[
+"Nscale Monarch, Mason County",
+"2,380 ac",
+"Off-grid gas microgrid (~8 GW), not APCo",
+"News and Sentinel",
+"https://www.newsandsentinel.com/?p=1151592"
+],
+[
+"Fundamental Data Ridgeline, Tucker/Grant (for comparison)",
+"Up to 10,000 ac",
+"Off-grid gas; Mon Power area",
+"Sierra Club WV",
+"https://www.sierraclub.org/west-virginia/blog/2026/06/data-centers-mountain-state-dividing-spoils"
+]
+],
+"rules": [
+[
+"State certification of \u201chigh impact data centers\u201d (Starwood and Nscale, Sep 2026)",
+"https://wvpublic.org/story/energy-environment/second-certified-data-center-announced-for-mason-county/"
+]
+]
+}
 }
 }
 }

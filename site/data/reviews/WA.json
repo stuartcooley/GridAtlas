@@ -79,7 +79,54 @@
 "Winter peak plus a weak winter sun means the firming calculator will show deep December shortfalls."
 ],
 "reviewed": "2026-12-15",
-"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Puget Sound cities draw on mountain reservoirs and wells; most data centers buy from municipal suppliers.",
+"rights": "Prior appropriation (Department of Ecology).",
+"notes": [
+"Ecology (Dec 2026) could not give a statewide account of data center water use; only three Quincy sites hold their own rights (55\u2013227.5 acre-feet a year)."
+],
+"rules": [
+[
+"Governor\u2019s 2027 package: water and energy reporting, no NDAs for public agencies, end of a tax exemption",
+"https://mynorthwest.com/mynorthwest-politics/water-data-center/4310676"
+]
+]
+},
+"land": {
+"value": [
+"Washington 2026",
+3540,
+980
+],
+"sites": [
+[
+"PSE territory",
+"No named hyperscale campus; large-load requests spread across the territory",
+"PSE, Apr 2026",
+"PSE presentation",
+"https://wp.ece.uw.edu/wp-content/uploads/sites/29/2026/04/0402_03d_PSE-NWESS-Presentation-Large-Loads.pdf"
+],
+[
+"Quincy (for comparison)",
+"Data centers pay 57% of the property tax base",
+"Grant PUD hydropower, not PSE",
+"Columbia Basin Herald",
+"https://columbiabasinherald.com/news/2026/feb/02/washington-lawmakers-push-to-regulate-data-centers"
+]
+],
+"rules": [
+[
+"Washington offers no property tax incentive for data centers",
+"https://dor.wa.gov/sites/default/files/2025-12/2025DataCntrWrkgrpPrelimReport.pdf"
+]
+]
+}
 }
 }
 }

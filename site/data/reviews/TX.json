@@ -104,7 +104,59 @@
 "Customers and deliveries come from Oncor, not EIA-861 (Texas retail providers report sales instead). Commercial includes \"other retail\" (lighting, 0.36 TWh). Deliveries rose to about 171 TWh in 2025, mostly industrial."
 ],
 "reviewed": "2026-12-15",
-"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s highest-stress states, but about 74% of Texas was in drought in 2026",
+"Industrial Info",
+"https://www.industrialinfo.com/iirenergy/industry-news/article/data-centers-bring-critical-water-challenges-to-drought-ridden-texas--353616"
+],
+"supply": "Dallas-Fort Worth draws on regional reservoirs through city and district water suppliers.",
+"rights": "Surface water: prior appropriation (TCEQ). Groundwater: rule of capture, managed by local groundwater conservation districts.",
+"notes": [
+"Data centers use under 1% of Texas water today and could reach up to 9% by 2040 (UT Austin research).",
+"Texas does not require closed-loop cooling."
+],
+"rules": [
+[
+"Governor directed the Water Development Board (Sep 14, 2026) to compel water-use reporting by major users",
+"https://www.hklaw.com/en/insights/publications/2026/09/texas-governor-expands-regulatory-pressure-on-data-center-development"
+],
+[
+"Senate interim hearing on data center water (Sep 1, 2026); limits on water-inefficient cooling expected in the 2027 session",
+"https://www.hklaw.com/en/insights/publications/2026/09/texas-senate-scrutinizes-data-center-water-usage"
+]
+]
+},
+"land": {
+"value": [
+"Texas 2026",
+2790,
+2420
+],
+"sites": [
+[
+"Dallas-Fort Worth market (Oncor)",
+"Largest concentration of Texas data centers",
+"Batch Zero governs new large loads in ERCOT",
+"Reed Smith",
+"https://www.reedsmith.com/articles/data-centers-navigating-today-and-what-comes-next/the-rules-and-risks-are-changing-for-texas-data-centers/"
+],
+[
+"Fermi America campus near Amarillo (for comparison)",
+"5,800 ac",
+"Outside ERCOT (SPS); gas and planned nuclear",
+"Industrial Info",
+"https://www.industrialinfo.com/news/article.jsp?newsitemID=353616"
+]
+],
+"rules": [
+[
+"Texas law does not allow county data center moratoria (state senator\u2019s letter to the Attorney General)",
+"https://www.industrialinfo.com/news/article.jsp?newsitemID=353616"
+]
+]
+}
 }
 }
 }

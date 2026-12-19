@@ -87,7 +87,62 @@
 "Load shape: MISO Zones 3 and 5 (Iowa and Missouri), EIA-930 2025. Closer to this utility than the whole-MISO curve; zone data is gross load only (wind and solar are reported for the whole balancing area)."
 ],
 "reviewed": "2026-12-15",
-"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Des Moines area: rivers and shallow aquifers vulnerable to drought and nitrates; Council Bluffs: Missouri River alluvium.",
+"rights": "Regulated riparian; Iowa DNR water-use permits.",
+"notes": [
+"Microsoft\u2019s five West Des Moines campuses use evaporative cooling: 68.5 million gallons in 2024, the city\u2019s largest user."
+],
+"rules": [
+[
+"HF 2447 (2026) proposed data center water and energy reporting",
+"https://www.axios.com/local/des-moines/2026/02/19/iowa-lawmakers-push-data-center-transparency"
+]
+]
+},
+"land": {
+"value": [
+"Iowa 2026",
+10700,
+3800
+],
+"sites": [
+[
+"Microsoft Project Ruthenium, West Des Moines (MidAmerican)",
+"123 ac",
+"Sixth Microsoft site in the area",
+"Freeman Journal",
+"https://www.freemanjournal.net/news/local-news/2026/03/part-ii-how-ai-is-changing-the-world/"
+],
+[
+"Meta Altoona (MidAmerican)",
+"5 million sq ft",
+"Meta\u2019s largest",
+"Freeman Journal",
+"https://www.freemanjournal.net/news/local-news/2026/03/part-ii-how-ai-is-changing-the-world/"
+],
+[
+"QTS Cedar Rapids (for comparison)",
+"612 ac, up to 7 buildings",
+"Alliant territory",
+"QTS",
+"https://q.com/data-centers/cedar-rapids/"
+]
+],
+"rules": [
+[
+"Linn County data center ordinance for unincorporated areas (2026)",
+"https://insideclimatenews.org/news/01032026/iowa-county-data-center-ordinance/"
+]
+],
+"flood": "Council Bluffs sites sit on the Missouri River floodplain."
+}
 }
 }
 }

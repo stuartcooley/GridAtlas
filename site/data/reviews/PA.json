@@ -94,7 +94,55 @@
 "Includes the Susquehanna nuclear campus (AWS) and several large Pennsylvania gas-plant proposals shown on the national view."
 ],
 "reviewed": "2026-12-15",
-"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Susquehanna and Delaware river basins; PPL\u2019s territory spans both.",
+"rights": "Riparian; the Susquehanna and Delaware River Basin Commissions approve large withdrawals and consumptive use.",
+"notes": [
+"SRBC had permitted only one hyperscale data center as of early 2026 and favors dry cooling.",
+"Constellation asked SRBC for up to 73.2 MGD at Three Mile Island to serve data center load (Apr 2026)."
+],
+"rules": [
+[
+"SRBC approval required above its thresholds; public hearings for data center applications",
+"https://www.srbc.gov/regulatory/data-centers/"
+]
+]
+},
+"land": {
+"value": [
+"Pennsylvania 2026",
+9800,
+4350
+],
+"sites": [
+[
+"Middlesex Township, Cumberland County",
+"700 ac, 1.35 GW",
+"Approved for 400,000 gal/day of water",
+"PA DEP advisory council presentation",
+"https://files.dep.state.pa.us/PublicParticipation/Citizens%20Advisory%20Council/CACPortalFiles/Meetings/2026_01/Data%20Center%20Water%20Use%20Presentation.pdf"
+],
+[
+"Homer City former coal plant (for comparison)",
+"$10 billion campus",
+"Outside PPL (western PA)",
+"Center for Rural PA",
+"https://www.rural.pa.gov/Resources/PDFs/news/Data%20Centers%20-%20Part%20I%20Hearing%20Testimony%20Highlights.pdf?t=20260417"
+]
+],
+"rules": [
+[
+"Land use stays with local governments; community benefit agreements are common",
+"https://www.rural.pa.gov/Resources/PDFs/news/Data%20Centers%20-%20Part%20I%20Hearing%20Testimony%20Highlights.pdf?t=20260417"
+]
+]
+}
 }
 }
 }

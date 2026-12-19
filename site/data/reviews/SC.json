@@ -81,7 +81,62 @@
 "Large-load figures are filed confidentially; ask DESC economic development for site-specific capacity."
 ],
 "reviewed": "2026-12-19",
-"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Edisto, Congaree and Savannah rivers; coastal plain aquifers in the Lowcountry.",
+"rights": "SCDES permits surface withdrawals; groundwater in Capacity Use Areas needs permits.",
+"notes": [
+"South Carolina does not track data center water use.",
+"Canadys uses existing Edisto River intakes; its groundwater permit was issued Aug 21, 2026."
+],
+"rules": [
+[
+"Prefiled 2027 bill: Data Center Accountability and Development Act (siting permits, WUE reporting)",
+"https://www.scstatehouse.gov/sess127_2027-2028/prever/61_20261215.htm"
+]
+]
+},
+"land": {
+"value": [
+"South Carolina 2026",
+4100,
+4500
+],
+"sites": [
+[
+"Colleton County proposal, ACE Basin",
+"~850 ac (200+ ac wetlands)",
+"On hold after opposition",
+"SCELP",
+"https://scelp.org/news/colleton-data-center"
+],
+[
+"Lighthouse DC, Colleton Industrial Campus",
+"~315 ac",
+"Coastal Electric Co-op site near I-95",
+"Live 5",
+"https://www.live5news.com/2026/12/08/colleton-county-approves-tax-agreement-600-million-data-center-project/"
+],
+[
+"Palmetto Sites program",
+"51 certified sites, 1 to 1,800+ ac",
+"Statewide",
+"WRDW",
+"https://wrdw.com/2026/07/21/sc-80m-investment-data-centers-draw-scrutiny-over-power-jobs"
+]
+],
+"rules": [
+[
+"Nine speculative data center prospects in DESC territory (Senate testimony)",
+"https://scdailygazette.com/?p=12766"
+]
+]
+}
 }
 }
 }
