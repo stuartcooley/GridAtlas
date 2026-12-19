@@ -87,7 +87,82 @@
 "OG&E, not PSO, serves Google's Stillwater and Muskogee data centers."
 ],
 "reviewed": "2026-12-19",
-"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states; the Panhandle (Ogallala) is far drier than PSO\u2019s northeast",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Northeast Oklahoma draws mainly on rivers and reservoirs (Neosho/Grand, Verdigris, Arkansas); MidAmerica Industrial Park treats Neosho River water for its tenants.",
+"rights": "Hybrid: surface water is permitted by the Oklahoma Water Resources Board (OWRB) on prior appropriation; groundwater belongs to the landowner but needs an OWRB permit for non-domestic use.",
+"notes": [
+"Google\u2019s Pryor campus, the largest data center in the state, uses evaporative cooling.",
+"A data center that buys from a city or water district needs no OWRB permit, so most use is not tracked (OWRB director, Jul 2026)."
+],
+"rules": [
+[
+"Groundwater Modernization Act (SB 259, in force Nov 1, 2026): no groundwater for open evaporative cooling; a groundwater permit requires closed-loop or immersion cooling; annual use reports",
+"https://www.okhouse.gov/posts/news-20260806_2"
+],
+[
+"Purchase-from-utility loophole and local concerns (Luther, Yukon)",
+"https://www.hppr.org/hppr-news/2026-07-27/a-loophole-leaves-oklahoma-data-center-water-consumption-largely-untracked"
+],
+[
+"DEQ: wastewater, stormwater and reclaimed-water permits; quantity is OWRB\u2019s job",
+"https://oklahoma.gov/deq/deq-information-on-data-centers.html"
+]
+]
+},
+"land": {
+"value": [
+"Oklahoma 2026",
+2560,
+2200
+],
+"sites": [
+[
+"Tulsa Port of Inola (PSO)",
+"EGA smelter on 350 ac; Inola bought 558 ac for more large users",
+"PSO territory; Union Pacific rail; Verdigris River port",
+"Oklahoma Commerce site selection",
+"https://www.okcommerce.gov/siteselection/"
+],
+[
+"MidAmerica Industrial Park, Pryor",
+"9,000 ac total, over 2,000 ac available",
+"Served by GRDA, not PSO; own water and wastewater plants; Google owns ~800 ac here",
+"MAIP",
+"https://maip.com"
+],
+[
+"Project Mustang, Claremore (Rogers Co.)",
+"Not disclosed",
+"PSO area; neighbors raised concerns at the 2026 bill signing",
+"KJRH",
+"https://www.kjrh.com/news/local-news/gov-stitt-signs-two-data-center-related-bills-to-protect-oklahomans"
+],
+[
+"Google Stillwater (for comparison)",
+"400 ac, ~$3 billion",
+"OG&E territory",
+"Site Selection",
+"https://siteselection.com/recent-business-wins-how-oklahoma-wrangles-major-investment-deals/"
+]
+],
+"rules": [
+[
+"Data Center Customer Ratepayer Protection Act (HB 2992): loads of 75 MW and up; buyers must notify the OCC, the county and adjoining owners within 60 days of buying land",
+"https://oklahoma.gov/occ/divisions/public-utility/energy/electric-utility/data-center-customer-ratepayer-protection-act.html"
+],
+[
+"Local moratoria: Luther (through year end) and Pawhuska have blocked projects",
+"https://www.kgou.org/science-technology-and-environment/2026-07-24/a-loophole-leaves-oklahoma-data-center-water-consumption-largely-untracked"
+]
+],
+"flood": "river bottoms along the Verdigris and Arkansas near Inola and the Port of Catoosa need a parcel check."
+}
 }
 }
 }

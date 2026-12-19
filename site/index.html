@@ -370,6 +370,15 @@ header.g .sub{opacity:.88;font-size:15px;margin-top:4px}
   </div>
   <p class="note" id="rvGhi"></p>
  </div>
+ <div class="card" id="rvWL" style="margin-top:16px" hidden><h3>Water and land</h3>
+  <div class="rvk" id="rvWLk"></div><p class="note" id="rvWLn"></p>
+  <div class="rvgrid" style="margin-top:0">
+   <div><h3>Water</h3><p id="rvWs" style="margin:0 0 6px"></p><ul id="rvWi" style="margin:0;padding-left:18px"></ul>
+    <h3 style="margin-top:12px">Rules</h3><ul id="rvWr" style="margin:0;padding-left:18px"></ul></div>
+   <div><h3>Land</h3><p id="rvLv" style="margin:0 0 6px"></p><div class="scroll"><table class="stack" id="rvLs"><thead><tr><th>Site</th><th>Size</th><th>Power and notes</th><th>Source</th></tr></thead><tbody></tbody></table></div>
+    <h3 style="margin-top:12px">Siting rules and flood</h3><ul id="rvLr" style="margin:0;padding-left:18px"></ul></div>
+  </div>
+ </div>
  <p class="note" id="rvVint"></p>
 </div></section>
 <section><div class="wrap">
@@ -527,6 +536,22 @@ function renderReview(rv,me){
  $('#rvNotes').innerHTML=(rv.notes||[]).map(p=>`<li>${esc(p)}</li>`).join('');
  $('#rvGhi').textContent=`Solar: ${rv.ghi_label}, ${rv.ghi_note} Model: monthly GHI × 1.25 tracking gain × 0.84 performance ratio × 1.3 DC/AC, clipped at inverter rating; battery sized to carry the night on the annual-average day, then tested on each month's average day. Wind: ${rv.wind_note} Screening only.`;
  $('#rvVint').innerHTML=`<b>Data vintage.</b> Demand figures carry their own dates above. Customers and sales: EIA-861 2024. Load: EIA-930 hourly 2025${(me.load&&PK_LOADS_CLEANED(me))?' (spike errors removed)':''}. Territories: HIFLD/PNNL. Reviewed ${esc(rv.reviewed)}; refresh when the utility's next quarterly figures post.`;
+
+ // water and land
+ const WA=rv.water,LA=rv.land;$('#rvWL').hidden=!(WA||LA);
+ const lnk=(t,u)=>u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
+ if(WA||LA){
+  $('#rvWs').innerHTML=WA?`<b>Water stress:</b> ${esc(WA.stress[0])}. ${lnk(WA.stress[1],WA.stress[2])}`:'';
+  $('#rvWi').innerHTML=WA?[['Supply',WA.supply],['Water rights',WA.rights]].map(([k,v])=>`<li><b>${k}:</b> ${esc(v)}</li>`).join('')+(WA.notes||[]).map(n=>`<li>${esc(n)}</li>`).join(''):'';
+  $('#rvWr').innerHTML=WA?(WA.rules||[]).map(([t,u])=>`<li>${lnk(t,u)}</li>`).join(''):'';
+  $('#rvLv').innerHTML=LA?`<b>Farmland, ${esc(LA.value[0])}:</b> cropland $${fmt(LA.value[1])}/acre, pasture $${fmt(LA.value[2])}/acre (${lnk('USDA NASS Land Values 2026','https://esmis.nal.usda.gov/sites/default/release-files/795999/land0726.txt')}). Industrial sites with power and water usually sell for several times this.`:'';
+  $('#rvLs tbody').innerHTML=LA?(LA.sites||[]).map(([n,a,w,s,u])=>`<tr><td>${esc(n)}</td><td>${esc(a)}</td><td>${esc(w)}</td><td>${lnk(s,u)}</td></tr>`).join(''):'';
+  $('#rvLr').innerHTML=LA?(LA.rules||[]).map(([t,u])=>`<li>${lnk(t,u)}</li>`).join('')+`<li>Check the parcel in ${lnk('FEMA flood maps','https://msc.fema.gov/portal/home')}${LA.flood?': '+esc(LA.flood):''}</li>`:'';
+ }
+ const wl=()=>{if(!(WA||LA))return;const L=+$('#rvL').value||0,S=+$('#rvS').value||0,W=CF?(+$('#rvW').value||0):0,mgd=x=>L*1000*24*x/3.7854/1e6,ac=[0.5,1.0].map(k=>L*k);
+  const sup=S*6+W;// same direct-land rule as the firming result
+  $('#rvWLk').innerHTML=[[mgd(0.1).toFixed(2)+'–'+mgd(0.36).toFixed(2)+' Mgal/d','cooling water, closed-loop to U.S. average'],[fmt(mgd(0.36)*1120)+' acre-ft/yr','at the U.S. average'],[fmt(ac[0])+'–'+fmt(ac[1])+' ac','campus land (assumption)'],[fmt(sup)+' ac','solar and wind land from the firming mix']].map(([x,y])=>`<div><b>${x}</b><span>${y}</span></div>`).join('');
+  $('#rvWLn').innerHTML=`For a ${fmt(L)} MW flat load (set above). Water uses site WUE of 0.1 L/kWh (closed-loop or dry) to 0.36 L/kWh (2023 U.S. average); evaporative sites run several times higher in summer and can pass 1 million gallons a day (${lnk('EPRI 2025','https://restservice.epri.com/publicdownload/000000003002033251/0/Product')}). Power-plant water for new supply is extra. Campus land uses 50–100 acres per 100 MW, a Grid Atlas assumption to calibrate against local projects.`};
  // firming
  const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],G=rv.ghi,lat=rv.lat*Math.PI/180;
  const DL=[15,46,75,105,135,162,198,228,258,288,318,344].map(n=>{const dec=23.44*Math.PI/180*Math.sin(2*Math.PI*(284+n)/365);return 24/Math.PI*Math.acos(-Math.tan(lat)*Math.tan(dec))});
@@ -541,6 +566,7 @@ function renderReview(rv,me){
   const mo=MON.map((_,m)=>sim(L,prof(m,S,W),P,E,r)),an=mo.reduce((a,v)=>a+v,0)/12;
   $('#rvRes').innerHTML=[[fmt(P)+' MW','battery power'],[fmt(E)+' MWh','battery energy ('+(P>0?(E/P).toFixed(1):'0')+' h)'],[(an*100).toFixed(0)+'%','of annual load served'],[fmt(S*6+W+E/40)+' ac','approx. direct land']].map(([x,y])=>`<div><b>${x}</b><span>${y}</span></div>`).join('');
   $('#rvMon').innerHTML=mo.map((v,i)=>`<div><i class="${v<.995?'short':''}" style="height:${Math.max(2,v*100)}%" title="${MON[i]} ${(v*100).toFixed(0)}%"></i>${MON[i][0]}</div>`).join('');
+  wl();
   const lows=mo.map((v,i)=>[v,MON[i]]).filter(x=>x[0]<.995);$('#rvMnote').textContent=S||W?(lows.length?`Short in ${lows.map(x=>x[1]+' '+(x[0]*100).toFixed(0)+'%').join(', ')}: those months need grid or firm backup.`:'Every month fully served on its average day.'):'Set solar (or press the button) to see the firming result.'};
  for(const k of ['#rvL','#rvS','#rvW','#rvR'])$(k).oninput=run;
  $('#rvAuto').onclick=()=>{const L=+$('#rvL').value,W=CF?(+$('#rvW').value||0):0,r=(+$('#rvR').value||87)/100;let lo=0,hi=L*40;for(let k=0;k<50;k++){const m=(lo+hi)/2,b=bal(L,avg(m,W),r);b.sur>=b.def?hi=m:lo=m}$('#rvS').value=Math.ceil(hi/10)*10;run()};
