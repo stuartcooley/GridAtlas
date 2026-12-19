@@ -8,6 +8,7 @@
 "MISO",
 "High from winter 2028"
 ],
+"load": "MISO:0035",
 "dc": [
 [
 "Signed electric service agreements",
@@ -83,7 +84,8 @@
 "wind_cf": 0.33,
 "wind_note": "Midwest wind, about 33% (approximate).",
 "notes": [
-"Load shape shown is all of MISO."
+"Load shape shown is all of MISO.",
+"Load shape: MISO Zones 3 and 5 (Iowa and Missouri), EIA-930 2025. Closer to this utility than the whole-MISO curve; zone data is gross load only (wind and solar are reported for the whole balancing area)."
 ],
 "reviewed": "2026-12-15",
 "ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."

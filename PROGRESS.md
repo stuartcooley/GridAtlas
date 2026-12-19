@@ -79,6 +79,10 @@ Done
 - Batch 4 (2026-12-15): OR Portland General, WA Puget Sound Energy, IA MidAmerican, MO Ameren Missouri, MI DTE Electric
   (Also fixed: a review can now override a utility's load area, e.g. Utah PacifiCorp shows PACE, not PACW.)
 
+Audit of batches 1-4 (2026-12-19): see docs/REVIEW_AUDIT.md. Seven utilities moved from whole-RTO load shapes to
+their MISO/ERCOT zones (IA, MO, WI, MI, LA, MS, TX); Oncor gets customers and deliveries from Oncor's own data;
+7 data center rows got sources. Rebuilt packs keep review-chosen zones (atlas_national.py _review_loads).
+
 Queue (ordered by data center pressure)
 - Batch 5: SC Dominion SC, KY Kentucky Utilities, TN TVA (distributors), OK PSO, NM PNM
 - Batch 6+: remaining states, largest utility first
@@ -86,7 +90,10 @@ Queue (ordered by data center pressure)
 Still open for every review
 - Solar values are approximate typical-year figures; pull NREL site data (the NREL API was unreachable from the cloud
   workspace and the built-in browser on 2026-12-15; try from this PC).
-- Intertie ratings for non-WECC utilities (needs an RTO transmission source).
+- Intertie ratings: none of the 21 reviews has them yet. WECC ones (AZ, NV, OR, UT, WA) can come from the WECC 2026
+  Path Rating Catalog; non-WECC utilities need an RTO transmission source.
+- Review template: if EIA-861 lacks sales (Texas wires-only), add a "kpi" block (cust, sales, ba, labels, src).
+  If the utility sits in MISO or ERCOT, set "load" to its zone (MISO:0001/0004/0006/0027/0035/8910, ERCO:<zone>).
 
 ## Transmission lines (2026-12-15)
 - Source: HIFLD Open Transmission Lines, archived by SeerAI on Source Cooperative (CC BY 4.0); fetched by tlines.py on this PC.

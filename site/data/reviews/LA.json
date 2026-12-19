@@ -8,6 +8,7 @@
 "MISO",
 "High from winter 2028"
 ],
+"load": "MISO:8910",
 "dc": [
 [
 "Meta Hyperion, Richland Parish",
@@ -35,7 +36,7 @@
 "about +30% (first phase)",
 "Aug 2025",
 "LEUG letter, via S&P Global",
-""
+"https://www.spglobal.com/commodity-insights/en/news-research/latest-news/natural-gas/082025-louisiana-regulators-approve-new-entergy-infrastructure-for-10-bil-meta-data-center"
 ]
 ],
 "policy": [
@@ -83,7 +84,8 @@
 "wind_cf": 0,
 "wind_note": "Little usable onshore wind.",
 "notes": [
-"Load shape shown is all of MISO; utility-level shape not yet available."
+"Load shape shown is all of MISO; utility-level shape not yet available.",
+"Load shape: MISO Zones 8, 9 and 10 (Arkansas, Louisiana, Mississippi, east Texas), EIA-930 2025. Closer to this utility than the whole-MISO curve; zone data is gross load only (wind and solar are reported for the whole balancing area)."
 ],
 "reviewed": "2026-12-15",
 "ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled."

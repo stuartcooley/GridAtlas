@@ -552,7 +552,8 @@ let PK_CUR=null;const PK_LOADS_CLEANED=me=>PK_CUR&&PK_CUR.loads&&PK_CUR.loads[me
 // ======================= 8760 (real year) =======================
 function renderHours(pk,me){
  const H=pk.h8760&&me.load&&pk.h8760[me.load];$('#gHourBox').hidden=!H;if(!H)return;
- const net=!!H.net_ldc,area=me.load.includes(':')?me.load.split(':')[1]+' zone of '+me.load.split(':')[0]:me.load+' balancing area';
+ const ZN={'MISO:0001':'MISO Zone 1','MISO:0004':'MISO Zone 4 (Illinois)','MISO:0006':'MISO Zone 6 (Indiana, Kentucky)','MISO:0027':'MISO Zones 2 and 7 (Wisconsin, Michigan)','MISO:0035':'MISO Zones 3 and 5 (Iowa, Missouri)','MISO:8910':'MISO Zones 8-10 (Arkansas, Louisiana, Mississippi)','ERCO:NCEN':'ERCOT North Central zone','ERCO:NRTH':'ERCOT North zone','ERCO:COAS':'ERCOT Coast zone','ERCO:EAST':'ERCOT East zone','ERCO:FWES':'ERCOT Far West zone','ERCO:SCEN':'ERCOT South Central zone','ERCO:SOUT':'ERCOT South zone','ERCO:WEST':'ERCOT West zone'};
+ const net=!!H.net_ldc,area=ZN[me.load]||(me.load.includes(':')?me.load.split(':')[1]+' zone of '+me.load.split(':')[0]:me.load+' balancing area');
  $('#hLead').textContent=`For the ${area}: peak ${fmt(H.peak)} MW on ${H.peak_when}`+(net?`; after subtracting wind and solar, the net peak was ${fmt(H.net_peak)} MW on ${H.net_peak_when}.`:'. Wind and solar are reported for the whole balancing area, so this zone shows gross load only.');
  const draw=()=>{const sv=$('#hLdc'),w=sv.clientWidth||520,h=280,pl=50,pb=26,pt=10,ymax=Math.ceil(H.ldc[0]*1.05/1000)*1000,ymin=Math.floor(Math.min(...(net?H.net_ldc:H.ldc))*0.9/1000)*1000;
   const X=i=>pl+(w-pl-10)*i/100,Y=v=>pt+(h-pt-pb)*(1-(v-ymin)/(ymax-ymin));let o='';
@@ -588,11 +589,15 @@ async function buildGen(st,id){
  $('#gTitle').textContent=nm;
  const RV=await get(`data/reviews/${st}.json`).catch(()=>null),rv=RV&&RV.utilities[id];
  if(rv&&rv.load&&pk.loads[rv.load])me.load=rv.load;
+ const KO=rv&&rv.kpi||{};// review fallback where EIA-861 has no figures (e.g. Texas wires-only utilities)
+ if(KO.sales&&!(me.sales&&me.sales.tot_mwh))me.sales=KO.sales;
+ if(KO.cust&&!me.cust)me.cust=KO.cust;
+ if(KO.ba&&!me.ba)me.ba=KO.ba;
  const lp=me.load?pk.loads[me.load]:null;
  $('#gSub').innerHTML=`${esc(tidy(me.type||''))} · ${esc(me.ba||tidy(me.ctrl||''))} ${rv?`<span class="auto" style="background:#e0b84b">Reviewed ${esc(rv.reviewed)}</span>`:'<span class="auto">Automated, not yet reviewed</span>'}`;
  renderReview(rv,me);renderHours(pk,me);
  const S=me.sales||{},tot=S.tot_mwh||((S.res_mwh||0)+(S.com_mwh||0)+(S.ind_mwh||0)+(S.tra_mwh||0));
- const K=[[me.cust?fmt(me.cust):'n/a','customers (EIA-861 2024)'],[tot?(tot/1e6).toFixed(1)+' TWh':'n/a','2024 sales incl. delivery'],[me.peak?fmt(me.peak)+' MW':'n/a','summer peak (EIA via HIFLD, 2020)'],[esc(me.ba||'n/a'),'balancing authority (EIA-861)']];
+ const K=[[me.cust?fmt(me.cust):'n/a',KO.cust_label||'customers (EIA-861 2024)'],[tot?(tot/1e6).toFixed(1)+' TWh':'n/a',KO.sales_label||'2024 sales incl. delivery'],[me.peak?fmt(me.peak)+' MW':'n/a','summer peak (EIA via HIFLD, 2020)'],[esc(me.ba||'n/a'),'balancing authority (EIA-861)']];
  if(lp)K.push([fmt(lp.annual_peak)+' MW',`${me.load.includes(':')?'area':'balancing authority'} peak, 2025 (EIA-930)`]);
  $('#gK').innerHTML=K.map(([b,t])=>`<div><b>${b}</b><span>${t}</span></div>`).join('');
 
