@@ -1,0 +1,138 @@
+{
+"state": "NY",
+"reviewed": "2026-12-19",
+"utilities": {
+"4226": {
+"headline": "Con Edison\u2019s growth comes from electrification, not data centers; New York City faces its own capacity shortfall, and the state has paused new hyperscale permits.",
+"nerc": [
+"NPCC-New York",
+"Elevated"
+],
+"dc": [
+[
+"Large loads in the NYISO queue (statewide)",
+"11.9 GW; 8.3 GW entered in 2025",
+"Feb 2026",
+"NY PSC order (Case 26-E-0045)",
+"https://www.rtoinsider.com/wp-content/uploads/2026/02/Interconnection-Reforms-for-Large-Loads-NY-PSC-26-E-0045-2-12-26.pdf"
+],
+[
+"New York City capacity shortfall",
+"125 MW by 2033, 675 MW by 2036, 2,275 MW by 2045",
+"2026",
+"Utility Dive",
+"https://www.utilitydive.com/news/coned-says-resource-adequacy-environmental-compliance-drive-planning/874511/?.tsrc=rss"
+],
+[
+"Con Edison load-growth driver",
+"Building and vehicle electrification, not data centers",
+"2026",
+"same",
+"https://www.utilitydive.com/news/coned-says-resource-adequacy-environmental-compliance-drive-planning/874511/"
+],
+[
+"Large-load interconnection rules",
+"Data centers must meet generator-style substation and reactive-power requirements",
+"Jul 2026",
+"NYISO TPAS summary",
+"https://www.zeroemissiongrid.com/iso-rto/con-edison-large-load-planning/"
+]
+],
+"policy": [
+"Governor imposed a one-year moratorium on new hyperscale data centers (Jul 2026); the broader Responsible Data Center Development Act awaits signature.",
+"PSC proceeding 26-E-0045 on large-load interconnection and upgrade cost sharing."
+],
+"neighbors": [
+[
+"PSE&G / Rockland Electric",
+"PJM",
+"New Jersey, across the Hudson"
+],
+[
+"PSEG Long Island / LIPA",
+"NYISO Zone K",
+"Long Island"
+],
+[
+"Central Hudson / NYSEG",
+"NYISO",
+"Upstate zones"
+]
+],
+"ghi": [
+2.0,
+2.9,
+4.0,
+5.0,
+5.7,
+6.0,
+6.0,
+5.3,
+4.3,
+3.1,
+2.0,
+1.7
+],
+"ghi_label": "New York City",
+"lat": 40.7,
+"wind_cf": 0,
+"wind_note": "No onshore wind in the city; offshore wind serves the system, not single sites.",
+"notes": [
+"Load shape is NYISO Zone J (New York City)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "New York City\u2019s Catskill, Delaware and Croton reservoir systems.",
+"rights": "Riparian; DEC permits large withdrawals.",
+"notes": [
+"Water concerns were one stated reason for the statewide moratorium."
+],
+"rules": [
+[
+"One-year moratorium on new hyperscale data centers (Jul 2026)",
+"https://aljazeera.com/economy/2026/7/14/new-york-imposes-landmark-one-year-ban-on-large-data-centres"
+],
+[
+"Pending omnibus bill: 20 MW+ permit pause, environmental review, water rate classes",
+"https://natlawreview.com/article/new-york-legislature-passes-data-center-moratorium-bill-awaits-governors-approval"
+]
+]
+},
+"land": {
+"value": [
+"New York 2026",
+4150,
+2040
+],
+"sites": [
+[
+"Con Edison territory",
+"Dense urban; no hyperscale campus",
+"Transmission load-area limits in the city",
+"Con Edison reliability report",
+"https://www.coned.com/en/business-partners/business-opportunities/-/media/952c149c53a3409094fae2303cb5992e.ashx"
+],
+[
+"TeraWulf, Lansing (for comparison)",
+"Large proposed campus",
+"NYSEG territory; blocked by the moratorium",
+"Route Fifty",
+"https://www.route-fifty.com/infrastructure/2026/12/new-york-lawmakers-say-states-data-center-moratorium-doesnt-go-far-enough/417537/"
+]
+],
+"rules": [
+[
+"Moratorium covers state permits for 20 MW+ facilities",
+"https://www.dlapiper.com/insights/publications/2026/07/new-york-state-legislature-passes-first-in-the-nation-data-center-moratorium"
+]
+]
+}
+}
+}
+}

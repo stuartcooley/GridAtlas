@@ -1,0 +1,134 @@
+{
+"state": "NJ",
+"reviewed": "2026-12-19",
+"utilities": {
+"15477": {
+"headline": "PSE&G projects data center demand rising to about 3 GW from under 400 MW today; New Jersey now requires semiannual water and energy reports and a separate data center rate class.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"dc": [
+[
+"Existing data centers",
+"39 sites, 394 MW summer peak",
+"Sep 2025",
+"PSE&G to PJM",
+"https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2025/20250916/20250916-item-04m---pseg-large-load-request.pdf"
+],
+[
+"Projected data center demand",
+"~3,084 MW (with expansions and requests)",
+"Jan 2026",
+"PSE&G load forecast adjustment",
+"https://www.pjm.com/-/media/DotCom/planning/res-adeq/load-forecast/pseg-documentation.pdf"
+],
+[
+"Large-load inquiries",
+"11.5 GW, nearly all data centers and edge computing",
+"Q3 2025",
+"PSEG Q3 2025 call",
+"https://www.fool.com/earnings/call-transcripts/2025/11/03/pseg-peg-q3-2025-earnings-call-transcript"
+],
+[
+"Example requests",
+"55 MW Bergen County, 35 MW Middlesex County (69 kV)",
+"2025",
+"PJM SRRTEP",
+"https://www.pjm.com/-/media/DotCom/committees-groups/committees/srrtep-ma/2025/20250116/20250116-item-02---pseg-supplemental-projects.pdf"
+]
+],
+"policy": [
+"Data Center Fair Share Act: large data centers pay all costs they cause, with priority curtailment and BYO-generation options (BPU tariffs pending).",
+"PJM capacity prices drove a 17.2% PSE&G residential bill increase (Jun 2025)."
+],
+"neighbors": [
+[
+"JCP&L / Atlantic City Electric / Rockland",
+"PJM",
+"Rest of New Jersey"
+],
+[
+"Con Edison",
+"NYISO",
+"Across the Hudson"
+],
+[
+"PECO",
+"PJM",
+"Across the Delaware"
+]
+],
+"ghi": [
+2.0,
+2.9,
+4.0,
+5.0,
+5.7,
+6.0,
+6.0,
+5.3,
+4.3,
+3.1,
+2.0,
+1.7
+],
+"ghi_label": "Newark",
+"lat": 40.7,
+"wind_cf": 0,
+"wind_note": "Little onshore wind; offshore wind serves the system.",
+"notes": [
+"Load shape is the PSEG zone of PJM."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Northern New Jersey reservoirs (Passaic and Raritan basins); southern areas on Delaware basin aquifers.",
+"rights": "Riparian; NJ DEP water allocation permits; Delaware River Basin Commission in its basin.",
+"notes": [
+"Nearly 40 New Jersey towns have banned new AI data centers."
+],
+"rules": [
+[
+"S3379 (Aug 2026): semiannual reports to BPU on energy use, peak daily water use, sources and backup power",
+"https://newjersey.news12.com/nj-data-centers-will-have-to-report-energy-water-use-under-new-law"
+]
+]
+},
+"land": {
+"value": [
+"New Jersey 2026",
+17100,
+15600
+],
+"sites": [
+[
+"Bergen and Middlesex county sites (PSE&G)",
+"55 MW and 35 MW requests",
+"69 kV service",
+"PJM SRRTEP",
+"https://www.pjm.com/-/media/DotCom/committees-groups/committees/srrtep-ma/2025/20250116/20250116-item-02---pseg-supplemental-projects.pdf"
+],
+[
+"One Data, Vineland (for comparison)",
+"300 MW",
+"Vineland municipal utility; resident lawsuit",
+"NJ 101.5",
+"https://nj1015.com/new-jersey-data-centers-report-usage/"
+]
+],
+"rules": [
+[
+"State guidance helps towns negotiate agreements with data center developers (Aug 2026)",
+"https://nj.gov/governor/news/2026/approved/20260827a.shtml"
+]
+]
+}
+}
+}
+}

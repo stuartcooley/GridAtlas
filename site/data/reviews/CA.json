@@ -1,0 +1,145 @@
+{
+"state": "CA",
+"reviewed": "2026-12-19",
+"utilities": {
+"14328": {
+"headline": "PG&E\u2019s data center pipeline jumped to about 12.9 GW in 2026, but only 490 MW has signed construction agreements; it plans to serve 1.8 GW by 2030 and defer the rest.",
+"nerc": [
+"WECC (California)",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"dc": [
+[
+"Data center pipeline (20 MW+ applications)",
+"12.87 GW (Sep 2026), up from 5.1 GW in March",
+"Sep 2026",
+"Baxtel (Q3 2026 materials)",
+"https://baxtel.com/news/pg-e-data-center-pipeline-reaches-12-87gw-defers-load-beyond-1-8gw"
+],
+[
+"With executed interconnection agreements",
+"490 MW; another 3.9 GW in final engineering",
+"Q2 2026",
+"Utility Dive",
+"https://utilitydive.com/news/pge-claims-127-gw-in-data-center-pipeline-as-utility-courts-smaller-loads/826099"
+],
+[
+"New data center load expected by 2030",
+"1.8 GW; load beyond that deferred",
+"2026",
+"same",
+"https://utilitydive.com/news/pge-claims-127-gw-in-data-center-pipeline-as-utility-courts-smaller-loads/826099"
+],
+[
+"Google San Jose",
+"250 MW, awaiting CPUC decision",
+"Oct 2026",
+"Data Center Dynamics",
+"https://datacenterdynamics.com/en/news/pge-sees-marginal-increase-in-data-center-pipeline"
+],
+[
+"Brought online since 2024",
+"174 MW",
+"Oct 2026",
+"same",
+"https://datacenterdynamics.com/en/news/pge-sees-marginal-increase-in-data-center-pipeline"
+]
+],
+"policy": [
+"Rule 30 governs large transmission-level loads; PG&E claims each GW of new load cuts other customers\u2019 bills 1\u20132%.",
+"September 2026 package of seven data center laws (power, water, CEQA, reporting), mostly effective Jan 1, 2027."
+],
+"neighbors": [
+[
+"SMUD / BANC",
+"WECC",
+"Sacramento"
+],
+[
+"Silicon Valley Power (Santa Clara)",
+"CAISO",
+"Municipal data center hub"
+],
+[
+"Southern California Edison",
+"CAISO",
+"Across Path 26"
+]
+],
+"ghi": [
+2.4,
+3.4,
+4.8,
+6.2,
+7.1,
+7.6,
+7.6,
+6.8,
+5.7,
+4.2,
+2.8,
+2.2
+],
+"ghi_label": "Bay Area / Central Valley",
+"lat": 37.5,
+"wind_cf": 0.3,
+"wind_note": "Altamont and Solano wind, about 30% (approximate).",
+"notes": [
+"Load shape is PG&E\u2019s CAISO planning area (EIA-930 subregion), which includes community-choice and municipal loads inside PG&E\u2019s grid."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"High: WRI ranked California among the most water-stressed U.S. states (fifth, 2023)",
+"WRI via Phys.org",
+"https://phys.org/news/2023-08-colorado-river-basin-world-water-stressed.pdf"
+],
+"supply": "Bay Area: Hetch Hetchy, State Water Project and local groundwater (Santa Clara Valley Water District).",
+"rights": "Dual system: riparian and prior appropriation (State Water Resources Control Board); groundwater under SGMA basin plans.",
+"notes": [
+"A Gilroy data center fight drew national attention; Santa Clara Valley Water District backed the new disclosure laws."
+],
+"rules": [
+[
+"AB 2469 (2026): no city or county permit for a new or expanded data center without a water supply assessment, projected use and efficiency measures; water scarcity plans from 2028",
+"https://www.foley.com/?p=129193"
+],
+[
+"AB 2619 (2026): annual water-use reporting through business licensing",
+"https://www.bhfs.com/insight/what-californias-new-data-center-laws-mean-for-developers-and-operators/"
+]
+]
+},
+"land": {
+"value": [
+"California 2026",
+18430,
+4250
+],
+"sites": [
+[
+"Google, San Jose (PG&E)",
+"250 MW",
+"Awaiting CPUC approval",
+"Data Center Dynamics",
+"https://datacenterdynamics.com/en/news/pge-sees-marginal-increase-in-data-center-pipeline"
+],
+[
+"Silicon Valley colocation cluster (for comparison)",
+"309 California facilities total ~1.5 GW; largest 32 MW",
+"Mostly Santa Clara (municipal SVP)",
+"Baxtel",
+"https://baxtel.com/news/pg-e-data-center-pipeline-reaches-12-87gw-defers-load-beyond-1-8gw"
+]
+],
+"rules": [
+[
+"SB 887 (2026) narrows CEQA streamlining for data centers",
+"https://www.bhfs.com/insight/what-californias-new-data-center-laws-mean-for-developers-and-operators/"
+]
+]
+}
+}
+}
+}

@@ -1,0 +1,138 @@
+{
+"state": "MD",
+"reviewed": "2026-12-19",
+"utilities": {
+"1167": {
+"headline": "BGE has little data center load of its own, but Baltimore-area customers pay for PJM capacity and transmission driven by Virginia; local moratoria have stalled the projects that did appear.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"dc": [
+[
+"BGE total load (for scale)",
+"~6,500 MW",
+"Mar 2026",
+"Office of People\u2019s Counsel testimony",
+"https://mgaleg.maryland.gov/cmte_testimony/2026/eee/1JV3weol5hiB72btPqZuS3KE_Iazmxwoh.pdf"
+],
+[
+"Woodlawn proposal, Baltimore County",
+"150 MW on 42 ac, with land for a new BGE substation",
+"2026",
+"Patch",
+"https://www.patch.com/maryland/towson/woodlawn-data-center-proposal-meets-pushback-over-power-water-concerns"
+],
+[
+"Calvert County large-load request",
+"Withdrawn (Amazon scrapped the project)",
+"Nov 2026",
+"PJM TEAC (BGE supplemental)",
+"https://www.pjm.com/-/media/DotCom/committees-groups/committees/teac/2026/20261103/20261103-item-06---bge-supplemental-projects---presentation.pdf"
+],
+[
+"Maryland data centers",
+"~47 existing or planned; most colocation in Baltimore",
+"Jul 2026",
+"Baltimore Banner",
+"https://www.thebanner.com/economy/growth-development/maryland-data-center-faq-SA6FZOGBAVGUVOMGSAEDN7G2AM/"
+]
+],
+"policy": [
+"2025 law requires large-load rate schedules (PSC rulemaking RM 93); 2026 law adds a large-load registry and interconnection process.",
+"BGE zone needed reliability-must-run deals with Brandon Shores and Wagner for 2025/26."
+],
+"neighbors": [
+[
+"Pepco",
+"PJM",
+"DC and Montgomery/Prince George\u2019s"
+],
+[
+"Potomac Edison (Quantum Frederick)",
+"PJM",
+"Western Maryland; Frederick data center zone"
+],
+[
+"Delmarva / SMECO",
+"PJM",
+"Eastern Shore, Southern Maryland"
+]
+],
+"ghi": [
+2.2,
+3.0,
+4.1,
+5.1,
+5.7,
+6.1,
+6.0,
+5.3,
+4.4,
+3.3,
+2.3,
+1.9
+],
+"ghi_label": "Baltimore",
+"lat": 39.3,
+"wind_cf": 0,
+"wind_note": "Little onshore wind.",
+"notes": [
+"Load shape is the BGE zone of PJM."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Baltimore City system (Gunpowder, Patapsco and Susquehanna sources).",
+"rights": "Riparian; MDE water appropriation permits.",
+"notes": [
+"About 46% of Maryland, including Baltimore City and parts of Baltimore County, was in extreme drought in 2026."
+],
+"rules": [
+[
+"Baltimore County data center study on water and cooling (2026); county moratorium extended",
+"https://app.govly.com/public/meetings/53276"
+]
+]
+},
+"land": {
+"value": [
+"Maryland 2026",
+9250,
+8300
+],
+"sites": [
+[
+"Woodlawn, Baltimore County (BGE)",
+"42 ac, 150 MW",
+"Held up by county moratorium",
+"Nature Forward",
+"https://natureforward.org/?p=20781"
+],
+[
+"Frederick County data center zone (for comparison)",
+"~1,300 ac with applications",
+"Potomac Edison territory",
+"Fox Baltimore",
+"https://foxbaltimore.com/news/local/maryland-data-center-debate-intensifies-as-local-rules-diverge"
+]
+],
+"rules": [
+[
+"Baltimore County allows data centers only east of Pulaski Highway and south of Liberty Road",
+"https://www.patch.com/maryland/towson/woodlawn-data-center-proposal-meets-pushback-over-power-water-concerns"
+],
+[
+"Pauses in Baltimore City, Howard, Montgomery, Prince George\u2019s and Charles counties",
+"https://thedailyrecord.com/2026/08/28/maryland-faces-challenges-living-with-expanding-data-centers/"
+]
+]
+}
+}
+}
+}

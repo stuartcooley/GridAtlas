@@ -1,0 +1,127 @@
+{
+"state": "FL",
+"reviewed": "2026-12-19",
+"utilities": {
+"6452": {
+"headline": "FPL has about 21 GW of large-load interest and an 8 GW forecast by 2032, but had not yet signed its first customer under the new large-load tariff.",
+"nerc": [
+"SERC-Florida Peninsula",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"dc": [
+[
+"Large-load interest",
+"~21 GW, 12 GW in advanced discussions",
+"Q2 2026",
+"Data Center Dynamics",
+"https://www.datacenterdynamics.com/en/news/nextera-raises-data-center-forecast-to-8gw-by-2032-at-florida-subsidiary-fpl/"
+],
+[
+"Large-load forecast",
+"8 GW by 2032 (up from 6 GW)",
+"Q2 2026",
+"same",
+"https://www.datacenterdynamics.com/en/news/nextera-raises-data-center-forecast-to-8gw-by-2032-at-florida-subsidiary-fpl/"
+],
+[
+"First service under the new tariff",
+"As early as 2028; first deal expected by end of 2026",
+"2026",
+"Utility Dive",
+"https://www.utilitydive.com/news/nextera-contracted-4-gw-of-new-generation-projects-in-q1/818497/"
+],
+[
+"Capital per GW of new large load",
+"~$2 billion",
+"2026",
+"same",
+"https://www.utilitydive.com/news/nextera-contracted-4-gw-of-new-generation-projects-in-q1/818497/"
+]
+],
+"policy": [
+"Large-load tariff (effective Jan 2026) with an Incremental Generation Charge: the customer funds 100% of new generation it needs.",
+"SB 484 (in force Jul 1, 2026): no cost shifting to other customers; utilities filed compliant tariffs by Oct 1."
+],
+"neighbors": [
+[
+"Duke Energy Florida",
+"SERC-Florida",
+"Central and west Florida"
+],
+[
+"Tampa Electric",
+"SERC-Florida",
+"Tampa Bay"
+],
+[
+"JEA / municipal utilities",
+"SERC-Florida",
+"Jacksonville, Orlando"
+]
+],
+"ghi": [
+3.6,
+4.4,
+5.4,
+6.3,
+6.2,
+5.8,
+6.0,
+5.7,
+5.1,
+4.5,
+3.8,
+3.4
+],
+"ghi_label": "South Florida",
+"lat": 26.5,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape is the FPL balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"supply": "Floridan and Biscayne aquifers; water management districts allocate use.",
+"rights": "Regulated riparian: consumptive use permits from the five water management districts or DEP.",
+"notes": [
+"Some Florida aquifers are already overtapped."
+],
+"rules": [
+[
+"SB 484 (2026): separate consumptive-use permits for large data centers, denial if the use is harmful, and required reclaimed water where conditions are met",
+"https://law.fsu.edu/node/23051"
+]
+]
+},
+"land": {
+"value": [
+"Florida 2026",
+11100,
+7650
+],
+"sites": [
+[
+"FPL territory",
+"No named hyperscale campus yet; first large-load deal expected by end of 2026",
+"\u2014",
+"Utility Dive",
+"https://www.utilitydive.com/news/nextera-contracted-4-gw-of-new-generation-projects-in-q1/818497/"
+]
+],
+"rules": [
+[
+"SB 484 bars agencies from data center NDAs and orders an independent impact study (OPPAGA)",
+"https://law.fsu.edu/node/23046"
+]
+]
+}
+}
+}
+}

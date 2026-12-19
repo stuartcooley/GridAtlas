@@ -94,8 +94,10 @@ from USDA NASS Land Values 2026. Paused here before the remaining states, as req
 - Batch 6 (2026-12-19): AL Alabama Power, MN Xcel NSP (MISO Zone 1), CO Xcel PSCo, AR Entergy Arkansas (MISO 8-10), NE OPPD;
   first batch built on template v2 with water and land. CO NERC area rating left unconfirmed.
 
+- Batch 7 (2026-12-19): CA PG&E, FL FPL, NY Con Edison, NJ PSE&G, MD BGE. CA and FL NERC area ratings left unconfirmed.
+
 Queue (ordered by data center pressure)
-- Batch 7+: remaining states, largest utility first
+- Batch 8+: remaining 16 states + DC, largest utility first
 
 Still open for every review
 - Solar values are approximate typical-year figures; pull NREL site data (the NREL API was unreachable from the cloud
