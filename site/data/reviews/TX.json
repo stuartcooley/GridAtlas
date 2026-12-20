@@ -612,6 +612,1005 @@
 2420
 ]
 }
+},
+"17698": {
+"headline": "SWEPCO (AEP) has one announced data center, Amazon in Northwest Louisiana; its East Texas territory has none yet, and it signed a ratepayer protection pledge covering all three states.",
+"nerc": [
+"SPP",
+"Not rated high"
+],
+"load": "SWPP:CSWS",
+"dc": [
+[
+"Announced data centers in SWEPCO territory",
+"1 (Amazon, NW Louisiana); none in Texas",
+"Jul 2026",
+"SWEPCO",
+"https://www.swepco.com/community/caring/view?id=12119"
+],
+[
+"Customers (AR, LA, TX)",
+"500,000+",
+"2026",
+"AEP",
+"https://www.aep.com/news/stories/view/10770/"
+]
+],
+"policy": [
+"Amazon funds its own infrastructure upgrades; SWEPCO says existing customers won\u2019t be charged for them.",
+"Ratepayer Protection Pledge signed Jul 2026 for Arkansas, Louisiana and Texas."
+],
+"neighbors": [
+[
+"Entergy Texas",
+"MISO",
+"Southeast Texas"
+],
+[
+"Oncor",
+"ERCO:NCEN",
+"West, in ERCOT"
+],
+[
+"SWEPCO Louisiana / Arkansas",
+"SPP",
+"Same utility, other states"
+]
+],
+"ghi": [
+2.8,
+3.5,
+4.5,
+5.3,
+5.8,
+6.4,
+6.4,
+6.0,
+5.1,
+4.2,
+3.0,
+2.6
+],
+"ghi_label": "Longview / Tyler",
+"lat": 32.4,
+"wind_cf": 0.3,
+"wind_note": "East Texas wind is modest, about 30% (approximate).",
+"notes": [
+"Load shape is SPP\u2019s Central and South West (CSWS) zone, shared by SWEPCO and PSO.",
+"East Texas is outside ERCOT; SWEPCO\u2019s Texas customers are in SPP."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "East Texas reservoirs (Lake Tyler, Lake Palestine, Caddo Lake) and Carrizo-Wilcox aquifer.",
+"stress": [
+"Not among WRI\u2019s highest-stress states, but about 74% of Texas was in drought in 2026",
+"Industrial Info",
+"https://www.industrialinfo.com/iirenergy/industry-news/article/data-centers-bring-critical-water-challenges-to-drought-ridden-texas--353616"
+],
+"rights": "Surface water: prior appropriation (TCEQ). Groundwater: rule of capture, managed by local groundwater conservation districts."
+},
+"land": {
+"sites": [
+[
+"Amazon, Northwest Louisiana (for comparison)",
+"Customer-funded upgrades",
+"SWEPCO\u2019s only announced data center",
+"AEP",
+"https://aep-q.aep.com/news/stories/view/10770/"
+]
+],
+"rules": [],
+"value": [
+"Texas 2026",
+2790,
+2420
+]
+}
+},
+"55937": {
+"headline": "Entergy Texas sits in MISO, outside ERCOT; Entergy\u2019s 7\u201312 GW data center pipeline is concentrated in Louisiana, Arkansas and Mississippi rather than Southeast Texas.",
+"nerc": [
+"MISO",
+"High"
+],
+"load": "MISO:8910",
+"dc": [
+[
+"Entergy data center pipeline (all states)",
+"7\u201312 GW, plus 3\u20135 GW other industrial",
+"Q4 2025",
+"Utility Dive",
+"https://www.utilitydive.com/news/entergy-load-growth-earnings-data-center/812346/"
+],
+[
+"Signed large-load deals (Entergy system)",
+"~3.5 GW",
+"Feb 2026",
+"Entergy Q4 call (Yahoo)",
+"https://finance.yahoo.com/news/entergy-q4-earnings-call-highlights-221930684.html"
+],
+[
+"Named Texas data center projects",
+"None in Entergy\u2019s announcements",
+"Dec 2026",
+"Grid Atlas review",
+"https://www.entergy.com/tag/entergy-texas"
+]
+],
+"policy": [
+"Entergy contracts include minimum bills, termination fees and credit protections.",
+"\u201cFair Share Plus\u201d pledge on data center cost sharing."
+],
+"neighbors": [
+[
+"CenterPoint Houston",
+"ERCO:COAS",
+"West, in ERCOT"
+],
+[
+"Entergy Louisiana",
+"MISO",
+"East"
+],
+[
+"SWEPCO",
+"SPP",
+"North"
+]
+],
+"ghi": [
+2.9,
+3.6,
+4.5,
+5.2,
+5.8,
+6.2,
+6.0,
+5.7,
+5.1,
+4.4,
+3.2,
+2.7
+],
+"ghi_label": "Beaumont / The Woodlands",
+"lat": 30.2,
+"wind_cf": 0.3,
+"wind_note": "Gulf Coast wind, about 30% (approximate).",
+"notes": [
+"Load shape is MISO Local Resource Zone 9 (Louisiana and Southeast Texas)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Neches and Sabine rivers; Lower Neches Valley Authority; abundant surface water near the coast.",
+"stress": [
+"Not among WRI\u2019s highest-stress states, but about 74% of Texas was in drought in 2026",
+"Industrial Info",
+"https://www.industrialinfo.com/iirenergy/industry-news/article/data-centers-bring-critical-water-challenges-to-drought-ridden-texas--353616"
+],
+"rights": "Surface water: prior appropriation (TCEQ). Groundwater: rule of capture, managed by local groundwater conservation districts."
+},
+"land": {
+"sites": [],
+"rules": [],
+"value": [
+"Texas 2026",
+2790,
+2420
+]
+}
+},
+"5701": {
+"headline": "El Paso Electric is building a Meta-funded 366 MW gas plant to bridge a Meta campus whose need grew from 220 MW toward 1 GW, in a desert city with stretched water supplies.",
+"nerc": [
+"WECC-SW",
+"Normal"
+],
+"load": "EPE",
+"dc": [
+[
+"Meta, Northeast El Paso",
+"Up to ~1,000 MW at peak; $10B campus",
+"Dec 2026",
+"Utility Dive",
+"https://www.utilitydive.com/news/texas-puc-approves-el-paso-electrics-500m-gas-plant-to-serve-meta-data-ce/876401/"
+],
+[
+"McCloud gas plant (Meta-funded)",
+"366 MW approved Dec 3, 2026; online 2027",
+"Dec 2026",
+"Baxtel",
+"https://baxtel.com/news/texas-puc-approves-366mw-gas-plant-for-meta-s-el-paso-data-center"
+],
+[
+"Original Meta request",
+"220 MW",
+"2025",
+"Argus",
+"https://www.argusmedia.com/es/news-and-insights/latest-market-news/2810465-meta-funds-el-paso-nat-gas-plant-as-interim-power-fix"
+],
+[
+"Project Jupiter, Santa Teresa NM (neighbor, self-powered)",
+"Separate gas-fueled campus",
+"Jan 2026",
+"Texas Tribune",
+"https://www.texastribune.org/2026/01/26/texas-el-paso-meta-data-center-natural-gas-power-plant/"
+]
+],
+"policy": [
+"Meta pays the full cost of McCloud; it serves the data center alone for a five-year bridge period, separate from EPE\u2019s transmission.",
+"PUCT: when a plant serves one customer, others shouldn\u2019t bear its costs."
+],
+"neighbors": [
+[
+"PNM",
+"PNM",
+"New Mexico"
+],
+[
+"Tri-State / co-ops (Project Jupiter)",
+"WECC",
+"Santa Teresa, NM"
+],
+[
+"CFE (Mexico)",
+"\u2014",
+"Ciudad Ju\u00e1rez ties"
+]
+],
+"ghi": [
+3.6,
+4.6,
+6.0,
+7.2,
+7.9,
+8.1,
+7.6,
+7.1,
+6.2,
+5.1,
+3.9,
+3.3
+],
+"ghi_label": "El Paso",
+"lat": 31.8,
+"wind_cf": 0.3,
+"wind_note": "Moderate desert wind, about 30% (approximate).",
+"notes": [
+"Load shape is the El Paso Electric balancing area (WECC, outside ERCOT)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"stress": [
+"High: El Paso\u2019s desert supply is already stretched (Rio Grande, Hueco and Mesilla bolsons)",
+"Texas Tribune",
+"https://www.texastribune.org/2026/01/26/texas-el-paso-meta-data-center-natural-gas-power-plant/"
+],
+"supply": "El Paso Water: Rio Grande surface water, Hueco and Mesilla aquifers, the world\u2019s largest inland desalination plant.",
+"notes": [
+"Meta uses closed-loop liquid cooling and ramps water use only on extremely hot days, per its El Paso Water contract."
+],
+"rights": "Surface water: prior appropriation (TCEQ). Groundwater: rule of capture, managed by local groundwater conservation districts."
+},
+"land": {
+"sites": [
+[
+"Meta campus, Northeast El Paso",
+"~1,000 ac",
+"Under construction; McCloud plant beside it",
+"SA Current",
+"https://www.sacurrent.com/news/texas-news/texas-electric-utility-only-considered-gas-to-power-10-billion-meta-data-center/"
+]
+],
+"rules": [
+[
+"EPE filing: solar plus storage would need thousands of unavailable acres",
+"https://www.texastribune.org/?p=217591"
+]
+],
+"value": [
+"Texas 2026",
+2790,
+2420
+]
+}
+},
+"17718": {
+"headline": "Xcel\u2019s Southwestern Public Service (Texas Panhandle and SE New Mexico) expects the fastest sales growth in Xcel, ~8% a year, and has filed a Texas large-load tariff; its peak is a little over 6 GW.",
+"nerc": [
+"SPP",
+"Not rated high"
+],
+"load": "SWPP:SPS",
+"dc": [
+[
+"Retail sales growth expected",
+"~8% a year through 2030",
+"2025",
+"Utility Dive",
+"https://www.utilitydive.com/news/xcel-energy-rolls-out-60-billion-capital-spending-plan/804355/"
+],
+[
+"New generation portfolio (TX/NM)",
+"3,928 MW by 2030",
+"2026",
+"Modo Energy",
+"https://modoenergy.com/research/jp/spp-data-center-buildout-sep-2026"
+],
+[
+"Peak demand (for scale)",
+"A little over 6 GW",
+"2025",
+"Renewable Energy World",
+"https://www.renewableenergyworld.com/?p=80798128607"
+],
+[
+"Xcel data center pipeline (all states)",
+"2 GW contracted; 20 GW+ interest",
+"2026",
+"Utility Dive",
+"https://www.utilitydive.com/news/xcel-energy-ceo-google-deal-sets-template-for-large-load-tariff-strategy/819409/"
+]
+],
+"policy": [
+"Texas large-load tariff filed; New Mexico filing planned, assigning service costs to new customers.",
+"New Mexico approved ~3.8 GW of new SPS generation in May 2026."
+],
+"neighbors": [
+[
+"AEP Texas North / Oncor",
+"ERCOT",
+"South and east"
+],
+[
+"Golden Spread co-ops",
+"SPP",
+"Panhandle"
+],
+[
+"PNM",
+"PNM",
+"New Mexico"
+]
+],
+"ghi": [
+3.0,
+3.9,
+5.1,
+6.2,
+6.8,
+7.3,
+7.1,
+6.4,
+5.4,
+4.3,
+3.2,
+2.7
+],
+"ghi_label": "Amarillo",
+"lat": 35.2,
+"wind_cf": 0.45,
+"wind_note": "Panhandle wind is among the best in the U.S., about 45% (approximate).",
+"notes": [
+"Load shape is SPP\u2019s SPS zone (Texas Panhandle and southeastern New Mexico)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Ogallala aquifer and Canadian River Municipal Water Authority (Lake Meredith); both depleted.",
+"notes": [
+"Panhandle Ogallala depletion limits evaporative cooling."
+],
+"stress": [
+"Not among WRI\u2019s highest-stress states, but about 74% of Texas was in drought in 2026",
+"Industrial Info",
+"https://www.industrialinfo.com/iirenergy/industry-news/article/data-centers-bring-critical-water-challenges-to-drought-ridden-texas--353616"
+],
+"rights": "Surface water: prior appropriation (TCEQ). Groundwater: rule of capture, managed by local groundwater conservation districts."
+},
+"land": {
+"sites": [
+[
+"Fermi America near Amarillo (in the TX review)",
+"Multi-GW campus with own generation",
+"Panhandle",
+"Grid Atlas TX review",
+"https://www.reedsmith.com/articles/data-centers-navigating-today-and-what-comes-next/the-rules-and-risks-are-changing-for-texas-data-centers/"
+]
+],
+"rules": [],
+"value": [
+"Texas 2026",
+2790,
+2420
+]
+}
+},
+"14626": {
+"headline": "Pedernales, the largest U.S. electric co-op by members, has no announced large data center load; any 75 MW+ project goes through ERCOT\u2019s SB 6 / Batch Zero process.",
+"nerc": [
+"ERCOT",
+"High from 2029"
+],
+"load": "ERCO:SCEN",
+"dc": [
+[
+"Large data centers announced on PEC lines",
+"None found",
+"Dec 2026",
+"Grid Atlas review",
+"https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf"
+],
+[
+"ERCOT large-load requests (statewide)",
+"~410 GW, ~87% data centers",
+"Mar 2026",
+"ERCOT",
+"https://www.ercot.com/files/docs/2026/04/01/ERCOT_LargeLoad_Update_April2026_B-C_-Hearing.pdf"
+]
+],
+"policy": [
+"Texas officials paused data center approvals in August 2026 pending a verification audit; the governor-elect has proposed a moratorium until new consumer protections pass."
+],
+"neighbors": [
+[
+"Austin Energy",
+"ERCO:SCEN",
+"Austin"
+],
+[
+"CPS Energy",
+"ERCO:SCEN",
+"San Antonio"
+],
+[
+"Bluebonnet Electric Co-op",
+"ERCO:SCEN",
+"East"
+]
+],
+"ghi": [
+3.2,
+3.9,
+4.9,
+5.5,
+5.9,
+6.6,
+6.9,
+6.5,
+5.5,
+4.5,
+3.5,
+3.0
+],
+"ghi_label": "Hill Country",
+"lat": 30.3,
+"wind_cf": 0.35,
+"wind_note": "West Texas and Panhandle wind, about 35% capacity factor (approximate).",
+"notes": [
+"Load shape is ERCOT\u2019s South Central weather zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Hill Country: Edwards and Trinity aquifers, Highland Lakes (LCRA).",
+"notes": [
+"Trinity aquifer groundwater districts limit large new wells."
+],
+"stress": [
+"Not among WRI\u2019s highest-stress states, but about 74% of Texas was in drought in 2026",
+"Industrial Info",
+"https://www.industrialinfo.com/iirenergy/industry-news/article/data-centers-bring-critical-water-challenges-to-drought-ridden-texas--353616"
+],
+"rights": "Surface water: prior appropriation (TCEQ). Groundwater: rule of capture, managed by local groundwater conservation districts."
+},
+"land": {
+"sites": [],
+"rules": [],
+"value": [
+"Texas 2026",
+2790,
+2420
+]
+}
+},
+"5078": {
+"headline": "CoServ (Denton County) serves 330,000+ meters north of Dallas and says it serves no data centers today; it has published member-protection commitments for any it takes on.",
+"nerc": [
+"ERCOT",
+"High from 2029"
+],
+"load": "ERCO:NCEN",
+"dc": [
+[
+"Data centers served",
+"None today",
+"2026",
+"CoServ",
+"https://staging649.coserv.com/?p=53621"
+],
+[
+"Electric meters",
+"330,000+",
+"Mar 2026",
+"CoServ",
+"https://www.coserv.com/press-releases/"
+],
+[
+"Residential battery program (Base Power)",
+"100 MW",
+"Mar 2026",
+"pv magazine",
+"https://pv-magazine-usa.com/2026/03/09/base-power-announces-100-mw-residential-storage-program-with-coserv-in-texas"
+]
+],
+"policy": [
+"CoServ commits that infrastructure built for a data center is paid by the data center, not existing members.",
+"Texas officials paused data center approvals in August 2026 pending a verification audit; the governor-elect has proposed a moratorium until new consumer protections pass."
+],
+"neighbors": [
+[
+"Oncor",
+"ERCO:NCEN",
+"Dallas\u2013Fort Worth"
+],
+[
+"Denton Municipal Electric",
+"ERCO:NCEN",
+"City of Denton (Core Scientific)"
+],
+[
+"Tri-County Electric Co-op",
+"ERCO:NCEN",
+"West of Fort Worth"
+]
+],
+"ghi": [
+3.0,
+3.8,
+4.8,
+5.6,
+6.1,
+6.8,
+6.9,
+6.4,
+5.4,
+4.4,
+3.3,
+2.8
+],
+"ghi_label": "Dallas\u2013Fort Worth",
+"lat": 32.8,
+"wind_cf": 0.35,
+"wind_note": "West Texas and Panhandle wind, about 35% capacity factor (approximate).",
+"notes": [
+"Load shape is ERCOT\u2019s North Central weather zone (Dallas\u2013Fort Worth)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Upper Trinity Regional Water District and Dallas/Denton systems (Lewisville and Ray Roberts lakes).",
+"notes": [
+"ERCOT\u2019s Dec 2026 report places the largest data center water withdrawals in Dallas\u2013Fort Worth."
+],
+"stress": [
+"Not among WRI\u2019s highest-stress states, but about 74% of Texas was in drought in 2026",
+"Industrial Info",
+"https://www.industrialinfo.com/iirenergy/industry-news/article/data-centers-bring-critical-water-challenges-to-drought-ridden-texas--353616"
+],
+"rights": "Surface water: prior appropriation (TCEQ). Groundwater: rule of capture, managed by local groundwater conservation districts."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"CoServ data center FAQ and member commitments",
+"https://www.coserv.com/?p=55695"
+]
+],
+"value": [
+"Texas 2026",
+2790,
+2420
+]
+}
+},
+"11501": {
+"headline": "Magic Valley Electric Co-op serves the Rio Grande Valley, where AEP has ~9.5 GW of signed large loads and SpaceX plans a $24B self-powered data center; water is the binding constraint.",
+"nerc": [
+"ERCOT",
+"High from 2029"
+],
+"load": "ERCO:SOUT",
+"dc": [
+[
+"Rio Grande Valley signed large loads (AEP Texas)",
+"~9.5 GW",
+"Jul 2026",
+"AEP to ERCOT",
+"https://www.ercot.com/files/docs/2026/07/20/14.-AEPSC-RGV-System-Improvements-26RPG009-OVERVIEW.pdf"
+],
+[
+"SpaceX, near Starbase",
+"$24B with behind-the-meter gas",
+"Nov 2026",
+"S&P Global",
+"https://www.spglobal.com/energy/en/news-research/latest-news/natural-gas/111226-spacex-plans-24b-data-center-with-gas-generation-ahead-of-proposed-moratorium"
+],
+[
+"Eneus Energy, Harlingen",
+"Up to 1 GW on 1,780 ac",
+"2026",
+"TRERC",
+"https://trerc.tamu.edu/?p=83030"
+]
+],
+"policy": [
+"Cameron County passed a resolution setting safeguards for data centers.",
+"Texas officials paused data center approvals in August 2026 pending a verification audit; the governor-elect has proposed a moratorium until new consumer protections pass."
+],
+"neighbors": [
+[
+"AEP Texas Central",
+"ERCO:SOUT",
+"Transmission and wires in the Valley"
+],
+[
+"Sharyland Utilities",
+"ERCOT",
+"Hidalgo County"
+],
+[
+"Brownsville PUB",
+"ERCOT",
+"Brownsville"
+]
+],
+"ghi": [
+3.5,
+4.2,
+5.0,
+5.6,
+6.0,
+6.6,
+6.9,
+6.5,
+5.6,
+4.8,
+3.8,
+3.3
+],
+"ghi_label": "Rio Grande Valley",
+"lat": 26.2,
+"wind_cf": 0.38,
+"wind_note": "Coastal South Texas wind, about 35\u201340% (approximate).",
+"notes": [
+"Load shape is ERCOT\u2019s Southern weather zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Rio Grande, allocated under the 1944 U.S.\u2013Mexico treaty; irrigation districts hold most rights.",
+"notes": [
+"Local opposition centers on water and grid reliability."
+],
+"stress": [
+"Not among WRI\u2019s highest-stress states, but about 74% of Texas was in drought in 2026",
+"Industrial Info",
+"https://www.industrialinfo.com/iirenergy/industry-news/article/data-centers-bring-critical-water-challenges-to-drought-ridden-texas--353616"
+],
+"rights": "Surface water: prior appropriation (TCEQ). Groundwater: rule of capture, managed by local groundwater conservation districts."
+},
+"land": {
+"sites": [
+[
+"Eneus Energy, Harlingen",
+"1,780 ac, up to 1 GW",
+"16 data halls planned",
+"TRERC",
+"https://trerc.tamu.edu/?p=83030"
+],
+[
+"Project Kati, Willacy County",
+"Flexible load on curtailed wind",
+"Las Majadas wind",
+"Texas Tribune via Yahoo",
+"https://www.yahoo.com/news/articles/south-texas-data-center-rely-100000794.html"
+]
+],
+"rules": [
+[
+"Cameron County data center safeguards resolution",
+"https://www.krgv.com/news/cameron-county-sets-safeguards-for-data-centers-to-protect-electric-grid/"
+]
+],
+"value": [
+"Texas 2026",
+2790,
+2420
+]
+}
+},
+"19159": {
+"headline": "Tri-County Electric Co-op (west of Fort Worth) adopted a formal large-load process in 2026: requests over 2 MW must sign and fund a reimbursable study agreement before entering its queue. Its peak is about 1,000 MW.",
+"nerc": [
+"ERCOT",
+"High from 2029"
+],
+"load": "ERCO:NCEN",
+"dc": [
+[
+"Co-op peak (for scale)",
+"~1,000 MW",
+"2026",
+"TCEC",
+"https://www.tcectexas.com/news/protecting-members-large-load-risk"
+],
+[
+"Large-load intake threshold",
+">2 MW needs a funded study agreement",
+"Apr 2026",
+"TCEC",
+"https://www.tcectexas.com/sites/default/files/2026-04/large-load-electric-service-request-final.pdf"
+]
+],
+"policy": [
+"Board-approved process (Apr 2026) to shield members from hyperscale and industrial load risk.",
+"Texas officials paused data center approvals in August 2026 pending a verification audit; the governor-elect has proposed a moratorium until new consumer protections pass."
+],
+"neighbors": [
+[
+"Oncor",
+"ERCO:NCEN",
+"Fort Worth"
+],
+[
+"CoServ",
+"ERCO:NCEN",
+"Denton County"
+],
+[
+"Brazos Electric (G&T)",
+"ERCOT",
+"Wholesale supplier"
+]
+],
+"ghi": [
+3.0,
+3.8,
+4.8,
+5.6,
+6.1,
+6.8,
+6.9,
+6.4,
+5.4,
+4.4,
+3.3,
+2.8
+],
+"ghi_label": "Dallas\u2013Fort Worth",
+"lat": 32.8,
+"wind_cf": 0.35,
+"wind_note": "West Texas and Panhandle wind, about 35% capacity factor (approximate).",
+"notes": [
+"Load shape is ERCOT\u2019s North Central weather zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Tarrant Regional Water District reservoirs and Trinity aquifer wells.",
+"notes": [
+"DFW faces a water shortage by 2030 in severe drought without new supply, per ERCOT\u2019s report."
+],
+"stress": [
+"Not among WRI\u2019s highest-stress states, but about 74% of Texas was in drought in 2026",
+"Industrial Info",
+"https://www.industrialinfo.com/iirenergy/industry-news/article/data-centers-bring-critical-water-challenges-to-drought-ridden-texas--353616"
+],
+"rights": "Surface water: prior appropriation (TCEQ). Groundwater: rule of capture, managed by local groundwater conservation districts."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"TCEC large load electric service request form",
+"https://www.tcectexas.com/sites/default/files/2026-04/large-load-electric-service-request-final.pdf"
+]
+],
+"value": [
+"Texas 2026",
+2790,
+2420
+]
+}
+},
+"11292": {
+"headline": "Lubbock Power & Light finished moving all 107,000+ customers from SPP into ERCOT in early 2026 and opened retail choice; no large data centers are announced in its territory.",
+"nerc": [
+"ERCOT",
+"High from 2029"
+],
+"load": "ERCO:WEST",
+"dc": [
+[
+"Migration to ERCOT",
+"Complete; 107,000+ customers",
+"Feb 2026",
+"RTO Insider",
+"https://www.rtoinsider.com/tag/lubbock-power-light-lpl"
+],
+[
+"Large data centers announced",
+"None found",
+"Dec 2026",
+"Grid Atlas review",
+"https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf"
+]
+],
+"policy": [
+"Lubbock is now a retail-choice area; LP&L remains the wires utility.",
+"Texas officials paused data center approvals in August 2026 pending a verification audit; the governor-elect has proposed a moratorium until new consumer protections pass."
+],
+"neighbors": [
+[
+"Southwestern Public Service (Xcel)",
+"SPP",
+"Surrounding Panhandle, outside ERCOT"
+],
+[
+"South Plains Electric Co-op",
+"ERCOT",
+"Surrounding counties"
+],
+[
+"AEP Texas North",
+"ERCOT",
+"Southeast"
+]
+],
+"ghi": [
+3.1,
+4.0,
+5.2,
+6.3,
+6.8,
+7.2,
+7.0,
+6.4,
+5.4,
+4.3,
+3.3,
+2.8
+],
+"ghi_label": "Lubbock",
+"lat": 33.6,
+"wind_cf": 0.42,
+"wind_note": "South Plains wind, about 40% (approximate).",
+"notes": [
+"Load shape is ERCOT\u2019s West weather zone (approximate fit for Lubbock)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Lake Alan Henry, Canadian River Municipal Water Authority and Ogallala wells.",
+"notes": [
+"Ogallala decline is the long-run constraint."
+],
+"stress": [
+"Not among WRI\u2019s highest-stress states, but about 74% of Texas was in drought in 2026",
+"Industrial Info",
+"https://www.industrialinfo.com/iirenergy/industry-news/article/data-centers-bring-critical-water-challenges-to-drought-ridden-texas--353616"
+],
+"rights": "Surface water: prior appropriation (TCEQ). Groundwater: rule of capture, managed by local groundwater conservation districts."
+},
+"land": {
+"sites": [],
+"rules": [],
+"value": [
+"Texas 2026",
+2790,
+2420
+]
+}
+},
+"1892": {
+"headline": "Bluebonnet Electric Co-op (Bastrop/Lockhart) will supply 360 MW from 2028 to Tract\u2019s 2 GW Lockhart data center megasite, a third of a 1,500-acre campus.",
+"nerc": [
+"ERCOT",
+"High from 2029"
+],
+"load": "ERCO:SCEN",
+"dc": [
+[
+"Tract, Lockhart megasite",
+"2 GW campus; 360 MW initial from 2028",
+"May 2025",
+"KUT",
+"https://www.kut.org/energy-environment/2025-05-16/data-center-megasite-is-coming-to-lockhart-as-similar-facilities-strain-texas-water-energy-supply"
+],
+[
+"Meters served",
+"145,000+",
+"May 2026",
+"Bluebonnet",
+"https://www.bluebonnet.coop/sites/default/files/documents/annualmeeting/2026%20ANNUAL%20MTG%208-page%20handout_FINAL.pdf"
+]
+],
+"policy": [
+"Texas officials paused data center approvals in August 2026 pending a verification audit; the governor-elect has proposed a moratorium until new consumer protections pass."
+],
+"neighbors": [
+[
+"Austin Energy",
+"ERCO:SCEN",
+"Austin"
+],
+[
+"Pedernales Electric Co-op",
+"ERCO:SCEN",
+"West"
+],
+[
+"LCRA Transmission",
+"ERCOT",
+"Transmission owner"
+]
+],
+"ghi": [
+3.0,
+3.8,
+4.8,
+5.6,
+6.1,
+6.8,
+6.9,
+6.4,
+5.4,
+4.4,
+3.3,
+2.8
+],
+"ghi_label": "Dallas\u2013Fort Worth",
+"lat": 32.8,
+"wind_cf": 0.35,
+"wind_note": "West Texas and Panhandle wind, about 35% capacity factor (approximate).",
+"notes": [
+"Load shape is ERCOT\u2019s South Central weather zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Carrizo-Wilcox aquifer and Colorado River (LCRA); several groundwater districts.",
+"notes": [
+"Water strain was a leading concern in Lockhart coverage."
+],
+"stress": [
+"Not among WRI\u2019s highest-stress states, but about 74% of Texas was in drought in 2026",
+"Industrial Info",
+"https://www.industrialinfo.com/iirenergy/industry-news/article/data-centers-bring-critical-water-challenges-to-drought-ridden-texas--353616"
+],
+"rights": "Surface water: prior appropriation (TCEQ). Groundwater: rule of capture, managed by local groundwater conservation districts."
+},
+"land": {
+"sites": [
+[
+"Tract, Lockhart",
+"1,500 ac, 2 GW",
+"First 360 MW from Bluebonnet in 2028",
+"KUT",
+"https://www.kut.org/energy-environment/2025-05-16/data-center-megasite-is-coming-to-lockhart-as-similar-facilities-strain-texas-water-energy-supply"
+]
+],
+"rules": [],
+"value": [
+"Texas 2026",
+2790,
+2420
+]
+}
 }
 }
 }
