@@ -144,6 +144,92 @@
 ]
 ]
 }
+},
+"11018": {
+"headline": "Lincoln Electric System serves Google\u2019s north Lincoln campus (approved for seven buildings), which lifts LES demand growth from 0.4% to 2.7% a year; LES and Google signed a solar deal in 2026.",
+"nerc": [
+"SPP",
+"Not rated high"
+],
+"load": "SWPP:LES",
+"dc": [
+[
+"Google Lincoln campus",
+"Approved for 7 buildings",
+"2026",
+"Baxtel",
+"https://baxtel.com/data-center/google-lincoln-bldg4"
+],
+[
+"LES demand growth",
+"0.4%/yr historically \u2192 2.7%/yr with Google",
+"2026",
+"Nebraska Public Media",
+"https://nebraskapublicmedia.org/en/news/news-articles/nebraskans-cope-with-rising-demand-prices-for-electricity/"
+]
+],
+"policy": [
+"Nebraska is all public power; LES is city-owned.",
+"Lancaster County weighed data center task forces (Sep 2026)."
+],
+"neighbors": [
+[
+"NPPD",
+"SWPP:NPPD",
+"Statewide wholesale"
+],
+[
+"OPPD",
+"SWPP:OPPD",
+"Omaha"
+],
+[
+"SPP",
+"SWPP",
+"Market"
+]
+],
+"ghi": [
+2.4,
+3.3,
+4.4,
+5.4,
+6.0,
+6.6,
+6.6,
+5.8,
+4.7,
+3.4,
+2.3,
+2.0
+],
+"ghi_label": "Lincoln",
+"lat": 40.8,
+"wind_cf": 0.42,
+"wind_note": "Nebraska wind, about 42% (approximate).",
+"notes": [
+"Load shape is SPP\u2019s Lincoln Electric System zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Platte River wellfields near Ashland.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Surface water: prior appropriation (DNR). Groundwater: managed by local Natural Resources Districts."
+},
+"land": {
+"sites": [],
+"rules": [],
+"value": [
+"Nebraska 2026",
+6960,
+1590
+]
+}
 }
 }
 }

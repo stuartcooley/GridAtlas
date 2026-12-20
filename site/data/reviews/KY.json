@@ -149,6 +149,275 @@
 ]
 ]
 }
+},
+"11249": {
+"headline": "LG&E (Louisville) has its first hyperscale customer, the PowerHouse\u2013Poe Louisville campus starting at 130 MW; the PSC approved new gas units only on condition that data center load shows up.",
+"nerc": [
+"SERC-Central",
+"High (2026-2030)"
+],
+"load": "LGEE",
+"dc": [
+[
+"PowerHouse\u2013Poe Louisville data center",
+"First 130 MW",
+"2025",
+"LG&E and KU",
+"https://lge-ku.com/powering-kentuckys-growth-together"
+],
+[
+"Mill Creek 6 / Brown 12 approval",
+"Conditioned on data center load",
+"Oct 2025",
+"UK CAER EPIC report",
+"https://caer.uky.edu/sites/default/files/2026-06/epic-report-no-2026-001.pdf"
+],
+[
+"IRP data center scenarios (LG&E/KU)",
+"1,050\u20131,750 MW by 2032",
+"2024",
+"KIUC comments",
+"https://psc.ky.gov/pscecf/2024-00326/mkurtz%40bkllawfirm.com/03072025042439/KIUC_Comments_Case__2024-00326.pdf"
+]
+],
+"policy": [
+"Extremely High Load Factor rate with up-front commitments and long contracts."
+],
+"neighbors": [
+[
+"Kentucky Utilities",
+"LGEE",
+"Central Kentucky"
+],
+[
+"East Kentucky Power Co-op",
+"PJM:EKPC",
+"Eastern co-ops"
+],
+[
+"TVA",
+"TVA",
+"South"
+]
+],
+"ghi": [
+2.2,
+3.0,
+4.0,
+5.1,
+5.8,
+6.2,
+6.1,
+5.5,
+4.6,
+3.5,
+2.4,
+1.9
+],
+"ghi_label": "Louisville",
+"lat": 38.3,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape is the LG&E/KU balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Ohio River (Louisville Water).",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; Energy and Environment Cabinet (Division of Water) permits withdrawals."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"LG&E/KU data centers",
+"https://lge-ku.com/datacenters"
+]
+],
+"value": [
+"Kentucky 2026",
+6630,
+4050
+]
+}
+},
+"22053": {
+"headline": "Kentucky Power seeks a $2.8B gas plant to serve TeraWulf\u2019s 1 GW Muskie Data Campus near Ashland, phased in by 2029; eastern Kentucky officials largely welcome it.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"load": "PJM:AEP",
+"dc": [
+[
+"TeraWulf Muskie Data Campus",
+"Up to 1 GW by 2029",
+"2026",
+"Kentucky Power via Finviz",
+"https://finviz.com/news/422808/kentucky-power-files-plans-to-deliver-customer-savings-and-advance-kentuckys-economic-future"
+],
+[
+"Proposed gas plant",
+"$2.8B",
+"Nov 2026",
+"Kentucky Lantern",
+"https://www.newsfromthestates.com/node/438944"
+]
+],
+"policy": [
+"Kentucky Power large-load tariff requires financial backing before connection.",
+"Governor says data centers must pay 100% of their own electricity."
+],
+"neighbors": [
+[
+"Kentucky Utilities",
+"LGEE",
+"Central Kentucky"
+],
+[
+"East Kentucky Power Co-op",
+"PJM:EKPC",
+"Eastern co-ops"
+],
+[
+"TVA",
+"TVA",
+"South"
+]
+],
+"ghi": [
+2.2,
+3.0,
+4.0,
+5.1,
+5.8,
+6.2,
+6.1,
+5.5,
+4.6,
+3.5,
+2.4,
+1.9
+],
+"ghi_label": "Ashland",
+"lat": 38.5,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape is PJM\u2019s AEP zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Ohio River.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; Energy and Environment Cabinet (Division of Water) permits withdrawals."
+},
+"land": {
+"sites": [
+[
+"EastPark industrial park, Boyd/Greenup counties",
+"1 GW campus",
+"Proposed",
+"WEKU",
+"https://www.weku.org/the-commonwealth/2026-08-24/data-center-could-help-lower-cost-of-kentucky-power-cooling-tower-project-ag-says"
+]
+],
+"rules": [],
+"value": [
+"Kentucky 2026",
+6630,
+4050
+]
+}
+},
+"19446": {
+"headline": "Duke Energy Kentucky (northern Kentucky) has one large manufacturing load submitted to PJM and no data center; its Ohio sister company has the data center requests.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"load": "PJM:DEOK",
+"dc": [
+[
+"PJM large-load submittal",
+"One manufacturing load; no data centers",
+"Sep 2026",
+"PJM",
+"https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2026/20260929/20260929-item-5k---duke.pdf"
+]
+],
+"policy": [
+"Kentucky PSC reviews special contracts; HB 8 offers data center tax incentives."
+],
+"neighbors": [
+[
+"Kentucky Utilities",
+"LGEE",
+"Central Kentucky"
+],
+[
+"East Kentucky Power Co-op",
+"PJM:EKPC",
+"Eastern co-ops"
+],
+[
+"TVA",
+"TVA",
+"South"
+]
+],
+"ghi": [
+2.2,
+3.0,
+4.0,
+5.1,
+5.8,
+6.2,
+6.1,
+5.5,
+4.6,
+3.5,
+2.4,
+1.9
+],
+"ghi_label": "Covington",
+"lat": 39.0,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape is PJM\u2019s Duke Ohio/Kentucky (DEOK) zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Ohio River (Northern Kentucky Water District).",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; Energy and Environment Cabinet (Division of Water) permits withdrawals."
+},
+"land": {
+"sites": [],
+"rules": [],
+"value": [
+"Kentucky 2026",
+6630,
+4050
+]
+}
 }
 }
 }

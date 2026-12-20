@@ -130,6 +130,96 @@
 ]
 ]
 }
+},
+"14232": {
+"headline": "Otter Tail Power filed a new very-large-customer class and data center rate (75 MW+ firm load) in Minnesota, North Dakota and South Dakota in 2026; Fargo-area data centers are served by co-ops, not Otter Tail.",
+"nerc": [
+"MISO",
+"High"
+],
+"load": "MISO:0001",
+"dc": [
+[
+"Data center rate filing (ND)",
+"New class for 75 MW+ firm load",
+"Jun 2026",
+"ND PSC",
+"https://www.psc.nd.gov/webdocs/case/26-0215/001-010.pdf"
+],
+[
+"Nearby co-op projects (for context)",
+"Applied Digital Harwood 280 MW; Geronimo 540 MW proposed",
+"Oct 2026",
+"Valley News Live",
+"https://www.valleynewslive.com/2026/10/07/minnkota-plans-gas-fired-power-plant-cass-county-adding-energy-development/?outputType=amp"
+]
+],
+"policy": [
+"Minnesota PUC approved Otter Tail\u2019s large-load safeguards (2026)."
+],
+"neighbors": [
+[
+"Minnkota / Cass County Electric",
+"MISO",
+"Fargo co-ops"
+],
+[
+"Montana-Dakota Utilities",
+"MISO",
+"Western ND"
+],
+[
+"Xcel (NSP)",
+"MISO:0001",
+"Fargo/Grand Forks"
+]
+],
+"ghi": [
+1.7,
+2.8,
+4.1,
+5.2,
+6.0,
+6.5,
+6.7,
+5.8,
+4.4,
+2.9,
+1.8,
+1.4
+],
+"ghi_label": "Fergus Falls / Jamestown",
+"lat": 46.5,
+"wind_cf": 0.42,
+"wind_note": "Dakotas wind, about 40%+ (approximate).",
+"notes": [
+"Load shape is MISO Zone 1."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Red River and glacial aquifers.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Prior appropriation (Department of Water Resources)."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"Otter Tail SD filing",
+"https://puc.sd.gov/commission/dockets/electric/2026/el26-021/Petition.pdf"
+]
+],
+"value": [
+"North Dakota 2026",
+2800,
+1200
+]
+}
 }
 }
 }

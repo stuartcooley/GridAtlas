@@ -117,6 +117,99 @@
 ]
 ]
 }
+},
+"1179": {
+"headline": "Versant Power (northern and eastern Maine) has a will-serve agreement for a 24 MW LiquidCool data center at Loring; Maine lawmakers passed a large data center ban through November 2027.",
+"nerc": [
+"NPCC-New England",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"load": "ISNE:4001",
+"dc": [
+[
+"Loring LiquidCool data center",
+"24 MW will-serve (from 2 MW)",
+"2026",
+"GovTech",
+"https://www.govtech.com/infrastructure/proposed-maine-data-center-ban-could-restrict-loring-project"
+],
+[
+"Maine large data center ban",
+"Enacted by legislature to Nov 2027",
+"Apr 2026",
+"Route Fifty",
+"https://www.route-fifty.com/artificial-intelligence/2026/04/maine-set-ban-data-centers-becoming-first-state-nation-do-so/412853/"
+]
+],
+"policy": [
+"Maine Data Center Advisory Council (2026) is studying siting and costs."
+],
+"neighbors": [
+[
+"Central Maine Power",
+"ISNE:4001",
+"Southern Maine"
+],
+[
+"New Brunswick Power",
+"NBSO",
+"Canada"
+],
+[
+"ISO-NE",
+"ISNE",
+"Market"
+]
+],
+"ghi": [
+1.8,
+2.8,
+4.0,
+4.8,
+5.4,
+5.7,
+5.8,
+5.1,
+4.0,
+2.7,
+1.7,
+1.4
+],
+"ghi_label": "Bangor",
+"lat": 44.8,
+"wind_cf": 0.3,
+"wind_note": "Western and northern Maine ridgeline wind, about 30% (approximate).",
+"notes": [
+"Load shape is ISO-NE Maine zone; northern Maine is tied to New Brunswick, not ISO-NE directly."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Abundant surface water and glacial aquifers.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; DEP regulates large withdrawals."
+},
+"land": {
+"sites": [
+[
+"Loring Commerce Centre (former air base)",
+"Existing building",
+"Will-serve",
+"Inside Climate News",
+"https://insideclimatenews.org/news/26112025/maine-data-center-green-innovation/"
+]
+],
+"rules": [],
+"value": [
+"Maine 2026",
+4700,
+2700
+]
+}
 }
 }
 }

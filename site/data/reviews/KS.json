@@ -130,6 +130,194 @@
 ]
 ]
 }
+},
+"10000": {
+"headline": "Evergy Metro (Kansas City) has 2.5 GW of signed large-load agreements systemwide, including Google, Meta and Panasonic; only data centers exceed its 75 MW large-load threshold so far.",
+"nerc": [
+"SPP",
+"Not rated high"
+],
+"load": "SWPP:KCPL",
+"dc": [
+[
+"Evergy large-load ESAs (system)",
+"2.5 GW signed",
+"2026",
+"Utility Dive via Yahoo",
+"https://finance.yahoo.com/sectors/energy/articles/evergy-expects-retail-sales-rise-091324018.html"
+],
+[
+"Retail sales growth outlook",
+"7\u20138% a year through 2030",
+"2026",
+"same",
+"https://finance.yahoo.com/sectors/energy/articles/evergy-expects-retail-sales-rise-091324018.html"
+],
+[
+"Customers over 75 MW",
+"Data centers only (Panasonic close)",
+"Oct 2026",
+"KCTV5",
+"https://www.kctv5.com/2026/10/28/evergy-executive-answers-questions-about-data-centers-after-email-customers/"
+]
+],
+"policy": [
+"Kansas KCC approved Evergy\u2019s Large Load Power Service tariff (Nov 2025) for new loads over 75 MW: long contracts, collateral, exit fees.",
+"Evergy says it has turned away data centers that could not meet its requirements."
+],
+"neighbors": [
+[
+"Evergy Missouri",
+"SWPP:KCPL",
+"Missouri side"
+],
+[
+"Kansas co-ops (Sunflower, KEPCo)",
+"SWPP",
+"Western/rural Kansas"
+],
+[
+"SPP",
+"SWPP",
+"Market"
+]
+],
+"ghi": [
+2.8,
+3.6,
+4.7,
+5.7,
+6.3,
+6.9,
+7.0,
+6.2,
+5.1,
+4.0,
+2.9,
+2.5
+],
+"ghi_label": "Kansas City",
+"lat": 39.0,
+"wind_cf": 0.42,
+"wind_note": "Kansas wind is among the strongest in the country, about 40%+ (approximate).",
+"notes": [
+"Load shape is SPP\u2019s KCPL zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Missouri and Kansas rivers; Johnson County WaterOne.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Prior appropriation (Kansas Division of Water Resources); western Groundwater Management Districts restrict new rights."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"KCC large-load tariff",
+"https://www.kcc.ks.gov/news-11-6-25"
+]
+],
+"value": [
+"Kansas 2026",
+3540,
+2400
+]
+}
+},
+"10005": {
+"headline": "Evergy Kansas South (Wichita) has no announced hyperscale project; new loads over 75 MW in Evergy\u2019s Kansas Central area fall under the KCC-approved large-load tariff.",
+"nerc": [
+"SPP",
+"Not rated high"
+],
+"load": "SWPP:WR",
+"dc": [
+[
+"Large data centers announced",
+"None found",
+"Dec 2026",
+"Kansas CURB",
+"https://curb.kansas.gov/curb_news/CURB_News_25Q4.pdf"
+],
+[
+"Large-load tariff threshold",
+"Over 75 MW peak",
+"Nov 2025",
+"Kansas Reflector via Yahoo",
+"https://www.yahoo.com/news/articles/kansas-rules-set-guidelines-data-204621575.html"
+]
+],
+"policy": [
+"Kansas KCC approved Evergy\u2019s Large Load Power Service tariff (Nov 2025) for new loads over 75 MW: long contracts, collateral, exit fees."
+],
+"neighbors": [
+[
+"Evergy Missouri",
+"SWPP:KCPL",
+"Missouri side"
+],
+[
+"Kansas co-ops (Sunflower, KEPCo)",
+"SWPP",
+"Western/rural Kansas"
+],
+[
+"SPP",
+"SWPP",
+"Market"
+]
+],
+"ghi": [
+2.8,
+3.6,
+4.7,
+5.7,
+6.3,
+6.9,
+7.0,
+6.2,
+5.1,
+4.0,
+2.9,
+2.5
+],
+"ghi_label": "Wichita",
+"lat": 37.7,
+"wind_cf": 0.42,
+"wind_note": "Kansas wind is among the strongest in the country, about 40%+ (approximate).",
+"notes": [
+"Load shape is SPP\u2019s Westar (WR) zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Cheney Reservoir and Equus Beds aquifer (Wichita).",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Prior appropriation (Kansas Division of Water Resources); western Groundwater Management Districts restrict new rights."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"Evergy Kansas Central LLPS tariff",
+"https://www.evergy.com/-/media/documents/billing/kansas-central/commercial-and-industrial/ekc_large-load-power-service.pdf"
+]
+],
+"value": [
+"Kansas 2026",
+3540,
+2400
+]
+}
 }
 }
 }

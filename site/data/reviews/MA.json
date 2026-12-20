@@ -134,6 +134,194 @@
 ]
 ]
 }
+},
+"11804": {
+"headline": "National Grid reports about 2 GW of data center developer interest in Massachusetts; the state\u2019s 2026 framework requires local approval and that data centers bring their own clean energy.",
+"nerc": [
+"NPCC-New England",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"load": "ISNE:4007",
+"dc": [
+[
+"Data center interest (National Grid, MA)",
+"~2 GW",
+"2026",
+"MassCEC event report",
+"https://www.masscec.com/sites/default/files/documents/rapporteur_act_event_1_report%20%281%29.pdf"
+],
+[
+"New England large loads in formal study",
+"A couple hundred MW",
+"2026",
+"ISO-NE",
+"https://www.iso-ne.com/static-assets/documents/100032/isone_large_load_forecasting_gmac.pdf"
+]
+],
+"policy": [
+"Massachusetts Executive Order 658 (Sep 2026): data centers need local approval before state permits and must bring their own clean energy or pay fees; DPU ordered utilities to report data center requests."
+],
+"neighbors": [
+[
+"Eversource MA",
+"ISNE",
+"Eastern/western MA"
+],
+[
+"ISO-NE",
+"ISNE",
+"Regional market"
+],
+[
+"Municipal light plants",
+"ISNE",
+"Local"
+]
+],
+"ghi": [
+1.9,
+2.8,
+3.9,
+4.8,
+5.5,
+5.9,
+5.9,
+5.2,
+4.2,
+3.0,
+1.9,
+1.6
+],
+"ghi_label": "Worcester",
+"lat": 42.3,
+"wind_cf": 0,
+"wind_note": "Little onshore wind; offshore wind serves the system.",
+"notes": [
+"Load shape is ISO-NE West/Central Massachusetts zone (approximate)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Quabbin/Wachusett (MWRA) and local supplies; Water Management Act permits.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian with permits under the Water Management Act (MassDEP)."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"Massachusetts data center executive order",
+"https://mass.gov/news/governor-healey-no-data-centers-without-local-approval"
+]
+],
+"value": [
+"Massachusetts 2026",
+26600,
+15400
+]
+}
+},
+"20455": {
+"headline": "Western Massachusetts (Eversource) is home to a planned $4B data center campus in Westfield near an Eversource transmission interconnect, now subject to the state\u2019s 2026 local-approval rules.",
+"nerc": [
+"NPCC-New England",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"load": "ISNE:4007",
+"dc": [
+[
+"Westfield data center campus",
+"$4B planned",
+"Aug 2025",
+"NHPR",
+"https://www.nhpr.org/2025-08-26/westfield-planning-4m-data-center-with-help-from-state-tax-breaks"
+],
+[
+"Eversource hyperscale study requests (CT/MA/NH)",
+"50+; 1\u20135 GW range",
+"2026",
+"Hartford Business Journal",
+"https://hartfordbusiness.com/article/under-study-developers-explore-hyperscale-data-centers-in-ct-despite-pushback/"
+]
+],
+"policy": [
+"Massachusetts Executive Order 658 (Sep 2026): data centers need local approval before state permits and must bring their own clean energy or pay fees; DPU ordered utilities to report data center requests."
+],
+"neighbors": [
+[
+"Eversource MA",
+"ISNE",
+"Eastern/western MA"
+],
+[
+"ISO-NE",
+"ISNE",
+"Regional market"
+],
+[
+"Municipal light plants",
+"ISNE",
+"Local"
+]
+],
+"ghi": [
+1.9,
+2.8,
+3.9,
+4.8,
+5.5,
+5.9,
+5.9,
+5.2,
+4.2,
+3.0,
+1.9,
+1.6
+],
+"ghi_label": "Springfield",
+"lat": 42.1,
+"wind_cf": 0,
+"wind_note": "Little onshore wind; offshore wind serves the system.",
+"notes": [
+"Load shape is ISO-NE West/Central Massachusetts zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Springfield and Westfield municipal supplies (Cobble Mountain, Barnes aquifer).",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian with permits under the Water Management Act (MassDEP)."
+},
+"land": {
+"sites": [
+[
+"Westfield (Hampden County)",
+"$4B campus",
+"Planned",
+"NHPR",
+"https://www.nhpr.org/2025-08-26/westfield-planning-4m-data-center-with-help-from-state-tax-breaks"
+]
+],
+"rules": [
+[
+"Massachusetts data center executive order",
+"https://mass.gov/news/governor-healey-no-data-centers-without-local-approval"
+]
+],
+"value": [
+"Massachusetts 2026",
+26600,
+15400
+]
+}
 }
 }
 }

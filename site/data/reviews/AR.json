@@ -131,6 +131,182 @@
 ]
 ]
 }
+},
+"5860": {
+"headline": "Liberty (Empire District) faces a proposed data center at Wildwood Ranch in west Joplin, MO, with residents seeking a moratorium; Liberty filed a large-load tariff and won a new gas plant certificate in 2026.",
+"nerc": [
+"SPP",
+"Not rated high"
+],
+"load": "SWPP:EDE",
+"dc": [
+[
+"Wildwood Ranch data center (Joplin, MO)",
+"Rezoning ~600 acres; opposed by residents",
+"2026",
+"Joplin Globe via Yahoo",
+"https://www.yahoo.com/news/articles/data-center-proposal-expected-draw-233100952.html"
+],
+[
+"New gas generation",
+"CCN approved",
+"Jun 2026",
+"Missouri PSC",
+"https://psc.mo.gov/Electric/PSC_Approves_Agreement_and_Grants_Permission_for_Liberty_to_Construct_New_Gas_Generation_Facility__--_pr-26-80"
+]
+],
+"policy": [
+"Liberty filed a Missouri large-load tariff (case ET-2026-0184) under SB 4.",
+"Most Liberty customers are in Missouri; EIA lists it under Arkansas here."
+],
+"neighbors": [
+[
+"Entergy Arkansas",
+"MISO",
+"Central and east"
+],
+[
+"SWEPCO",
+"SWPP:CSWS",
+"Northwest/southwest"
+],
+[
+"AECC co-ops",
+"SWPP",
+"Rural"
+]
+],
+"ghi": [
+2.7,
+3.5,
+4.6,
+5.6,
+6.1,
+6.6,
+6.5,
+6.0,
+5.0,
+3.9,
+2.8,
+2.4
+],
+"ghi_label": "Joplin, MO",
+"lat": 37.1,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape is SPP\u2019s Empire District (EDE) zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Missouri American Water (Joplin): Shoal Creek and Ozark aquifer wells.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; the state Natural Resources Commission registers large withdrawals."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"Missouri large-load tariff fact sheet",
+"https://psc.mo.gov/CMSInternetData/Community%20Outreach/Large%20Load%20Tariff%20Fact%20Sheet.pdf"
+]
+],
+"value": [
+"Arkansas 2026",
+3850,
+3500
+]
+}
+},
+"3093": {
+"headline": "Carroll Electric Cooperative (northwest Arkansas) has no data center on its lines; Carroll County passed a one-year data center moratorium in June 2026.",
+"nerc": [
+"SPP",
+"Not rated high"
+],
+"load": "SWPP:EDE",
+"dc": [
+[
+"Large data centers on Arkansas co-op lines",
+"None (AECC)",
+"Jul 2026",
+"North Arkansas Electric Cooperative",
+"https://www.naeci.com/news/2026/07/naec-pledges-to-preventdata-centers-from-impacting-members"
+],
+[
+"Carroll County moratorium",
+"12 months",
+"Jun 2026",
+"KY3",
+"https://www.ky3.com/2026/06/17/carroll-county-unanimously-passes-1-year-moratorium-data-centers-other-high-intensity-digital-infrastructure-facilities/?outputType=amp"
+]
+],
+"policy": [
+"AECC (wholesale supplier) says data center developers must bear added costs up front."
+],
+"neighbors": [
+[
+"Entergy Arkansas",
+"MISO",
+"Central and east"
+],
+[
+"SWEPCO",
+"SWPP:CSWS",
+"Northwest/southwest"
+],
+[
+"AECC co-ops",
+"SWPP",
+"Rural"
+]
+],
+"ghi": [
+2.7,
+3.5,
+4.6,
+5.6,
+6.1,
+6.6,
+6.5,
+6.0,
+5.0,
+3.9,
+2.8,
+2.4
+],
+"ghi_label": "Berryville",
+"lat": 36.4,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape is SPP\u2019s Empire District zone (approximate for northwest Arkansas)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Beaver Lake (Beaver Water District).",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; the state Natural Resources Commission registers large withdrawals."
+},
+"land": {
+"sites": [],
+"rules": [],
+"value": [
+"Arkansas 2026",
+3850,
+3500
+]
+}
 }
 }
 }

@@ -137,6 +137,105 @@
 ]
 ]
 }
+},
+"9094": {
+"headline": "Huntsville Utilities (a TVA distributor) hosts Meta\u2019s Huntsville campus, which used about 1.15 million MWh in 2025, plus two DC BLOX sites; the city says it won\u2019t offer incentives to recruit more.",
+"nerc": [
+"SERC-Central",
+"High (2026-2030)"
+],
+"load": "TVA",
+"dc": [
+[
+"Meta Huntsville campus",
+"~1.15M MWh in 2025 (~130 MW average)",
+"Dec 2026",
+"Axios Huntsville via FourWeekMBA",
+"https://fourweekmba.com/ai-huntsville-residents-want-more-from-metas-data-center/"
+],
+[
+"TVA data center rate",
+"~10% higher billing for data centers",
+"Aug 2026",
+"Alabama Reflector",
+"https://www.alreporter.com/2026/08/27/tva-to-raise-data-center-rates-affecting-north-alabama-facilities/"
+]
+],
+"policy": [
+"TVA board approved higher data center rates (about +10% billing impact, Aug 2026); contracts over 5 MW need TVA review and over 100 MW need TVA board approval.",
+"Meta is a direct TVA customer; it signed the Ratepayer Protection Pledge."
+],
+"neighbors": [
+[
+"TVA",
+"TVA",
+"Wholesale supplier"
+],
+[
+"Alabama Power",
+"SOCO",
+"South Alabama"
+],
+[
+"Joe Wheeler EMC",
+"TVA",
+"West"
+]
+],
+"ghi": [
+2.8,
+3.6,
+4.7,
+5.8,
+6.2,
+6.3,
+6.0,
+5.6,
+4.9,
+4.0,
+3.0,
+2.5
+],
+"ghi_label": "Huntsville",
+"lat": 34.7,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape is the TVA balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Tennessee River (Huntsville Utilities water).",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; Alabama has no comprehensive state water plan."
+},
+"land": {
+"sites": [
+[
+"Meta Huntsville (Madison County)",
+"Operating, expanding",
+"Meta",
+"Axios",
+"https://www.axios.com/local/huntsville/2026/10/22/meta-huntsville-data-center-electricity-alabama"
+]
+],
+"rules": [
+[
+"TVA data center rate",
+"https://256today.com/tva-board-approves-higher-power-rates-for-data-centers/"
+]
+],
+"value": [
+"Alabama 2026",
+4650,
+3500
+]
+}
 }
 }
 }
