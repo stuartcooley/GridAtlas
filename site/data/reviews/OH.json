@@ -143,6 +143,573 @@
 ]
 ]
 }
+},
+"13998": {
+"headline": "Ohio Edison is one of FirstEnergy\u2019s three Ohio utilities in the ATSI zone, where FirstEnergy sees ~8 GW of data center contracts and pipeline through 2035; a new data center tariff took effect in December 2026.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"load": "PJM:ATSI",
+"dc": [
+[
+"FirstEnergy data center pipeline (all utilities)",
+"26 GW by 2036; 7.9 GW contracted",
+"Q3 2026",
+"mGrid / Utility Dive",
+"https://mgrid.org/2026/10/29/firstenergy-sees-26-gw-of-data-center-demand-by-2036-with-7-9-gw-contracted-and-a-2-7-billion-plant-awaiting-an-order/"
+],
+[
+"ATSI zone contract and pipeline through 2035",
+"~8 GW capacity",
+"Sep 2026",
+"FirstEnergy to PJM",
+"https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2026/20260929/20260929-item-5h---firstenergy.pdf"
+]
+],
+"policy": [
+"FirstEnergy\u2019s Ohio utilities now have a data center rate class (Schedule DCT), approved by PUCO on Dec 16, 2026.",
+"PUCO had directed FirstEnergy to develop data center rates after approving AEP Ohio\u2019s tariff in 2025."
+],
+"neighbors": [
+[
+"AEP Ohio",
+"PJM:AEP",
+"Central and southern Ohio"
+],
+[
+"Duquesne / Penn Power",
+"PJM",
+"Western Pennsylvania"
+],
+[
+"Other FirstEnergy Ohio utilities",
+"PJM:ATSI",
+"Same ATSI zone"
+]
+],
+"ghi": [
+1.6,
+2.5,
+3.6,
+4.7,
+5.6,
+6.1,
+6.1,
+5.3,
+4.3,
+2.9,
+1.7,
+1.3
+],
+"ghi_label": "Akron / Youngstown",
+"lat": 41.1,
+"wind_cf": 0.25,
+"wind_note": "Lake Erie shoreline wind, about 25% (approximate).",
+"notes": [
+"Load shape is PJM\u2019s ATSI zone (FirstEnergy Ohio and Penn Power)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Akron and Youngstown systems; inland reservoirs and Mahoning River.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian (reasonable use); Lake Erie basin withdrawals fall under the Great Lakes Compact."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"PUCO Schedule DCT summary (Case 26-697-EL-ATA)",
+"https://build.inc/insights/ohio-data-center-tariff-firstenergy-schedule-dct"
+]
+],
+"value": [
+"Ohio 2026",
+10100,
+4250
+]
+}
+},
+"3755": {
+"headline": "Cleveland Electric Illuminating is one of FirstEnergy\u2019s three Ohio utilities in the ATSI zone, where FirstEnergy sees ~8 GW of data center contracts and pipeline through 2035; a new data center tariff took effect in December 2026.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"load": "PJM:ATSI",
+"dc": [
+[
+"FirstEnergy data center pipeline (all utilities)",
+"26 GW by 2036; 7.9 GW contracted",
+"Q3 2026",
+"mGrid / Utility Dive",
+"https://mgrid.org/2026/10/29/firstenergy-sees-26-gw-of-data-center-demand-by-2036-with-7-9-gw-contracted-and-a-2-7-billion-plant-awaiting-an-order/"
+],
+[
+"ATSI zone contract and pipeline through 2035",
+"~8 GW capacity",
+"Sep 2026",
+"FirstEnergy to PJM",
+"https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2026/20260929/20260929-item-5h---firstenergy.pdf"
+]
+],
+"policy": [
+"FirstEnergy\u2019s Ohio utilities now have a data center rate class (Schedule DCT), approved by PUCO on Dec 16, 2026.",
+"PUCO had directed FirstEnergy to develop data center rates after approving AEP Ohio\u2019s tariff in 2025."
+],
+"neighbors": [
+[
+"AEP Ohio",
+"PJM:AEP",
+"Central and southern Ohio"
+],
+[
+"Duquesne / Penn Power",
+"PJM",
+"Western Pennsylvania"
+],
+[
+"Other FirstEnergy Ohio utilities",
+"PJM:ATSI",
+"Same ATSI zone"
+]
+],
+"ghi": [
+1.6,
+2.5,
+3.6,
+4.7,
+5.6,
+6.1,
+6.1,
+5.3,
+4.3,
+2.9,
+1.7,
+1.3
+],
+"ghi_label": "Cleveland",
+"lat": 41.5,
+"wind_cf": 0.25,
+"wind_note": "Lake Erie shoreline wind, about 25% (approximate).",
+"notes": [
+"Load shape is PJM\u2019s ATSI zone (FirstEnergy Ohio and Penn Power)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Lake Erie via Cleveland Water; Great Lakes Compact limits diversions out of the basin.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian (reasonable use); Lake Erie basin withdrawals fall under the Great Lakes Compact."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"PUCO Schedule DCT summary (Case 26-697-EL-ATA)",
+"https://build.inc/insights/ohio-data-center-tariff-firstenergy-schedule-dct"
+]
+],
+"value": [
+"Ohio 2026",
+10100,
+4250
+]
+}
+},
+"18997": {
+"headline": "Toledo Edison is one of FirstEnergy\u2019s three Ohio utilities in the ATSI zone, where FirstEnergy sees ~8 GW of data center contracts and pipeline through 2035; a new data center tariff took effect in December 2026.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"load": "PJM:ATSI",
+"dc": [
+[
+"FirstEnergy data center pipeline (all utilities)",
+"26 GW by 2036; 7.9 GW contracted",
+"Q3 2026",
+"mGrid / Utility Dive",
+"https://mgrid.org/2026/10/29/firstenergy-sees-26-gw-of-data-center-demand-by-2036-with-7-9-gw-contracted-and-a-2-7-billion-plant-awaiting-an-order/"
+],
+[
+"ATSI zone contract and pipeline through 2035",
+"~8 GW capacity",
+"Sep 2026",
+"FirstEnergy to PJM",
+"https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2026/20260929/20260929-item-5h---firstenergy.pdf"
+]
+],
+"policy": [
+"FirstEnergy\u2019s Ohio utilities now have a data center rate class (Schedule DCT), approved by PUCO on Dec 16, 2026.",
+"PUCO had directed FirstEnergy to develop data center rates after approving AEP Ohio\u2019s tariff in 2025."
+],
+"neighbors": [
+[
+"AEP Ohio",
+"PJM:AEP",
+"Central and southern Ohio"
+],
+[
+"Duquesne / Penn Power",
+"PJM",
+"Western Pennsylvania"
+],
+[
+"Other FirstEnergy Ohio utilities",
+"PJM:ATSI",
+"Same ATSI zone"
+]
+],
+"ghi": [
+1.6,
+2.5,
+3.6,
+4.7,
+5.6,
+6.1,
+6.1,
+5.3,
+4.3,
+2.9,
+1.7,
+1.3
+],
+"ghi_label": "Toledo",
+"lat": 41.7,
+"wind_cf": 0.25,
+"wind_note": "Lake Erie shoreline wind, about 25% (approximate).",
+"notes": [
+"Load shape is PJM\u2019s ATSI zone (FirstEnergy Ohio and Penn Power)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Lake Erie via City of Toledo (Collins Park plant); harmful algal blooms are a recurring risk.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian (reasonable use); Lake Erie basin withdrawals fall under the Great Lakes Compact."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"PUCO Schedule DCT summary (Case 26-697-EL-ATA)",
+"https://build.inc/insights/ohio-data-center-tariff-firstenergy-schedule-dct"
+]
+],
+"value": [
+"Ohio 2026",
+10100,
+4250
+]
+}
+},
+"3542": {
+"headline": "Duke Energy Ohio filed its first-ever large-load adjustment with PJM in 2026, for multiple data centers around Cincinnati; new data center customers face minimum purchases and exit fees.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"load": "PJM:DEOK",
+"dc": [
+[
+"First PJM large-load submittal",
+"Multiple data center loads (2027 forecast)",
+"Sep 2026",
+"Duke Energy to PJM",
+"https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2026/20260929/20260929-item-5k---duke.pdf"
+],
+[
+"Planned/underway data center construction (Ohio)",
+"$310.8B statewide",
+"2026",
+"Industrial Info",
+"https://www.industrialinfo.com/news/article/duke-asks-for-power-rate-increase-in-data-center-wary-ohio--358563"
+]
+],
+"policy": [
+"New billing terms include minimum purchasing agreements and late exit fees for new data center customers.",
+"HB 706 would extend AEP-style data center provisions statewide."
+],
+"neighbors": [
+[
+"AES Ohio",
+"PJM:DAY",
+"Dayton"
+],
+[
+"Duke Energy Kentucky",
+"PJM:DEOK",
+"Northern Kentucky"
+],
+[
+"AEP Ohio",
+"PJM:AEP",
+"East"
+]
+],
+"ghi": [
+1.9,
+2.8,
+3.9,
+5.0,
+5.8,
+6.3,
+6.2,
+5.6,
+4.7,
+3.4,
+2.1,
+1.7
+],
+"ghi_label": "Cincinnati",
+"lat": 39.1,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape is PJM\u2019s DEOK zone (Duke Ohio and Kentucky)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Ohio River (Greater Cincinnati Water Works) and the Great Miami buried-valley aquifer.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian (reasonable use); Lake Erie basin withdrawals fall under the Great Lakes Compact."
+},
+"land": {
+"sites": [
+[
+"Mt. Orab area (Brown County)",
+"~2 GW filing (utility not confirmed)",
+"Secretive NDA development",
+"WCPO",
+"https://www.wcpo.com/news/local-news/i-team/adams-county-data-center-could-be-one-of-ohios-biggest-power-guzzlers"
+]
+],
+"rules": [],
+"value": [
+"Ohio 2026",
+10100,
+4250
+]
+}
+},
+"4922": {
+"headline": "AES Ohio (Dayton) has no large data centers operating today but submitted nine hyperscale sites totaling 6,485 MW by 2032 to PJM, including a 1.3 GW site in Adams County.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"load": "PJM:DAY",
+"dc": [
+[
+"Planned data center sites (DAY zone)",
+"9 sites, 6,485 MW by 2032",
+"Sep 2026",
+"AES Ohio to PJM",
+"https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2026/20260929/20260929-item-5j---dayton_aes.pdf"
+],
+[
+"Large data centers operating",
+"None",
+"Sep 2026",
+"same",
+"https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2026/20260929/20260929-item-5j---dayton_aes.pdf"
+],
+[
+"Adams County (Stuart substation) request",
+"100 MW (2028) to 1.3 GW (2032)",
+"Feb 2026",
+"WCPO",
+"https://www.wcpo.com/news/local-news/i-team/adams-county-data-center-could-be-one-of-ohios-biggest-power-guzzlers"
+]
+],
+"policy": [
+"Rate-plan settlement adds a Data Center Tariff recommended by PUCO staff.",
+"Ohio Manufacturers\u2019 Association argues the tariff leaves others exposed to $1.3B+ in transmission costs."
+],
+"neighbors": [
+[
+"Duke Energy Ohio",
+"PJM:DEOK",
+"Cincinnati"
+],
+[
+"AEP Ohio",
+"PJM:AEP",
+"Columbus and south"
+],
+[
+"Ohio Edison",
+"PJM:ATSI",
+"North"
+]
+],
+"ghi": [
+1.8,
+2.7,
+3.8,
+4.9,
+5.8,
+6.3,
+6.2,
+5.5,
+4.6,
+3.2,
+2.0,
+1.6
+],
+"ghi_label": "Dayton",
+"lat": 39.8,
+"wind_cf": 0.25,
+"wind_note": "Western Ohio wind, about 25% (approximate).",
+"notes": [
+"Load shape is PJM\u2019s Dayton (DAY) zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Great Miami buried-valley aquifer (sole-source aquifer) serving Dayton; Ohio River in Adams County.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian (reasonable use); Lake Erie basin withdrawals fall under the Great Lakes Compact."
+},
+"land": {
+"sites": [
+[
+"Adams County (former landfill area, Stuart substation)",
+"Up to 1.3 GW",
+"Ranked third-largest Ohio filing",
+"WCPO",
+"https://www.wcpo.com/news/local-news/i-team/adams-county-data-center-could-be-one-of-ohios-biggest-power-guzzlers"
+]
+],
+"rules": [
+[
+"OMA critique of the AES Ohio data center tariff",
+"https://www.ohiomfg.com/wp-content/uploads/2026/06/AES-Ohio-Data-Center-Tariff-Could-Leave-Customers-Exposed-to-1.3-Billion-in-Grid-Costs.pdf"
+]
+],
+"value": [
+"Ohio 2026",
+10100,
+4250
+]
+}
+},
+"18085": {
+"headline": "South Central Power, Ohio\u2019s largest co-op, sits in AEP\u2019s zone near the Piketon site, where SB Energy plans 10 GW of data centers with new 765 kV lines from 2029; no large data center is announced on the co-op\u2019s own lines.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"load": "PJM:AEP",
+"dc": [
+[
+"Piketon (AEP Ohio, nearby)",
+"10 GW data center plan; power from 2029",
+"Mar 2026",
+"AEP / DOE",
+"https://www.aep.com/news/stories/view/10823/"
+],
+[
+"Large data centers on South Central Power lines",
+"None found",
+"Dec 2026",
+"Grid Atlas review",
+"https://www.energy.gov/articles/fact-sheet-department-energy-ensuring-affordable-energy-access-ohio-while-powering-future"
+]
+],
+"policy": [
+"Supplied through Buckeye Power (Ohio co-op G&T).",
+"AEP Ohio\u2019s data center tariff (effective July 2025; intake required at 25 MW+) governs the surrounding IOU area."
+],
+"neighbors": [
+[
+"AEP Ohio",
+"PJM:AEP",
+"Surrounding and Piketon"
+],
+[
+"Buckeye Power (G&T)",
+"PJM",
+"Co-op supply"
+],
+[
+"AES Ohio",
+"PJM:DAY",
+"West"
+]
+],
+"ghi": [
+1.9,
+2.8,
+3.9,
+5.0,
+5.8,
+6.2,
+6.1,
+5.5,
+4.6,
+3.3,
+2.0,
+1.6
+],
+"ghi_label": "Southern Ohio",
+"lat": 39.5,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape is PJM\u2019s AEP zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Scioto River and Ohio River valleys; Hocking and Scioto buried-valley aquifers.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian (reasonable use); Lake Erie basin withdrawals fall under the Great Lakes Compact."
+},
+"land": {
+"sites": [
+[
+"Former Portsmouth gaseous diffusion plant, Piketon",
+"10 GW plan",
+"765 kV lines planned",
+"DOE",
+"https://www.energy.gov/articles/fact-sheet-department-energy-ensuring-affordable-energy-access-ohio-while-powering-future"
+]
+],
+"rules": [],
+"value": [
+"Ohio 2026",
+10100,
+4250
+]
+}
 }
 }
 }

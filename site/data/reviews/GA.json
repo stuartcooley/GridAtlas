@@ -148,6 +148,683 @@
 ]
 ]
 }
+},
+"9601": {
+"headline": "Jackson EMC, Georgia\u2019s largest co-op, has no large announced data center on its lines; the 120 MW Northern Data project is planned in Jackson County.",
+"nerc": [
+"SERC-Southeast",
+"Normal"
+],
+"load": "SOCO",
+"dc": [
+[
+"Northern Data, Maysville (Jackson County)",
+"120 MW planned, 2027",
+"2026",
+"Cleanview",
+"https://cleanview.co/data-centers/georgia/899/northern-data-maysville"
+],
+[
+"Georgia large-load pipeline (Georgia Power, for context)",
+"~76 GW requested; 12.4 GW signed",
+"Q1 2026",
+"GA PSC Docket 55378 via Kadoa",
+"https://www.kadoa.com/datacenter/power/georgia"
+]
+],
+"policy": [
+"Georgia\u2019s legislature adjourned in 2026 without new data center limits; counties (Newton, Clayton, DeKalb and others) have adopted local moratoriums."
+],
+"neighbors": [
+[
+"Georgia Power",
+"SOCO",
+"Investor-owned utility in the same counties"
+],
+[
+"Oglethorpe Power / Georgia Transmission",
+"SOCO",
+"Co-op generation and transmission"
+],
+[
+"Neighboring EMCs",
+"SOCO",
+"Adjacent co-op territories"
+]
+],
+"ghi": [
+2.8,
+3.6,
+4.7,
+5.8,
+6.2,
+6.3,
+6.1,
+5.6,
+4.9,
+4.0,
+3.0,
+2.5
+],
+"ghi_label": "Atlanta",
+"lat": 33.7,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape is the Southern Company balancing area (SOCO), which includes Georgia\u2019s EMCs."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Upper Oconee and Chattahoochee basins; county water authorities in northeast metro Atlanta.",
+"stress": [
+"Not among WRI\u2019s high-stress states; metro Atlanta has been in drought, and planners asked data centers to cut water use (Jun 2026)",
+"Bloomberg Government",
+"https://news.bgov.com/environment-and-energy/drought-ravaged-georgia-asks-data-centers-to-cut-water-use"
+],
+"rights": "Regulated riparian; Georgia EPD permits large withdrawals."
+},
+"land": {
+"sites": [
+[
+"Maysville (Northern Data)",
+"63 ac, 120 MW",
+"Planned",
+"Cleanview",
+"https://cleanview.co/data-centers/georgia/899/northern-data-maysville"
+]
+],
+"rules": [],
+"value": [
+"Georgia 2026",
+4670,
+5100
+]
+}
+},
+"3916": {
+"headline": "Cobb EMC\u2019s board adopted rules for \u201cextraordinary large-load\u201d requests: no project that weakens member reliability, no cost shifting, and long-term commitments required. No large data center is announced.",
+"nerc": [
+"SERC-Southeast",
+"Normal"
+],
+"load": "SOCO",
+"dc": [
+[
+"Board resolution on data centers",
+"Reliability first; no cost shifting",
+"2026",
+"Cobb EMC",
+"https://www.cobbemc.com/resolution-regarding-extraordinary-large-load-service-requests"
+],
+[
+"Members",
+"~200,700",
+"Feb 2026",
+"Cobb EMC",
+"https://www.cobbemc.com/sites/default/files/documents/board/Board_Meeting_Agenda_Feb_24_2026_.pdf"
+]
+],
+"policy": [
+"Projects must make long-term commitments and provide financial security.",
+"Georgia\u2019s legislature adjourned in 2026 without new data center limits; counties (Newton, Clayton, DeKalb and others) have adopted local moratoriums."
+],
+"neighbors": [
+[
+"Georgia Power",
+"SOCO",
+"Investor-owned utility in the same counties"
+],
+[
+"Oglethorpe Power / Georgia Transmission",
+"SOCO",
+"Co-op generation and transmission"
+],
+[
+"Neighboring EMCs",
+"SOCO",
+"Adjacent co-op territories"
+]
+],
+"ghi": [
+2.8,
+3.6,
+4.7,
+5.8,
+6.2,
+6.3,
+6.1,
+5.6,
+4.9,
+4.0,
+3.0,
+2.5
+],
+"ghi_label": "Atlanta",
+"lat": 33.7,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape is the Southern Company balancing area (SOCO)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Metro Atlanta: Chattahoochee River and Lake Lanier (federal reservoir), under the Metropolitan North Georgia Water Planning District.",
+"stress": [
+"Not among WRI\u2019s high-stress states; metro Atlanta has been in drought, and planners asked data centers to cut water use (Jun 2026)",
+"Bloomberg Government",
+"https://news.bgov.com/environment-and-energy/drought-ravaged-georgia-asks-data-centers-to-cut-water-use"
+],
+"rights": "Regulated riparian; Georgia EPD permits large withdrawals."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"Cobb EMC extraordinary large-load resolution",
+"https://www.cobbemc.com/resolution-regarding-extraordinary-large-load-service-requests"
+]
+],
+"value": [
+"Georgia 2026",
+4670,
+5100
+]
+}
+},
+"16865": {
+"headline": "Sawnee EMC (Forsyth County north of Atlanta) has no large announced data center; the 1,600-acre \u201cForsyth\u201d campus approved in 2026 is in the city of Forsyth, Monroe County, not Sawnee\u2019s territory.",
+"nerc": [
+"SERC-Southeast",
+"Normal"
+],
+"load": "SOCO",
+"dc": [
+[
+"Large data centers announced on Sawnee lines",
+"None found",
+"Dec 2026",
+"Grid Atlas review",
+"https://www.idcnova.com/html/1/59/153/5116.html"
+],
+[
+"Georgia large-load pipeline (Georgia Power)",
+"~76 GW requested",
+"Q1 2026",
+"Kadoa (GA PSC)",
+"https://www.kadoa.com/datacenter/power/georgia"
+]
+],
+"policy": [
+"Georgia\u2019s legislature adjourned in 2026 without new data center limits; counties (Newton, Clayton, DeKalb and others) have adopted local moratoriums."
+],
+"neighbors": [
+[
+"Georgia Power",
+"SOCO",
+"Investor-owned utility in the same counties"
+],
+[
+"Oglethorpe Power / Georgia Transmission",
+"SOCO",
+"Co-op generation and transmission"
+],
+[
+"Neighboring EMCs",
+"SOCO",
+"Adjacent co-op territories"
+]
+],
+"ghi": [
+2.8,
+3.6,
+4.7,
+5.8,
+6.2,
+6.3,
+6.1,
+5.6,
+4.9,
+4.0,
+3.0,
+2.5
+],
+"ghi_label": "Atlanta",
+"lat": 33.7,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape is the Southern Company balancing area (SOCO)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Lake Lanier and Chattahoochee (Forsyth County Water and Sewer).",
+"stress": [
+"Not among WRI\u2019s high-stress states; metro Atlanta has been in drought, and planners asked data centers to cut water use (Jun 2026)",
+"Bloomberg Government",
+"https://news.bgov.com/environment-and-energy/drought-ravaged-georgia-asks-data-centers-to-cut-water-use"
+],
+"rights": "Regulated riparian; Georgia EPD permits large withdrawals."
+},
+"land": {
+"sites": [],
+"rules": [],
+"value": [
+"Georgia 2026",
+4670,
+5100
+]
+}
+},
+"7090": {
+"headline": "GreyStone Power (west metro Atlanta) has become a data center utility: an 85 MW site energized in 2024, 180 MW in early 2026 and a 225 MW site in procurement.",
+"nerc": [
+"SERC-Southeast",
+"Normal"
+],
+"load": "SOCO",
+"dc": [
+[
+"Data center connections",
+"85 MW (2024), 180 MW (Q1 2026), 225 MW in procurement",
+"2026",
+"CoBank",
+"https://www.cobank.com/knowledge-exchange/setting-strategy-for-powering-data-centers-while-safeguarding-co-op-members"
+],
+[
+"Earlier data center load",
+"One 32 MW Digital Realty site",
+"Before 2024",
+"CoBank",
+"https://www.cobank.com/knowledge-exchange/setting-strategy-for-powering-data-centers-while-safeguarding-co-op-members"
+],
+[
+"Members",
+"~134,000",
+"2026",
+"CoBank",
+"https://www.cobank.com/knowledge-exchange/setting-strategy-for-powering-data-centers-while-safeguarding-co-op-members"
+]
+],
+"policy": [
+"Douglas County fiber routes drew data centers to GreyStone territory.",
+"Georgia\u2019s legislature adjourned in 2026 without new data center limits; counties (Newton, Clayton, DeKalb and others) have adopted local moratoriums."
+],
+"neighbors": [
+[
+"Georgia Power",
+"SOCO",
+"Investor-owned utility in the same counties"
+],
+[
+"Oglethorpe Power / Georgia Transmission",
+"SOCO",
+"Co-op generation and transmission"
+],
+[
+"Neighboring EMCs",
+"SOCO",
+"Adjacent co-op territories"
+]
+],
+"ghi": [
+2.8,
+3.6,
+4.7,
+5.8,
+6.2,
+6.3,
+6.1,
+5.6,
+4.9,
+4.0,
+3.0,
+2.5
+],
+"ghi_label": "Atlanta",
+"lat": 33.7,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape is the Southern Company balancing area (SOCO)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Douglasville-Douglas County Water and Sewer Authority (Dog River reservoir, Chattahoochee).",
+"stress": [
+"Not among WRI\u2019s high-stress states; metro Atlanta has been in drought, and planners asked data centers to cut water use (Jun 2026)",
+"Bloomberg Government",
+"https://news.bgov.com/environment-and-energy/drought-ravaged-georgia-asks-data-centers-to-cut-water-use"
+],
+"rights": "Regulated riparian; Georgia EPD permits large withdrawals."
+},
+"land": {
+"sites": [
+[
+"Douglas County cluster",
+"85\u2013225 MW sites",
+"Fiber-rich corridor",
+"CoBank",
+"https://www.cobank.com/knowledge-exchange/setting-strategy-for-powering-data-centers-while-safeguarding-co-op-members"
+]
+],
+"rules": [],
+"value": [
+"Georgia 2026",
+4670,
+5100
+]
+}
+},
+"20065": {
+"headline": "Walton EMC powers Meta\u2019s Stanton Springs campus with dedicated solar, including 560 MW contracted through Silicon Ranch; more data center campuses are proposed around Social Circle.",
+"nerc": [
+"SERC-Southeast",
+"Normal"
+],
+"load": "SOCO",
+"dc": [
+[
+"Meta Stanton Springs (Newton County)",
+"Operating; at least 319 MW",
+"2026",
+"Global Energy Monitor",
+"https://www.gem.wiki/Stanton_Springs_Data_Center"
+],
+[
+"Solar contracted for Meta",
+"560 MWac (Silicon Ranch)",
+"2023\u201326",
+"Walton EMC",
+"https://www.waltonemc.com/?p=3117"
+],
+[
+"Sailfish Investors, Walton County",
+"150 MW announced",
+"May 2026",
+"More Than Just Parks tracker",
+"https://morethanjustparks.com/data-center-tracker/walton-county-data-center-ga--73641392-c001-4466-ad79-280d6920c33f"
+]
+],
+"policy": [
+"Walton EMC supplies Meta with 100% renewable energy under its power agreement.",
+"Newton County adopted an emergency moratorium on new data center applications (Feb 2026)."
+],
+"neighbors": [
+[
+"Georgia Power",
+"SOCO",
+"Investor-owned utility in the same counties"
+],
+[
+"Oglethorpe Power / Georgia Transmission",
+"SOCO",
+"Co-op generation and transmission"
+],
+[
+"Neighboring EMCs",
+"SOCO",
+"Adjacent co-op territories"
+]
+],
+"ghi": [
+2.8,
+3.6,
+4.7,
+5.8,
+6.2,
+6.3,
+6.1,
+5.6,
+4.9,
+4.0,
+3.0,
+2.5
+],
+"ghi_label": "Atlanta",
+"lat": 33.7,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape is the Southern Company balancing area (SOCO)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Newton County Water and Sewerage Authority (Lake Varner, Cornish Creek); Walton County reservoirs.",
+"stress": [
+"Not among WRI\u2019s high-stress states; metro Atlanta has been in drought, and planners asked data centers to cut water use (Jun 2026)",
+"Bloomberg Government",
+"https://news.bgov.com/environment-and-energy/drought-ravaged-georgia-asks-data-centers-to-cut-water-use"
+],
+"rights": "Regulated riparian; Georgia EPD permits large withdrawals.",
+"notes": [
+"Residents near the Meta site reported wells running dry after construction, per a New York Times investigation cited by Inside Climate News."
+]
+},
+"land": {
+"sites": [
+[
+"Stanton Springs (Meta)",
+"970,000+ sq ft campus",
+"Operating",
+"Data Center Frontier",
+"https://www.datacenterfrontier.com/cloud/article/11430307/facebook-will-build-750-million-data-center-campus-near-atlanta"
+],
+[
+"Project Axis, Social Circle",
+"~221 ac entitled",
+"No end user named",
+"Baxtel",
+"https://baxtel.com/data-center/meta-newton-campus-atlanta"
+]
+],
+"rules": [
+[
+"Newton County emergency data center moratorium",
+"https://citizenportal.ai/articles/7483602/Georgia/Newton-County/Newton-County-enacts-emergency-moratorium-on-data-center-applications"
+]
+],
+"value": [
+"Georgia 2026",
+4670,
+5100
+]
+}
+},
+"17832": {
+"headline": "Snapping Shoals EMC (Henry, Newton, Rockdale) sits in the I-20/I-75 data center corridor, but no large data center is publicly tied to its lines; Newton County has paused new applications.",
+"nerc": [
+"SERC-Southeast",
+"Normal"
+],
+"load": "SOCO",
+"dc": [
+[
+"Large data centers tied to Snapping Shoals",
+"None confirmed",
+"Dec 2026",
+"Grid Atlas review",
+"https://www.datacenterdynamics.com/en/tags/henry-county/"
+],
+[
+"Henry County proposals (utility not stated)",
+"4M sq ft campus proposed",
+"Feb 2026",
+"DCD",
+"https://www.datacenterdynamics.com/en/tags/henry-county/"
+]
+],
+"policy": [
+"Newton County emergency moratorium on data center applications (Feb 2026).",
+"Georgia\u2019s legislature adjourned in 2026 without new data center limits; counties (Newton, Clayton, DeKalb and others) have adopted local moratoriums."
+],
+"neighbors": [
+[
+"Georgia Power",
+"SOCO",
+"Investor-owned utility in the same counties"
+],
+[
+"Oglethorpe Power / Georgia Transmission",
+"SOCO",
+"Co-op generation and transmission"
+],
+[
+"Neighboring EMCs",
+"SOCO",
+"Adjacent co-op territories"
+]
+],
+"ghi": [
+2.8,
+3.6,
+4.7,
+5.8,
+6.2,
+6.3,
+6.1,
+5.6,
+4.9,
+4.0,
+3.0,
+2.5
+],
+"ghi_label": "Atlanta",
+"lat": 33.7,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape is the Southern Company balancing area (SOCO)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Metro Atlanta: Chattahoochee River and Lake Lanier (federal reservoir), under the Metropolitan North Georgia Water Planning District.",
+"stress": [
+"Not among WRI\u2019s high-stress states; metro Atlanta has been in drought, and planners asked data centers to cut water use (Jun 2026)",
+"Bloomberg Government",
+"https://news.bgov.com/environment-and-energy/drought-ravaged-georgia-asks-data-centers-to-cut-water-use"
+],
+"rights": "Regulated riparian; Georgia EPD permits large withdrawals."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"Newton County moratorium",
+"https://citizenportal.ai/articles/7483602/Georgia/Newton-County/Newton-County-enacts-emergency-moratorium-on-data-center-applications"
+]
+],
+"value": [
+"Georgia 2026",
+4670,
+5100
+]
+}
+},
+"13716": {
+"headline": "North Georgia EMC buys TVA power and serves the Dalton area, where Core Scientific runs about 195 MW of crypto and AI data centers and is building a fourth.",
+"nerc": [
+"SERC-Central",
+"High"
+],
+"load": "TVA",
+"dc": [
+[
+"Core Scientific, Dalton",
+"~192\u2013195 MW across sites; Dalton 4 under construction",
+"2026",
+"DCD / NewsChannel 9",
+"https://datacenterdynamics.com/en/news/core-scientific-plans-new-ai-data-centers-in-dalton-georgia"
+],
+[
+"TVA data center rate class",
+"Dedicated class with capacity-commitment charges",
+"2026",
+"Broadband Breakfast",
+"https://broadbandbreakfast.com/data-centers-could-fuel-a-new-gold-rush-in-tennessee.md"
+]
+],
+"policy": [
+"Gordon and Walker counties and the city of Calhoun have adopted data center moratoriums or pauses.",
+"Power supply is set by TVA, not the Georgia PSC."
+],
+"neighbors": [
+[
+"TVA local power companies (Dalton Utilities)",
+"TVA",
+"Northwest Georgia"
+],
+[
+"Georgia Power",
+"SOCO",
+"South"
+],
+[
+"EPB Chattanooga",
+"TVA",
+"North"
+]
+],
+"ghi": [
+2.5,
+3.3,
+4.4,
+5.4,
+5.9,
+6.2,
+6.0,
+5.6,
+4.8,
+3.9,
+2.7,
+2.3
+],
+"ghi_label": "Dalton",
+"lat": 34.8,
+"wind_cf": 0,
+"wind_note": "Little usable wind.",
+"notes": [
+"Load shape is the TVA balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Conasauga and Coosawattee rivers (Dalton Utilities).",
+"notes": [],
+"stress": [
+"Not among WRI\u2019s high-stress states; metro Atlanta has been in drought, and planners asked data centers to cut water use (Jun 2026)",
+"Bloomberg Government",
+"https://news.bgov.com/environment-and-energy/drought-ravaged-georgia-asks-data-centers-to-cut-water-use"
+],
+"rights": "Regulated riparian; Georgia EPD permits large withdrawals."
+},
+"land": {
+"sites": [
+[
+"Core Scientific, Old Tilton Road",
+"150+ ac rezoned to heavy manufacturing",
+"Dalton 4",
+"NewsChannel 9",
+"https://newschannel9.com/news/local/ai-data-center-to-occupy-10-acres-in-dalton-residents-worry-about-noise-and-disruption?photo=2"
+]
+],
+"rules": [
+[
+"Regional moratoriums (Gordon, Walker, Calhoun)",
+"https://www.timesfreepress.com/news/2026/aug/23/where-are-data-centers-in-chattanooga-region/"
+]
+],
+"value": [
+"Georgia 2026",
+4670,
+5100
+]
+}
 }
 }
 }
