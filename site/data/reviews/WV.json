@@ -142,6 +142,232 @@
 ]
 ]
 }
+},
+"15263": {
+"headline": "Potomac Edison (West Virginia) and its sister utility won approval in Nov 2026 for the $2.5B, 1.2 GW Fort Martin (Maidsville) gas plant; FirstEnergy\u2019s West Virginia data center pipeline is ~6 GW.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"load": "PJM:AP",
+"dc": [
+[
+"FirstEnergy WV data center pipeline",
+"~6 GW (from 4.3 GW last quarter)",
+"Oct 2026",
+"Baxtel",
+"https://baxtel.com/news/firstenergy-data-center-pipeline-reaches-26gw-with-west-virginia-at-6gw"
+],
+[
+"Maidsville Energy Center",
+"1.2 GW gas + 70 MW solar approved",
+"Nov 2026",
+"Utility Dive",
+"https://utilitydive.com/news/firstenergy-utilities-get-approval-for-25b-gas-plant-in-west-virginia/875646/"
+],
+[
+"Customer surcharge",
+"$1.18/mo initially; up to $25/mo by 2033 if data centers don\u2019t come",
+"Nov 2026",
+"States Newsroom",
+"https://www.newsfromthestates.com/node/439353"
+],
+[
+"Customers",
+"~155,000 WV customers (plus ~285,000 in Maryland)",
+"2026",
+"Power Technology via Yahoo",
+"https://www.yahoo.com/news/articles/mon-power-potomac-edison-plan-092934869.html"
+]
+],
+"policy": [
+"West Virginia HB 2014 (2025) lets high-impact data centers run their own microgrids in certified districts, outside regulated utility service.",
+"Advocates urged large-load tariffs so data centers, not other customers, pay for the plant."
+],
+"neighbors": [
+[
+"Appalachian Power (AEP)",
+"PJM:AEP",
+"Southern WV"
+],
+[
+"Dominion Virginia",
+"PJM:DOM",
+"East"
+],
+[
+"Duquesne / West Penn",
+"PJM",
+"North"
+]
+],
+"ghi": [
+1.9,
+2.7,
+3.8,
+4.8,
+5.5,
+5.9,
+5.8,
+5.2,
+4.4,
+3.3,
+2.1,
+1.7
+],
+"ghi_label": "Morgantown / Eastern Panhandle",
+"lat": 39.5,
+"wind_cf": 0.3,
+"wind_note": "Allegheny ridge wind, about 30% (approximate).",
+"notes": [
+"Load shape is PJM\u2019s Allegheny Power (AP) zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Monongahela and Potomac river basins; mine-pool water is sometimes proposed for cooling.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; DEP registers large-quantity users."
+},
+"land": {
+"sites": [
+[
+"Fort Martin site, Maidsville",
+"35 ac plant site",
+"Approved Nov 2026",
+"Power Technology",
+"https://www.power-technology.com/newsletters/mon-power-potomac-edison-gas-power-plant"
+]
+],
+"rules": [
+[
+"WV Certified Microgrid Development Program",
+"https://westvirginia.gov/datacenters/certified-microgrid-development-program/"
+]
+],
+"value": [
+"West Virginia 2026",
+4400,
+2400
+]
+}
+},
+"12796": {
+"headline": "Mon Power and its sister utility won approval in Nov 2026 for the $2.5B, 1.2 GW Fort Martin (Maidsville) gas plant; FirstEnergy\u2019s West Virginia data center pipeline is ~6 GW.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"load": "PJM:AP",
+"dc": [
+[
+"FirstEnergy WV data center pipeline",
+"~6 GW (from 4.3 GW last quarter)",
+"Oct 2026",
+"Baxtel",
+"https://baxtel.com/news/firstenergy-data-center-pipeline-reaches-26gw-with-west-virginia-at-6gw"
+],
+[
+"Maidsville Energy Center",
+"1.2 GW gas + 70 MW solar approved",
+"Nov 2026",
+"Utility Dive",
+"https://utilitydive.com/news/firstenergy-utilities-get-approval-for-25b-gas-plant-in-west-virginia/875646/"
+],
+[
+"Customer surcharge",
+"$1.18/mo initially; up to $25/mo by 2033 if data centers don\u2019t come",
+"Nov 2026",
+"States Newsroom",
+"https://www.newsfromthestates.com/node/439353"
+],
+[
+"Customers",
+"~395,000 customers",
+"2026",
+"Power Technology via Yahoo",
+"https://www.yahoo.com/news/articles/mon-power-potomac-edison-plan-092934869.html"
+]
+],
+"policy": [
+"West Virginia HB 2014 (2025) lets high-impact data centers run their own microgrids in certified districts, outside regulated utility service.",
+"Advocates urged large-load tariffs so data centers, not other customers, pay for the plant."
+],
+"neighbors": [
+[
+"Appalachian Power (AEP)",
+"PJM:AEP",
+"Southern WV"
+],
+[
+"Dominion Virginia",
+"PJM:DOM",
+"East"
+],
+[
+"Duquesne / West Penn",
+"PJM",
+"North"
+]
+],
+"ghi": [
+1.9,
+2.7,
+3.8,
+4.8,
+5.5,
+5.9,
+5.8,
+5.2,
+4.4,
+3.3,
+2.1,
+1.7
+],
+"ghi_label": "Morgantown / Eastern Panhandle",
+"lat": 39.5,
+"wind_cf": 0.3,
+"wind_note": "Allegheny ridge wind, about 30% (approximate).",
+"notes": [
+"Load shape is PJM\u2019s Allegheny Power (AP) zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Monongahela and Potomac river basins; mine-pool water is sometimes proposed for cooling.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; DEP registers large-quantity users."
+},
+"land": {
+"sites": [
+[
+"Fort Martin site, Maidsville",
+"35 ac plant site",
+"Approved Nov 2026",
+"Power Technology",
+"https://www.power-technology.com/newsletters/mon-power-potomac-edison-gas-power-plant"
+]
+],
+"rules": [
+[
+"WV Certified Microgrid Development Program",
+"https://westvirginia.gov/datacenters/certified-microgrid-development-program/"
+]
+],
+"value": [
+"West Virginia 2026",
+4400,
+2400
+]
+}
 }
 }
 }

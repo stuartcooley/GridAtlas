@@ -130,6 +130,462 @@
 ],
 "flood": "Delta lowlands; check parcels in the Mississippi floodplain."
 }
+},
+"55936": {
+"headline": "Entergy\u2019s legacy Gulf States Louisiana territory (Baton Rouge to Lake Charles) hosts Hut 8\u2019s $10B River Bend AI campus, starting at 330 MW in 2027; Entergy has 2,600 MW+ under study in the Baton Rouge\u2013New Orleans corridor.",
+"nerc": [
+"MISO",
+"High"
+],
+"load": "MISO:8910",
+"dc": [
+[
+"Hut 8 River Bend (West Feliciana Parish)",
+"330 MW utility capacity for 245 MW IT; operations Q2 2027",
+"2026",
+"T&D World",
+"https://www.tdworld.com/smart-utility/news/55339947/hut-8-selects-entergy-southeast-louisiana-for-10-billion-artificial-intelligence-data-center"
+],
+[
+"Load under study, Baton Rouge\u2013New Orleans corridor",
+"2,600 MW+",
+"2026",
+"The Center Square via AOL",
+"https://www.aol.com/articles/entergy-seeks-more-big-projects-193000235.html"
+],
+[
+"Entergy data center pipeline (all states)",
+"7\u201312 GW; ~3.5 GW signed",
+"Feb 2026",
+"Entergy Q4 call",
+"https://finance.yahoo.com/news/entergy-q4-earnings-call-highlights-221930684.html"
+]
+],
+"policy": [
+"Entergy contracts include minimum bills, termination fees and collateral (\u201cFair Share Plus\u201d).",
+"Louisiana Executive Order 26-058 sets ratepayer and community protection criteria for data center tax incentives."
+],
+"neighbors": [
+[
+"Entergy Louisiana",
+"MISO:8910",
+"Same Entergy system"
+],
+[
+"Cleco",
+"MISO:8910",
+"Central Louisiana"
+],
+[
+"SWEPCO",
+"SPP",
+"Northwest Louisiana"
+]
+],
+"ghi": [
+3.0,
+3.7,
+4.6,
+5.4,
+5.9,
+6.1,
+5.9,
+5.6,
+5.1,
+4.5,
+3.4,
+2.8
+],
+"ghi_label": "Baton Rouge",
+"lat": 30.5,
+"wind_cf": 0.28,
+"wind_note": "Gulf Coast wind, about 28% (approximate).",
+"notes": [
+"Load shape is MISO Local Resource Zone 9 (Louisiana/Southeast Texas). EIA still lists this legacy Entergy Gulf States entity; it is now part of Entergy Louisiana."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Abundant surface water (Mississippi, Atchafalaya, Red rivers); Southern Hills aquifer in Baton Rouge is under saltwater-intrusion limits.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian under Louisiana civil law; groundwater use is overseen by the state."
+},
+"land": {
+"sites": [
+[
+"River Bend campus (Hut 8)",
+"Phase I up to $10B",
+"Construction underway",
+"Entergy",
+"https://www.entergy.com/news/hut-8-selects-entergy-southeast-louisiana-for-10-billion-artificial-intelligence-data-center"
+]
+],
+"rules": [
+[
+"Governor\u2019s EO 26-058 framework",
+"https://doa.louisiana.gov/media/mpxjbua3/jml-26-058-data-center-framework-investments.docx"
+]
+],
+"value": [
+"Louisiana 2026",
+3660,
+3600
+]
+}
+},
+"3265": {
+"headline": "Cleco will build a 756 MW gas plant tied to Applied Digital\u2019s $3.6B Delta Forge campus in Rapides Parish, which needs about 430 MW by 2028, the largest load in Cleco\u2019s history.",
+"nerc": [
+"MISO",
+"High"
+],
+"load": "MISO:8910",
+"dc": [
+[
+"Applied Digital Delta Forge 1 (Boyce)",
+"~430 MW by 2028; 300 MW IT on ~300 ac",
+"May 2026",
+"BIC Magazine",
+"https://www.bicmagazine.com/industry/powergen/cleco-advances-756-mw-power-plant-louisiana/"
+],
+[
+"New generation",
+"756 MW gas plant + 370 MW Tenaska capacity (10 yr)",
+"Jul 2026",
+"Business Report",
+"https://www.businessreport.com/?p=275089"
+]
+],
+"policy": [
+"Cleco says the data center pays the full cost of power and infrastructure; Cleco signed the Ratepayer Protection Pledge.",
+"Louisiana Executive Order 26-058 sets ratepayer and community protection criteria for data center tax incentives."
+],
+"neighbors": [
+[
+"Entergy Louisiana",
+"MISO:8910",
+"Same Entergy system"
+],
+[
+"Cleco",
+"MISO:8910",
+"Central Louisiana"
+],
+[
+"SWEPCO",
+"SPP",
+"Northwest Louisiana"
+]
+],
+"ghi": [
+3.0,
+3.7,
+4.6,
+5.4,
+5.9,
+6.2,
+6.0,
+5.7,
+5.1,
+4.4,
+3.3,
+2.8
+],
+"ghi_label": "Alexandria",
+"lat": 31.3,
+"wind_cf": 0,
+"wind_note": "Little usable wind.",
+"notes": [
+"Load shape is MISO Local Resource Zone 9."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Red River alluvial aquifer and Red River.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian under Louisiana civil law; groundwater use is overseen by the state."
+},
+"land": {
+"sites": [
+[
+"Delta Forge 1, Boyce (Rapides Parish)",
+"~300 ac",
+"Announced May 2026",
+"Cleco",
+"https://www.cleco.com/datacenters"
+]
+],
+"rules": [],
+"value": [
+"Louisiana 2026",
+3660,
+3600
+]
+}
+},
+"13478": {
+"headline": "Entergy New Orleans has no announced large data center; Meta\u2019s Richland Parish campus elsewhere in Louisiana will draw about four times New Orleans\u2019 power demand.",
+"nerc": [
+"MISO",
+"High"
+],
+"load": "MISO:8910",
+"dc": [
+[
+"Large data centers in New Orleans",
+"None announced",
+"Dec 2026",
+"Grid Atlas review",
+"https://www.entergy.com/news/5b-in-customer-savings-delivered-by-data-center-agreements-issues-fair-share-plus-pledge"
+],
+[
+"Meta Hyperion vs New Orleans demand",
+"~4\u00d7 New Orleans",
+"Nov 2026",
+"IEEFA",
+"https://ieefa.org/articles/entergys-data-center-driven-natural-gas-buildout-will-cost-louisiana-residents"
+]
+],
+"policy": [
+"New Orleans City Council (not the LPSC) regulates Entergy New Orleans.",
+"Louisiana Executive Order 26-058 sets ratepayer and community protection criteria for data center tax incentives."
+],
+"neighbors": [
+[
+"Entergy Louisiana",
+"MISO:8910",
+"Same Entergy system"
+],
+[
+"Cleco",
+"MISO:8910",
+"Central Louisiana"
+],
+[
+"SWEPCO",
+"SPP",
+"Northwest Louisiana"
+]
+],
+"ghi": [
+3.0,
+3.7,
+4.6,
+5.4,
+5.9,
+6.0,
+5.8,
+5.6,
+5.1,
+4.6,
+3.4,
+2.8
+],
+"ghi_label": "New Orleans",
+"lat": 30.0,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape is MISO Local Resource Zone 9."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Mississippi River (Sewerage & Water Board).",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian under Louisiana civil law; groundwater use is overseen by the state."
+},
+"land": {
+"sites": [],
+"rules": [],
+"value": [
+"Louisiana 2026",
+3660,
+3600
+]
+}
+},
+"5202": {
+"headline": "Dixie Electric Membership Corp (DEMCO) (Baton Rouge suburbs (Livingston, Ascension)) has no announced large data center; most Louisiana data centers are served by investor-owned utilities.",
+"nerc": [
+"MISO",
+"High"
+],
+"load": "MISO:8910",
+"dc": [
+[
+"Large data centers announced",
+"None found",
+"Dec 2026",
+"Grid Atlas review",
+"https://demco.org/sites/default/files/along-these-lines/2025/MarApr%202026.pdf"
+],
+[
+"Statewide context",
+"Most operating Louisiana data centers served by IOUs",
+"2026",
+"Louisiana Country (co-op magazine)",
+"https://demco.org/sites/default/files/along-these-lines/2025/MarApr%202026.pdf"
+]
+],
+"policy": [
+"Louisiana Executive Order 26-058 sets ratepayer and community protection criteria for data center tax incentives."
+],
+"neighbors": [
+[
+"Entergy Louisiana",
+"MISO:8910",
+"Same Entergy system"
+],
+[
+"Cleco",
+"MISO:8910",
+"Central Louisiana"
+],
+[
+"SWEPCO",
+"SPP",
+"Northwest Louisiana"
+]
+],
+"ghi": [
+3.0,
+3.7,
+4.6,
+5.4,
+5.9,
+6.1,
+5.9,
+5.6,
+5.1,
+4.5,
+3.4,
+2.8
+],
+"ghi_label": "Baton Rouge suburbs",
+"lat": 30.4,
+"wind_cf": 0,
+"wind_note": "Little usable wind.",
+"notes": [
+"Load shape is MISO Local Resource Zone 9."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Abundant surface water (Mississippi, Atchafalaya, Red rivers); Southern Hills aquifer in Baton Rouge is under saltwater-intrusion limits.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian under Louisiana civil law; groundwater use is overseen by the state."
+},
+"land": {
+"sites": [],
+"rules": [],
+"value": [
+"Louisiana 2026",
+3660,
+3600
+]
+}
+},
+"17684": {
+"headline": "SLEMCO (Lafayette / Acadiana) has no announced large data center; most Louisiana data centers are served by investor-owned utilities.",
+"nerc": [
+"MISO",
+"High"
+],
+"load": "MISO:8910",
+"dc": [
+[
+"Large data centers announced",
+"None found",
+"Dec 2026",
+"Grid Atlas review",
+"https://demco.org/sites/default/files/along-these-lines/2025/MarApr%202026.pdf"
+],
+[
+"Statewide context",
+"Most operating Louisiana data centers served by IOUs",
+"2026",
+"Louisiana Country (co-op magazine)",
+"https://demco.org/sites/default/files/along-these-lines/2025/MarApr%202026.pdf"
+]
+],
+"policy": [
+"Louisiana Executive Order 26-058 sets ratepayer and community protection criteria for data center tax incentives."
+],
+"neighbors": [
+[
+"Entergy Louisiana",
+"MISO:8910",
+"Same Entergy system"
+],
+[
+"Cleco",
+"MISO:8910",
+"Central Louisiana"
+],
+[
+"SWEPCO",
+"SPP",
+"Northwest Louisiana"
+]
+],
+"ghi": [
+3.0,
+3.7,
+4.6,
+5.4,
+5.9,
+6.1,
+5.9,
+5.6,
+5.1,
+4.5,
+3.4,
+2.8
+],
+"ghi_label": "Lafayette / Acadiana",
+"lat": 30.2,
+"wind_cf": 0,
+"wind_note": "Little usable wind.",
+"notes": [
+"Load shape is MISO Local Resource Zone 9."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Abundant surface water (Mississippi, Atchafalaya, Red rivers); Southern Hills aquifer in Baton Rouge is under saltwater-intrusion limits.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian under Louisiana civil law; groundwater use is overseen by the state."
+},
+"land": {
+"sites": [],
+"rules": [],
+"value": [
+"Louisiana 2026",
+3660,
+3600
+]
+}
 }
 }
 }

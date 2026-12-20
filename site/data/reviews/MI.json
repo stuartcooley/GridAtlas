@@ -133,6 +133,183 @@
 ]
 ]
 }
+},
+"4254": {
+"headline": "Consumers Energy has a ~9 GW qualified large-load pipeline and Michigan\u2019s first data center tariff (100 MW+); its largest customer today draws only 28 MW.",
+"nerc": [
+"MISO",
+"High"
+],
+"load": "MISO:0027",
+"dc": [
+[
+"Large-load pipeline",
+"~9 GW; 1\u20132 GW in final stages",
+"2026",
+"Utility Dive",
+"https://www.utilitydive.com/news/consumers-energy-plans-over-17b-in-capital-spending-in-next-five-years/811596/"
+],
+[
+"Hyperscaler agreement",
+"1 GW data center from 2030",
+"Jul 2025",
+"Utility Dive",
+"https://www.utilitydive.com/news/consumers-energy-campbell-large-load-earnings/805778/"
+],
+[
+"Largest existing customer (for scale)",
+"28 MW",
+"2025",
+"same",
+"https://www.utilitydive.com/news/consumers-energy-campbell-large-load-earnings/805778/"
+]
+],
+"policy": [
+"Michigan PSC: data center tariff for loads 100 MW+ (Consumers, Nov 2025) with long contracts and collateral; Michigan law bars cost shifts to other customers.",
+"Microsoft data center near Grand Rapids drew local pushback."
+],
+"neighbors": [
+[
+"DTE Electric",
+"MISO:0027",
+"Southeast Michigan"
+],
+[
+"Indiana Michigan Power",
+"PJM:AEP",
+"Southwest"
+],
+[
+"Michigan co-ops (Wolverine)",
+"MISO",
+"Rural"
+]
+],
+"ghi": [
+1.5,
+2.4,
+3.6,
+4.8,
+5.7,
+6.2,
+6.1,
+5.3,
+4.1,
+2.7,
+1.5,
+1.2
+],
+"ghi_label": "Lansing / Grand Rapids",
+"lat": 42.8,
+"wind_cf": 0.3,
+"wind_note": "Michigan wind, about 30% (approximate).",
+"notes": [
+"Load shape is MISO Local Resource Zone 7 (Michigan) in the combined Zone 2/7 series."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Great Lakes and inland lakes; Great Lakes Compact; EGLE regulates large withdrawals.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; EGLE reviews large withdrawals; Great Lakes Compact."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"MPSC Consumers data center tariff",
+"https://www.michigan.gov/mpsc/commission/news-releases/2025/11/06/mpsc-approves-terms-of-service-between-consumers-energy-and-data-centers"
+]
+],
+"value": [
+"Michigan 2026",
+6600,
+3200
+]
+}
+},
+"38084": {
+"headline": "Great Lakes Energy (northern Lower Michigan co-op) has no announced large data center; Michigan\u2019s hyperscale deals are with DTE and Consumers.",
+"nerc": [
+"MISO",
+"High"
+],
+"load": "MISO:0027",
+"dc": [
+[
+"Large data centers announced",
+"None found",
+"Dec 2026",
+"Grid Atlas review",
+"https://www.michigan.gov/data-centers"
+]
+],
+"policy": [
+"Michigan PSC: data center tariff for loads 100 MW+ (Consumers, Nov 2025) with long contracts and collateral; Michigan law bars cost shifts to other customers.",
+"Several Michigan townships have adopted data center moratoriums."
+],
+"neighbors": [
+[
+"Consumers Energy",
+"MISO:0027",
+"Surrounding"
+],
+[
+"Wolverine Power (G&T)",
+"MISO",
+"Wholesale supplier"
+],
+[
+"Cherryland / Presque Isle co-ops",
+"MISO",
+"Adjacent"
+]
+],
+"ghi": [
+1.3,
+2.2,
+3.5,
+4.8,
+5.8,
+6.3,
+6.2,
+5.3,
+3.9,
+2.5,
+1.3,
+1.0
+],
+"ghi_label": "Northern Lower Michigan",
+"lat": 44.5,
+"wind_cf": 0.3,
+"wind_note": "Lake-effect wind, about 30% (approximate).",
+"notes": [
+"Load shape is MISO Zone 2/7 series."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Glacial aquifers and Great Lakes.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; EGLE reviews large withdrawals; Great Lakes Compact."
+},
+"land": {
+"sites": [],
+"rules": [],
+"value": [
+"Michigan 2026",
+6600,
+3200
+]
+}
 }
 }
 }

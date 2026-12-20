@@ -137,6 +137,99 @@
 ]
 ]
 }
+},
+"12686": {
+"headline": "Mississippi Power supplies about 500 MW to Compass Datacenters\u2019 $10B eight-building campus in Meridian and kept a coal unit running to do it.",
+"nerc": [
+"SERC-Southeast",
+"Normal"
+],
+"load": "SOCO",
+"dc": [
+[
+"Compass Datacenters, Meridian",
+"~500 MW; 8 buildings over 8 years",
+"Jan 2025",
+"Governor Reeves",
+"https://governorreeves.ms.gov/?p=1464"
+],
+[
+"Special contract",
+"Extends a coal unit\u2019s life to serve the campus",
+"Feb 2025",
+"Mississippi Today",
+"https://mississippitoday.org/2025/02/14/state-ms-power-extend-life-of-coal-unit-to-energize-data-centers/"
+]
+],
+"policy": [
+"SB 2001 (2024) allows confidential data center contracts and limits PSC review; critics say it hides costs."
+],
+"neighbors": [
+[
+"Entergy Mississippi",
+"MISO",
+"Central/West Mississippi"
+],
+[
+"Alabama Power",
+"SOCO",
+"East"
+],
+[
+"TVA",
+"TVA",
+"North"
+]
+],
+"ghi": [
+2.9,
+3.7,
+4.7,
+5.6,
+6.0,
+6.3,
+6.1,
+5.8,
+5.1,
+4.3,
+3.2,
+2.7
+],
+"ghi_label": "Meridian / Gulfport",
+"lat": 31.5,
+"wind_cf": 0,
+"wind_note": "Little usable wind.",
+"notes": [
+"Load shape is the Southern Company balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Meridian: Okatibbee Lake and wells; Gulf Coast aquifers on the coast.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Permit system run by MDEQ for surface water and groundwater."
+},
+"land": {
+"sites": [
+[
+"Compass, Lauderdale County",
+"8-building campus",
+"Under construction",
+"MS PSC",
+"https://www.psc.ms.gov/sites/default/files/2025-02/PressReleaseFeb2025.pdf"
+]
+],
+"rules": [],
+"value": [
+"Mississippi 2026",
+4060,
+3310
+]
+}
 }
 }
 }

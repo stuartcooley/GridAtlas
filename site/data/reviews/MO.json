@@ -140,6 +140,203 @@
 ]
 ]
 }
+},
+"12698": {
+"headline": "Evergy Missouri West serves suburban Kansas City and St. Joseph; Google\u2019s data centers in the Kansas City area take service under Evergy\u2019s large-load tariff, and Evergy expects 7\u20138% annual retail sales growth.",
+"nerc": [
+"SPP",
+"Not rated high"
+],
+"load": "SWPP:KCPL",
+"dc": [
+[
+"Google Project Mica (Northland, KC)",
+"$10B, 500 ac, 5 buildings; Google covers full energy costs",
+"Feb 2026",
+"Axios",
+"https://www.axios.com/local/kansas-city/2026/02/12/google-project-mica-data-center-northland"
+],
+[
+"Evergy data center ESAs (system)",
+"5 projects under LLPS tariffs",
+"2026",
+"Industrial Info",
+"https://www.industrialinfo.com/iirenergy/industry-news/article/evergy-sees-opportunities-in-midwests-data-center-buildout--361517"
+],
+[
+"Google intervention in EMW case",
+"Developing data centers in EMW territory",
+"2026",
+"MO PSC",
+"https://efis.psc.mo.gov/Document/Display/867008"
+]
+],
+"policy": [
+"Missouri SB 4 (2025) required PSC-approved large-load rates; Evergy and Ameren tariffs include minimum demand charges.",
+"All Evergy hyperscale customers came after its large-load rules took effect."
+],
+"neighbors": [
+[
+"Evergy Metro",
+"SWPP:KCPL",
+"Kansas City core"
+],
+[
+"Ameren Missouri",
+"MISO",
+"East"
+],
+[
+"Missouri co-ops (AECI)",
+"AECI",
+"Rural"
+]
+],
+"ghi": [
+2.4,
+3.3,
+4.4,
+5.4,
+6.0,
+6.6,
+6.7,
+5.9,
+4.9,
+3.7,
+2.6,
+2.1
+],
+"ghi_label": "Kansas City",
+"lat": 39.1,
+"wind_cf": 0.35,
+"wind_note": "Western Missouri wind, about 35% (approximate).",
+"notes": [
+"Load shape is SPP\u2019s KCPL zone (approximate for Evergy Missouri West)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Missouri River (KC Water, Missouri American) and alluvial wells.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; DNR registers major water users."
+},
+"land": {
+"sites": [
+[
+"Project Mica, Northland",
+"500 ac",
+"Google; Port KC incentives",
+"Yahoo/KC Star",
+"https://www.yahoo.com/news/articles/google-confirms-10b-500-acre-120000333.html"
+]
+],
+"rules": [
+[
+"MO PSC large load tariff fact sheet",
+"https://psc.mo.gov/CMSInternetData/Community%20Outreach/Large%20Load%20Tariff%20Fact%20Sheet.pdf"
+]
+],
+"value": [
+"Missouri 2026",
+5310,
+2850
+]
+}
+},
+"17833": {
+"headline": "City Utilities of Springfield formed a large-load task force and is drafting a data center rate; the city paused data center applications in June 2026 and is weighing a ban or regulations.",
+"nerc": [
+"SPP",
+"Not rated high"
+],
+"load": "SWPP:SPRM",
+"dc": [
+[
+"Data center applications",
+"None submitted",
+"Aug 2026",
+"KY3",
+"https://www.ky3.com/2026/08/27/city-springfield-hosts-community-meetings-about-data-center-development/"
+],
+[
+"CU response",
+"Large load task force, review process, possible special rate",
+"Sep 2026",
+"KSMU",
+"https://www.ksmu.org/news/2026-09-09/city-utilities-makes-plans-to-address-data-center-interest"
+]
+],
+"policy": [
+"Springfield 120-day administrative delay (Jun 2026), extended; public input on ban or regulations (Dec 2026).",
+"Municipal utility: not subject to the PSC\u2019s SB 4 tariffs."
+],
+"neighbors": [
+[
+"Empire District (Liberty)",
+"SWPP:EDE",
+"Joplin"
+],
+[
+"Ozark Electric / AECI co-ops",
+"AECI",
+"Surrounding"
+],
+[
+"Evergy",
+"SWPP:KCPL",
+"North"
+]
+],
+"ghi": [
+2.6,
+3.4,
+4.5,
+5.5,
+6.0,
+6.6,
+6.7,
+6.0,
+5.0,
+3.9,
+2.7,
+2.3
+],
+"ghi_label": "Springfield, MO",
+"lat": 37.2,
+"wind_cf": 0.3,
+"wind_note": "Southwest Missouri wind, about 30% (approximate).",
+"notes": [
+"Load shape is SPP\u2019s Springfield (SPRM) zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Fellows and McDaniel lakes, Stockton Lake pipeline and Ozark aquifer wells (City Utilities water).",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; DNR registers major water users."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"Springfield data center definition and delay",
+"https://www.ky3.com/2026/11/17/springfield-city-council-consider-defining-data-centers-extending-pauses-applications/"
+]
+],
+"value": [
+"Missouri 2026",
+5310,
+2850
+]
+}
 }
 }
 }

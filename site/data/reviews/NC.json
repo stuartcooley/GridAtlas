@@ -142,6 +142,198 @@
 ]
 ]
 }
+},
+"3046": {
+"headline": "Duke Energy Progress shares Duke\u2019s North Carolina large-load settlement; Duke has 7.8 GW of signed data center agreements company-wide, and data centers are ~80% of projected NC demand growth.",
+"nerc": [
+"SERC-East",
+"Elevated"
+],
+"load": "CPLE",
+"dc": [
+[
+"Duke data center agreements (all states)",
+"7.8 GW signed",
+"Aug 2026",
+"Utility Dive",
+"https://utilitydive.com/news/duke-energy-to-issue-10b-in-equity-to-capture-once-in-a-generation-gro/827039"
+],
+[
+"Data centers\u2019 share of projected NC demand growth",
+"~80%",
+"Feb 2026",
+"NC Energy Policy Task Force via States Newsroom",
+"https://www.newsfromthestates.com/article/data-centers-threaten-energy-affordability-nc-task-force-says"
+],
+[
+"Amazon, Rockingham (DEP territory)",
+"Named among projects under the new tariff",
+"Oct 2026",
+"WUNC",
+"https://www.wunc.org/2026-10-07/duke-energy-comes-to-an-agreement-on-long-sought-large-load-tariff-for-data-centers-in-north-carolina"
+]
+],
+"policy": [
+"NC settlement (Oct 2026): large loads 50 MW+ (80% load factor) signing after Jun 1, 2026 take a separate High Load Factor rate and pay up front to connect.",
+"Several NC counties and towns have local data center moratoriums."
+],
+"neighbors": [
+[
+"Duke Energy Carolinas",
+"DUK",
+"Charlotte / Piedmont"
+],
+[
+"Dominion NC",
+"PJM:DOM",
+"Northeast NC"
+],
+[
+"NC EMCs",
+"CPLE",
+"Co-ops"
+]
+],
+"ghi": [
+2.6,
+3.4,
+4.5,
+5.5,
+5.9,
+6.1,
+5.9,
+5.4,
+4.7,
+3.8,
+2.9,
+2.4
+],
+"ghi_label": "Raleigh / Eastern NC",
+"lat": 35.5,
+"wind_cf": 0,
+"wind_note": "Little onshore wind; offshore potential.",
+"notes": [
+"Load shape is the Duke Energy Progress East (CPLE) balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Neuse, Cape Fear and Tar river basins (Falls and Jordan lakes); NC DEQ registers large withdrawals.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; NC DEQ registers large withdrawals."
+},
+"land": {
+"sites": [
+[
+"Amazon, Richmond County (Rockingham)",
+"Hyperscale campus",
+"DEP territory",
+"WUNC",
+"https://www.wunc.org/2026-10-07/duke-energy-comes-to-an-agreement-on-long-sought-large-load-tariff-for-data-centers-in-north-carolina"
+]
+],
+"rules": [
+[
+"Duke NC large-load tariff settlement",
+"https://www.webull.com/news/15708710576194560"
+]
+],
+"value": [
+"North Carolina 2026",
+5580,
+6380
+]
+}
+},
+"21632": {
+"headline": "EnergyUnited (Piedmont co-op, Duke Carolinas area) has no announced large data center; nearby Stokes County and others have seen strong local opposition.",
+"nerc": [
+"SERC-East",
+"Elevated"
+],
+"load": "DUK",
+"dc": [
+[
+"Large data centers announced",
+"None found",
+"Dec 2026",
+"Grid Atlas review",
+"https://www.wfae.org/2026-04-10/data-centers-north-carolina-developers"
+],
+[
+"NC data centers (for context)",
+"~100, up to 3% of state demand",
+"Apr 2026",
+"WFAE",
+"https://www.wfae.org/2026-04-10/data-centers-north-carolina-developers"
+]
+],
+"policy": [
+"Wholesale supply arrangements, not the Duke tariff, govern EnergyUnited\u2019s large loads.",
+"NC sales tax exemptions for data center electricity and equipment remain."
+],
+"neighbors": [
+[
+"Duke Energy Carolinas",
+"DUK",
+"Surrounding"
+],
+[
+"Rutherford / Blue Ridge EMCs",
+"DUK",
+"West"
+],
+[
+"Dominion NC",
+"PJM:DOM",
+"Northeast"
+]
+],
+"ghi": [
+2.6,
+3.4,
+4.5,
+5.5,
+5.9,
+6.1,
+5.9,
+5.4,
+4.7,
+3.8,
+2.9,
+2.4
+],
+"ghi_label": "Statesville / Piedmont",
+"lat": 35.8,
+"wind_cf": 0,
+"wind_note": "Little usable wind.",
+"notes": [
+"Load shape is the Duke Energy Carolinas balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Yadkin\u2013Pee Dee and Catawba basins.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; NC DEQ registers large withdrawals."
+},
+"land": {
+"sites": [],
+"rules": [],
+"value": [
+"North Carolina 2026",
+5580,
+6380
+]
+}
 }
 }
 }

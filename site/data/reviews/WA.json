@@ -127,6 +127,449 @@
 ]
 ]
 }
+},
+"16868": {
+"headline": "Seattle City Light adopted a New Large Data Center Load Policy in July 2026 after five proposed data centers (~370 MW, a third of average city use) drew thousands of objections; the council set a one-year siting moratorium.",
+"nerc": [
+"WECC-NW",
+"High"
+],
+"load": "SCL",
+"dc": [
+[
+"Proposed data centers",
+"5 sites, ~369 MW combined",
+"Apr 2026",
+"Spokesman-Review",
+"https://www.spokesman.com/stories/2026/apr/10/five-large-data-centers-eyed-for-seattle"
+],
+[
+"Policy and moratorium",
+"Large data center load policy (Jul 2026); one-year siting moratorium",
+"2026",
+"APPA",
+"https://www.publicpower.org/periodical/article/how-public-power-keeping-communities-first-data-center-development"
+]
+],
+"policy": [
+"City Light rates rise 9.5% in 2027 and 2028 under its strategic plan.",
+"Washington utilities apply growth-pays-for-growth rules; public utilities set their own large-load policies."
+],
+"neighbors": [
+[
+"Puget Sound Energy",
+"PSEI",
+"Surrounding Puget Sound"
+],
+[
+"BPA",
+"BPAT",
+"Federal hydro and transmission"
+],
+[
+"Neighboring PUDs",
+"BPAT",
+"Adjacent counties"
+]
+],
+"ghi": [
+0.9,
+1.6,
+2.8,
+4.1,
+5.2,
+5.7,
+6.1,
+5.1,
+3.7,
+2.1,
+1.1,
+0.8
+],
+"ghi_label": "Seattle",
+"lat": 47.6,
+"wind_cf": 0,
+"wind_note": "Little local wind.",
+"notes": [
+"Load shape is the Seattle City Light balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Cedar and Tolt river watersheds (Seattle Public Utilities).",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Prior appropriation (Department of Ecology)."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"City Light large load policy explainer",
+"https://powerlines.seattle.gov/2026/06/12/getting-ahead-of-data-center-power-demands/"
+]
+],
+"value": [
+"Washington 2026",
+3540,
+980
+]
+}
+},
+"20169": {
+"headline": "Avista paused new large data center applications for 12 months (Sept 2026) after a nonbinding deal for a 125\u2013500 MW Spokane County data center drew public opposition; its 2025 native peak was 1,837 MW.",
+"nerc": [
+"WECC-NW",
+"High"
+],
+"load": "AVA",
+"dc": [
+[
+"Spokane County data center (MOU, paused)",
+"125 MW in 2029, up to 500 MW by 2032",
+"Jun 2026",
+"Coeur d\u2019Alene Press",
+"https://cdapress.com/news/2026/jun/11/avista-confirms-mou-over-potential-large-load-data-center-in-spokane-county/"
+],
+[
+"Pause on large data center applications",
+"12 months (requiring new generation or transmission)",
+"Sep 2026",
+"Avista",
+"https://www.myavista.com/about-us/data-centers-and-energy"
+],
+[
+"Large-load queue",
+"~1.1 GW",
+"May 2026",
+"Avista Q1 call",
+"https://www.fool.com/earnings/call-transcripts/2026/05/05/avista-ava-q1-2026-earnings-call-transcript/"
+]
+],
+"policy": [
+"Loads over 1.5 MW use Avista\u2019s large load process.",
+"Washington utilities apply growth-pays-for-growth rules; public utilities set their own large-load policies."
+],
+"neighbors": [
+[
+"BPA",
+"BPAT",
+"Federal transmission"
+],
+[
+"Idaho Power",
+"IPCO",
+"South"
+],
+[
+"Inland Power & Light",
+"BPAT",
+"Rural Spokane"
+]
+],
+"ghi": [
+1.2,
+2.2,
+3.5,
+4.9,
+6.0,
+6.7,
+7.3,
+6.3,
+4.7,
+2.8,
+1.4,
+1.0
+],
+"ghi_label": "Spokane",
+"lat": 47.7,
+"wind_cf": 0.3,
+"wind_note": "Palouse wind, about 30% (approximate).",
+"notes": [
+"Load shape is the Avista balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Spokane Valley\u2013Rathdrum Prairie sole-source aquifer.",
+"notes": [
+"Petitioners cited the aquifer as a reason to oppose data centers."
+],
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Prior appropriation (Department of Ecology)."
+},
+"land": {
+"sites": [
+[
+"Former smelter site, Spokane County (reported)",
+"Up to 500 MW",
+"Paused",
+"Spokesman-Review",
+"https://www.spokesman.com/stories/2026/jun/12/avista-puts-data-center-negotiations-on-pause/"
+]
+],
+"rules": [],
+"value": [
+"Washington 2026",
+3540,
+980
+]
+}
+},
+"17470": {
+"headline": "Snohomish County PUD has no data centers and says its growth-pays-for-growth model pushes large loads elsewhere; requests over 2.5 MW count as large.",
+"nerc": [
+"WECC-NW",
+"High"
+],
+"load": "BPAT",
+"dc": [
+[
+"Data centers in Snohomish County",
+"None",
+"May 2026",
+"HeraldNet",
+"https://www.heraldnet.com/2026/05/16/snohomish-county-pud-plans-for-potential-large-load-customers/"
+],
+[
+"Large-load threshold",
+">2.5 MW",
+"2026",
+"HeraldNet",
+"https://www.heraldnet.com/?p=897581"
+]
+],
+"policy": [
+"PUD evaluates large loads to preserve reliability for existing customers first.",
+"Washington utilities apply growth-pays-for-growth rules; public utilities set their own large-load policies."
+],
+"neighbors": [
+[
+"Puget Sound Energy",
+"PSEI",
+"Surrounding Puget Sound"
+],
+[
+"BPA",
+"BPAT",
+"Federal hydro and transmission"
+],
+[
+"Neighboring PUDs",
+"BPAT",
+"Adjacent counties"
+]
+],
+"ghi": [
+0.9,
+1.6,
+2.8,
+4.1,
+5.2,
+5.7,
+6.1,
+5.1,
+3.7,
+2.1,
+1.1,
+0.8
+],
+"ghi_label": "Everett",
+"lat": 48.0,
+"wind_cf": 0,
+"wind_note": "Little local wind.",
+"notes": [
+"Load shape is the BPA balancing area, which carries Snohomish PUD\u2019s load among many others."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Spada Lake (City of Everett) and Sultan River.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Prior appropriation (Department of Ecology)."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"Snohomish PUD large load approach",
+"https://www.snopud.com/growth-without-compromise/"
+]
+],
+"value": [
+"Washington 2026",
+3540,
+980
+]
+}
+},
+"3660": {
+"headline": "Clark Public Utilities (Vancouver, WA) buys BPA power; no large data center is announced on its system, though Hillsboro, Oregon\u2019s data center cluster sits nearby.",
+"nerc": [
+"WECC-NW",
+"High"
+],
+"load": "BPAT",
+"dc": [
+[
+"Large data centers announced",
+"None found",
+"Dec 2026",
+"Grid Atlas review",
+"https://www.ethree.com/wp-content/uploads/2026/04/E3-NW-RA-Final-Report_040826.pdf"
+]
+],
+"policy": [
+"Washington utilities apply growth-pays-for-growth rules; public utilities set their own large-load policies.",
+"Northwest resource adequacy is tightening as data center loads grow, per E3\u2019s 2026 regional study."
+],
+"neighbors": [
+[
+"Puget Sound Energy",
+"PSEI",
+"Surrounding Puget Sound"
+],
+[
+"BPA",
+"BPAT",
+"Federal hydro and transmission"
+],
+[
+"Neighboring PUDs",
+"BPAT",
+"Adjacent counties"
+]
+],
+"ghi": [
+1.0,
+1.7,
+2.9,
+4.2,
+5.3,
+5.8,
+6.6,
+5.7,
+4.2,
+2.4,
+1.2,
+0.9
+],
+"ghi_label": "Vancouver, WA",
+"lat": 45.6,
+"wind_cf": 0.3,
+"wind_note": "Columbia Gorge wind, about 30% (approximate).",
+"notes": [
+"Load shape is the BPA balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Troutdale aquifer wells (City of Vancouver, Clark Public Utilities water).",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Prior appropriation (Department of Ecology)."
+},
+"land": {
+"sites": [],
+"rules": [],
+"value": [
+"Washington 2026",
+3540,
+980
+]
+}
+},
+"18429": {
+"headline": "Tacoma Power has no announced large data center; Puget Sound utilities are fielding growing large-load interest while noting much of it may be speculative.",
+"nerc": [
+"WECC-NW",
+"High"
+],
+"load": "TPWR",
+"dc": [
+[
+"Large data centers announced",
+"None found",
+"Dec 2026",
+"Grid Atlas review",
+"https://wp.ece.uw.edu/wp-content/uploads/sites/29/2026/04/0402_03d_PSE-NWESS-Presentation-Large-Loads.pdf"
+]
+],
+"policy": [
+"Washington utilities apply growth-pays-for-growth rules; public utilities set their own large-load policies."
+],
+"neighbors": [
+[
+"Puget Sound Energy",
+"PSEI",
+"Surrounding Puget Sound"
+],
+[
+"BPA",
+"BPAT",
+"Federal hydro and transmission"
+],
+[
+"Neighboring PUDs",
+"BPAT",
+"Adjacent counties"
+]
+],
+"ghi": [
+0.9,
+1.6,
+2.8,
+4.1,
+5.2,
+5.7,
+6.1,
+5.1,
+3.7,
+2.1,
+1.1,
+0.8
+],
+"ghi_label": "Tacoma",
+"lat": 47.3,
+"wind_cf": 0,
+"wind_note": "Little local wind.",
+"notes": [
+"Load shape is the Tacoma Power balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Green River (Tacoma Water) and wells.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Prior appropriation (Department of Ecology)."
+},
+"land": {
+"sites": [],
+"rules": [],
+"value": [
+"Washington 2026",
+3540,
+980
+]
+}
 }
 }
 }
