@@ -77,6 +77,7 @@ button,select,input{font:inherit}
   <h1 style="font-size:clamp(30px,4.5vw,46px)">Pick a state, then a utility</h1>
   <a class="natlink" href="#national">National view: constrained grid and large data center sites →</a>
   <a class="natlink" href="#screen" style="margin-left:18px">Screening table: every utility, sortable →</a>
+  <a class="natlink" href="#re300" style="margin-left:18px">300 MW data center: cheapest renewable share →</a>
   <p class="lead">Grid Atlas maps service territories, interties, load and data center demand for U.S. electric utilities from public data. Every utility opens an automated page built from public data. Hand-checked reviews add interties, data center requests and firming; they go state by state, ordered by data center pressure rather than a fixed list.</p>
   <div class="hgrid">
    <div class="card" style="padding:10px"><svg id="us" viewBox="0 0 960 600" role="img" aria-label="Map of U.S. states"></svg>
@@ -124,6 +125,22 @@ button,select,input{font:inherit}
  </div></section>
 </main>
 
+<main id="re" class="scr" hidden>
+ <section><div class="wrap">
+  <h1 style="font-size:clamp(28px,4vw,40px)">A 300 MW data center: how much renewable power is cheapest?</h1>
+  <p class="lead">For each of the 176 utilities with 100,000+ customers, a flat 300 MW load is served by the least-cost mix of new solar, wind and 4-hour batteries, with the rest bought from backup power at the price you pick. Each bubble shows the renewable share that mix delivers. Bubble size is customers; bubbles are grouped by state, not placed at the territory.</p>
+  <div style="display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:6px 0 10px">
+   <span style="font-weight:600">Backup power price</span><div class="seg" id="reP" role="group" aria-label="Backup power price"></div>
+   <span class="note" id="reSum" style="margin:0"></span>
+  </div>
+  <div class="card" style="padding:10px"><svg id="remap" viewBox="0 0 960 600" role="img" aria-label="U.S. map of utilities colored by cost-optimal renewable share for a 300 MW load"></svg>
+   <div class="lg" id="reLg"></div></div>
+  <details style="margin-top:12px"><summary style="cursor:pointer;font-weight:600">Table view</summary>
+   <div class="stwrap" style="margin-top:8px"><table class="stab" id="reTab"><thead><tr><th>Utility</th><th>State</th><th class="n">Renewable share</th><th class="n">Solar MW</th><th class="n">Wind MW</th><th class="n">Battery MWh</th><th class="n">All-in $/MWh</th><th>Resource data</th></tr></thead><tbody></tbody></table></div></details>
+  <p class="vint" id="reVint"></p>
+ </div></section>
+</main>
+
 <!-- ================= NATIONAL ================= -->
 <style>
 .nat .ngrid{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);gap:16px;align-items:start}
@@ -132,6 +149,10 @@ button,select,input{font:inherit}
 #natmap .ar{stroke:light-dark(#fff,#10181a);stroke-width:.6}
 #natmap .stl{fill:none;stroke:light-dark(#555,#9aa);stroke-width:.5;pointer-events:none}
 #natmap circle{cursor:pointer}
+#remap .st{fill:light-dark(#f1efe8,#223036);stroke:light-dark(#fff,#10181a);stroke-width:.8}
+#remap circle{cursor:pointer;stroke:light-dark(#fff,#10181a);stroke-width:1.5}
+#remap circle:hover,#remap circle:focus{stroke:var(--ink);stroke-width:2;outline:none}
+#remap text{font-size:11px;fill:var(--mut);pointer-events:none}
 .seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .seg button{border:0;background:var(--panel);color:var(--ink);padding:8px 14px;min-height:40px;cursor:pointer}
 .seg button[aria-pressed=true]{background:#13201d;color:#fff}
@@ -486,18 +507,19 @@ function pickState(a,hl){
 $('#ulist').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const r=U.find(x=>x[0]===b.dataset.u);if(r&&openable(r,curSt))location.hash=hrefFor(r,curSt)});
 
 // ---------- routing ----------
-let sceReady=false,natReady=false,scrReady=false,PACKS=new Set(),genKey='';
+let sceReady=false,natReady=false,scrReady=false,reReady=false,PACKS=new Set(),genKey='';
 async function route(){
  hideTip();
  const h=location.hash,gm=h.match(/^#([a-z]{2})-([A-Za-z0-9]+)$/);
- const v=h==='#sce'?'sce':h==='#national'?'nat':h==='#screen'?'scr':gm?'gen':'home';
- $('#home').hidden=v!=='home';$('#sce').hidden=v!=='sce';$('#gen').hidden=v!=='gen';$('#nat').hidden=v!=='nat';$('#scr').hidden=v!=='scr';$('#homebtn').hidden=v==='home';
- $('#crumb').textContent=v==='sce'?'California › Southern California Edison':v==='gen'?'':v==='nat'?'United States › Grid pressure and data centers':v==='scr'?'United States › Screening table':'United States';
+ const v=h==='#sce'?'sce':h==='#national'?'nat':h==='#screen'?'scr':h==='#re300'?'re':gm?'gen':'home';
+ $('#home').hidden=v!=='home';$('#sce').hidden=v!=='sce';$('#gen').hidden=v!=='gen';$('#nat').hidden=v!=='nat';$('#scr').hidden=v!=='scr';$('#re').hidden=v!=='re';$('#homebtn').hidden=v==='home';
+ $('#crumb').textContent=v==='sce'?'California › Southern California Edison':v==='gen'?'':v==='nat'?'United States › Grid pressure and data centers':v==='scr'?'United States › Screening table':v==='re'?'United States › 300 MW renewable share':'United States';
  document.title=v==='sce'?'Grid Atlas: Southern California Edison':'Grid Atlas';
  if(v==='home'&&!usDrawn){drawUS(await get('data/us_states.json'));pickState(curSt)}
  if(v==='sce'&&!sceReady){sceReady=true;await buildSCE()}
  if(v==='nat'&&!natReady){natReady=true;await buildNat()}
  if(v==='scr'&&!scrReady){scrReady=true;await buildScr()}
+ if(v==='re'&&!reReady){reReady=true;await buildRe()}
  if(v==='gen'&&genKey!==h){genKey=h;await buildGen(gm[1].toUpperCase(),gm[2])}
  scrollTo(0,0);
 }
@@ -510,6 +532,33 @@ Promise.all([get('data/utilities.json'),get('data/packs/index.json').catch(()=>[
 // ======================= NATIONAL VIEW =======================
 // ---------- screening table ----------
 const GRID=t=>{t=String(t||'');return /MIDCONTINENT/.test(t)?'MISO':/^PJM/.test(t)?'PJM':/SOUTHWEST POWER POOL/.test(t)?'SPP':/ELECTRIC RELIABILITY COUNCIL/.test(t)?'ERCOT':/CALIFORNIA INDEPENDENT/.test(t)?'CAISO':/NEW YORK INDEPENDENT/.test(t)?'NYISO':/ISO NEW ENGLAND/.test(t)?'ISO-NE':/NOT AVAILABLE/.test(t)||!t?'—':tidy(t).replace(/,? (Inc|Llc|Corp)\.?.*$/i,'').replace(/ - Trans$/i,'')};
+// ---------- 300 MW renewable share ----------
+async function buildRe(){
+ const [R,S]=await Promise.all([get('data/re300.json'),get('data/us_states.json')]);
+ const svg=$('#remap');svg.innerHTML='';const gs=el('g',{},svg);for(const st of S)el('path',{d:st.d,class:'st'},gs);
+ const BIN=[[0,20],[20,40],[40,60],[60,80],[80,101]],COL=['light-dark(#7dbd9f,#2f7259)','light-dark(#56a382,#3f8c6c)','light-dark(#3a8f6c,#5aac89)','light-dark(#236e51,#86c9a9)','light-dark(#114632,#c2ead6)'];
+ const bin=v=>BIN.findIndex(([a,b])=>v>=a&&v<b);
+ const gc=el('g',{},svg),nodes=[];const order=[...R.utils].sort((a,b)=>b.rad-a.rad);
+ let pi=R.prices.indexOf(90);
+ const tidyN=n=>typeof tidy==='function'?tidy(n):n;
+ for(const u of order){const c=el('circle',{cx:u.x,cy:u.y,r:u.rad,tabindex:0,role:'button'},gc);nodes.push([c,u]);
+  hover(c,()=>{const r=u.r[pi];return `<b>${esc(tidyN(u.n))} (${u.st})</b><span>Renewable share at least cost: <b>${r[0].toFixed(0)}%</b></span><span>Solar ${fmt(r[1])} MW · Wind ${fmt(r[2])} MW · Battery ${fmt(r[3])} MWh</span><span>All-in cost ${r[4].toFixed(0)} $/MWh (backup at $${R.prices[pi]})</span><span>${fmt(u.cust)} customers · resource from ${esc(u.res_from)}</span>`});
+  const go=()=>{const row=U.find(x=>x[0]===u.id);if(row&&openable(row,u.st))location.hash=hrefFor(row,u.st)};
+  c.addEventListener('click',go);c.addEventListener('keydown',e=>{if(e.key==='Enter')go()})}
+ $('#reLg').innerHTML=BIN.map(([a,b],i)=>`<span><span class="chip" style="background:${COL[i]};border:1px solid var(--line)"></span>${b>100?a+'%+':a+'–'+b+'%'}</span>`).join('')+'<span class="dim">Bubble size: customers. Click a bubble to open the utility.</span>';
+ const paint=()=>{for(const[c,u]of nodes){const r=u.r[pi];c.setAttribute('fill',COL[bin(r[0])]);c.setAttribute('aria-label',`${tidyN(u.n)}, ${u.st}: ${r[0].toFixed(0)}% renewable at least cost`)}
+  const v=R.utils.map(u=>u.r[pi][0]).sort((a,b)=>a-b),med=v[v.length>>1];
+  $('#reSum').textContent=`Median ${med.toFixed(0)}% · range ${v[0].toFixed(0)}–${v[v.length-1].toFixed(0)}% · ${R.utils.filter(u=>u.r[pi][3]>0).length} utilities add batteries`;
+  $('#reTab tbody').innerHTML=[...R.utils].sort((a,b)=>b.r[pi][0]-a.r[pi][0]).map(u=>{const r=u.r[pi];return `<tr><td>${esc(tidyN(u.n))}</td><td>${u.st}</td><td class="n">${r[0].toFixed(0)}%</td><td class="n">${fmt(r[1])}</td><td class="n">${fmt(r[2])}</td><td class="n">${fmt(r[3])}</td><td class="n">${r[4].toFixed(0)}</td><td>${esc(u.res_from)}</td></tr>`}).join('');
+  for(const b of $('#reP').children)b.setAttribute('aria-pressed',+b.dataset.i===pi)};
+ $('#reP').innerHTML=R.prices.map((p,i)=>`<button type="button" data-i="${i}">$${p}/MWh</button>`).join('');
+ $('#reP').onclick=e=>{const b=e.target.closest('button');if(b){pi=+b.dataset.i;paint()}};
+ paint();
+ const C=R.cost;
+ $('#reVint').innerHTML=`<b>How it is figured (screening only).</b> Load ${R.load_mw} MW flat, every hour. Solar and wind use the same shapes as the review firming calculator: each month's average day from the state's or utility's review (solar from monthly sunlight, wind from the review's capacity factor; where a review says there is little usable wind, wind is left out). Batteries are 4-hour, ${Math.round(R.rte*100)}% round trip, cycling daily. The model tries every mix in steps (solar up to 5× load, wind up to 3×, batteries up to 24 MWh per MW) and keeps the cheapest. Surplus power is curtailed with no value.<br>
+<b>Costs, per year:</b> solar $${C.solar}/kWac and wind $${C.wind}/kW, without tax credits, since most projects for a 2028+ load miss the Dec. 31, 2027 in-service deadline (OBBBA, July 2025); batteries $${C.batt_kwh}/kWh plus $${C.batt_kw}/kW after the 30% storage credit, which runs into the 2030s. Depending on sunlight and wind, these work out to roughly $50–85/MWh for solar and $50–90/MWh for wind, inside <a href="https://utilitydive.com/news/renewables-remain-cheapest-lcoe-rising-lazard/825443/" target="_blank" rel="noopener">Lazard 2026</a> ranges ($40–98 and $37–99); battery costs follow <a href="https://docs.nrel.gov/docs/fy25osti/93281.pdf" target="_blank" rel="noopener">NREL 2025</a>. Lazard puts a new gas combined-cycle plant at about $90/MWh in 2026, the default backup price.<br>
+<b>What it leaves out:</b> cloudy weeks and wind lulls (average days overstate wind-heavy shares), local cost differences, land and interconnection limits, transmission to remote wind, and the value of surplus power. Utilities without their own review use their state's first review for sunlight and wind. Built ${esc(R.built)}.`;
+}
 async function buildScr(){
  const SC=await get('data/screen.json').catch(()=>({states:{},rev:{}}));
  const rows=U.map(r=>{const rv=SC.rev[r[0]],S=SC.states[r[2]]||{};const co=(SC.cust||{})[r[0]];return {id:r[0],name:tidy(r[1]),st:r[2],ty:tidy(r[4]||''),grid:(SC.grid||{})[r[0]]||GRID(r[5]),cust:co&&co[0]?co[0]:r[6]||0,cnote:co?co[1]:'',peak:r[7]||null,
