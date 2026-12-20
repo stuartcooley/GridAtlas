@@ -129,6 +129,97 @@
 ]
 ]
 }
+},
+"5070": {
+"headline": "Delaware Electric Cooperative (southern Delaware) asked lawmakers to free it from serving 50 MW+ loads; the Senate passed that bill (SB 276) unanimously in April 2026.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"load": "PJM:DPL",
+"dc": [
+[
+"Large data centers on co-op system",
+"None found",
+"Dec 2026",
+"Spotlight Delaware",
+"https://www.newsfromthestates.com/node/404035"
+],
+[
+"Delmarva Power data center projects (north Delaware)",
+"6 projects, 2.1 GW",
+"Early 2026",
+"Sierra Club Delaware",
+"https://www.sierraclub.org/delaware/data-centers"
+]
+],
+"policy": [
+"SB 276 would exempt the co-op from a duty to serve 50 MW+ loads (passed Senate Apr 2026).",
+"Delaware large-load tariff law signed Aug 26, 2026."
+],
+"neighbors": [
+[
+"Delmarva Power",
+"PJM:DPL",
+"North and central Delaware"
+],
+[
+"Choptank Electric",
+"PJM:DPL",
+"Maryland Eastern Shore"
+],
+[
+"PJM",
+"PJM",
+"Market"
+]
+],
+"ghi": [
+2.2,
+3.0,
+4.1,
+5.2,
+5.8,
+6.2,
+6.1,
+5.4,
+4.5,
+3.4,
+2.3,
+1.9
+],
+"ghi_label": "Georgetown, DE",
+"lat": 38.7,
+"wind_cf": 0,
+"wind_note": "Little onshore wind; offshore wind serves the system.",
+"notes": [
+"Load shape is PJM Delmarva zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Columbia and Pocomoke aquifers.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; DNREC allocation permits; Delaware River Basin Commission."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"Delaware data center law (WHYY)",
+"https://whyy.org/articles/data-center-legislation-delaware/"
+]
+],
+"value": [
+"Delaware 2026",
+9550,
+7800
+]
+}
 }
 }
 }

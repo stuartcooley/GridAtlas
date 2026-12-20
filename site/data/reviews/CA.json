@@ -140,6 +140,852 @@
 ]
 ]
 }
+},
+"16609": {
+"headline": "SDG&E has no announced hyperscale project; it argued in its 2026 resource plan that the older state forecast overstated data center growth.",
+"nerc": [
+"WECC (California)",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"load": "CISO:SDGE",
+"dc": [
+[
+"Data center demand view",
+"SDG&E backs the lower 2025 state forecast over the 2024 one with aggressive data center assumptions",
+"2026",
+"SDG&E 2026 IRP",
+"https://www.sdge.com/sites/default/files/regulatory/PUBLICREDACTED_R2506019%20SDGE%202026%20Individual%20IRP%20Plan.pdf"
+],
+[
+"California data center requests (all utilities)",
+"5,086 MW signed, 9,587 MW applications, 8,604 MW inquiries",
+"Dec 2025",
+"CEC staff",
+"https://www.energy.ca.gov/sites/default/files/2026-08/Data_Center_Data_Collection_and_Forecasting_ada.pdf"
+]
+],
+"policy": [
+"California SB 886 (signed Sep 21, 2026): CPUC must adopt data center tariffs by Jan 1, 2028, with upgrade costs on data centers and a 10-year early-termination fee; publicly owned utilities are encouraged to adopt similar tariffs."
+],
+"neighbors": [
+[
+"PG&E",
+"CISO:PGAE",
+"Northern California"
+],
+[
+"Southern California Edison",
+"CISO:SCE",
+"Southern California"
+],
+[
+"LADWP",
+"LDWP",
+"Los Angeles"
+]
+],
+"ghi": [
+2.9,
+3.7,
+4.9,
+6.1,
+6.6,
+7.0,
+7.3,
+6.8,
+5.7,
+4.4,
+3.3,
+2.7
+],
+"ghi_label": "San Diego",
+"lat": 32.8,
+"wind_cf": 0.3,
+"wind_note": "CAISO and California wind at Tehachapi and Altamont, about 30% (approximate, inherited from state review).",
+"notes": [
+"Load shape is the CAISO SDG&E zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Imported Colorado River and State Water Project water; Carlsbad desalination.",
+"stress": [
+"High: WRI ranked California among the most water-stressed U.S. states (fifth, 2023)",
+"WRI via Phys.org",
+"https://phys.org/news/2023-08-colorado-river-basin-world-water-stressed.pdf"
+],
+"rights": "Dual system: riparian and prior appropriation (State Water Resources Control Board); groundwater under SGMA basin plans."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"California data center laws (2026)",
+"https://www.ballardspahr.com/insights/alerts-and-articles/2026/09/california-signs-sweeping-data-center-energy-laws"
+]
+],
+"value": [
+"California 2026",
+18430,
+4250
+]
+}
+},
+"11208": {
+"headline": "LADWP has no announced large data center program; local groups are pressing it to plan for data center demand alongside LA100 clean energy goals.",
+"nerc": [
+"WECC (California)",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"load": "LDWP",
+"dc": [
+[
+"Large data centers announced",
+"None found",
+"Dec 2026",
+"Water and Power Associates, Jul 2026",
+"https://waterandpower.org/M8%20Historic%20Photos%20M8/Newsletter%20July%202026,%20Final,%207-2-26.pdf"
+],
+[
+"California data center requests (all utilities)",
+"5,086 MW signed, 9,587 MW applications, 8,604 MW inquiries",
+"Dec 2025",
+"CEC staff",
+"https://www.energy.ca.gov/sites/default/files/2026-08/Data_Center_Data_Collection_and_Forecasting_ada.pdf"
+]
+],
+"policy": [
+"LADWP is a city department; the Board of Water and Power Commissioners sets rates.",
+"LA100 targets 100% clean power by 2035.",
+"California SB 886 (signed Sep 21, 2026): CPUC must adopt data center tariffs by Jan 1, 2028, with upgrade costs on data centers and a 10-year early-termination fee; publicly owned utilities are encouraged to adopt similar tariffs."
+],
+"neighbors": [
+[
+"PG&E",
+"CISO:PGAE",
+"Northern California"
+],
+[
+"Southern California Edison",
+"CISO:SCE",
+"Southern California"
+],
+[
+"LADWP",
+"LDWP",
+"Los Angeles"
+]
+],
+"ghi": [
+2.9,
+3.7,
+4.9,
+6.1,
+6.6,
+7.0,
+7.3,
+6.8,
+5.7,
+4.4,
+3.3,
+2.7
+],
+"ghi_label": "Los Angeles",
+"lat": 34.1,
+"wind_cf": 0.3,
+"wind_note": "CAISO and California wind at Tehachapi and Altamont, about 30% (approximate, inherited from state review).",
+"notes": [
+"Load shape is the LADWP balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "LA Aqueduct, Metropolitan Water District imports, local groundwater.",
+"stress": [
+"High: WRI ranked California among the most water-stressed U.S. states (fifth, 2023)",
+"WRI via Phys.org",
+"https://phys.org/news/2023-08-colorado-river-basin-world-water-stressed.pdf"
+],
+"rights": "Dual system: riparian and prior appropriation (State Water Resources Control Board); groundwater under SGMA basin plans."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"California data center laws (2026)",
+"https://www.ballardspahr.com/insights/alerts-and-articles/2026/09/california-signs-sweeping-data-center-energy-laws"
+]
+],
+"value": [
+"California 2026",
+18430,
+4250
+]
+}
+},
+"16534": {
+"headline": "SMUD has more than a dozen existing data centers but no approved large-load (50 MW+) project; it is studying one 50 MW+ request and three over 20 MW, and drafting a large-load policy.",
+"nerc": [
+"WECC (California)",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"load": "BANC",
+"dc": [
+[
+"Large-load requests under study",
+"One over 50 MW, three over 20 MW",
+"Jul 2026",
+"The Sacramento Abridged",
+"https://www.abridged.org/?p=18428"
+],
+[
+"Approved large-load projects",
+"None",
+"2026",
+"SMUD",
+"https://www.smud.org/Corporate/About-us/Reliability/Large-electrical-load-project-growth"
+],
+[
+"California data center requests (all utilities)",
+"5,086 MW signed, 9,587 MW applications, 8,604 MW inquiries",
+"Dec 2025",
+"CEC staff",
+"https://www.energy.ca.gov/sites/default/files/2026-08/Data_Center_Data_Collection_and_Forecasting_ada.pdf"
+]
+],
+"policy": [
+"SMUD defines large load as 50 MW+ (transmission service); large-load principles under development, with upgrade costs assigned to the customer.",
+"California SB 886 (signed Sep 21, 2026): CPUC must adopt data center tariffs by Jan 1, 2028, with upgrade costs on data centers and a 10-year early-termination fee; publicly owned utilities are encouraged to adopt similar tariffs."
+],
+"neighbors": [
+[
+"PG&E",
+"CISO:PGAE",
+"Northern California"
+],
+[
+"Southern California Edison",
+"CISO:SCE",
+"Southern California"
+],
+[
+"LADWP",
+"LDWP",
+"Los Angeles"
+]
+],
+"ghi": [
+1.9,
+2.9,
+4.4,
+6.0,
+7.2,
+7.9,
+8.0,
+7.2,
+5.9,
+4.1,
+2.4,
+1.7
+],
+"ghi_label": "Sacramento",
+"lat": 38.6,
+"wind_cf": 0.3,
+"wind_note": "CAISO and California wind at Tehachapi and Altamont, about 30% (approximate, inherited from state review).",
+"notes": [
+"Load shape is the BANC balancing area, which includes SMUD."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "American and Sacramento rivers; Folsom Lake.",
+"stress": [
+"High: WRI ranked California among the most water-stressed U.S. states (fifth, 2023)",
+"WRI via Phys.org",
+"https://phys.org/news/2023-08-colorado-river-basin-world-water-stressed.pdf"
+],
+"rights": "Dual system: riparian and prior appropriation (State Water Resources Control Board); groundwater under SGMA basin plans."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"California data center laws (2026)",
+"https://www.ballardspahr.com/insights/alerts-and-articles/2026/09/california-signs-sweeping-data-center-energy-laws"
+]
+],
+"value": [
+"California 2026",
+18430,
+4250
+]
+}
+},
+"61432": {
+"headline": "Central Coast Community Energy buys power but does not own wires (PG&E and SCE deliver); no large data center is announced in its Central Coast territory.",
+"nerc": [
+"WECC (California)",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"load": "CISO:PGAE",
+"dc": [
+[
+"Large data centers announced",
+"None found",
+"Dec 2026",
+"CEC data center memo",
+"https://www.energy.ca.gov/sites/default/files/2026-04/Data_Center_Methodology_Memo_ada.pdf"
+],
+[
+"California data center requests (all utilities)",
+"5,086 MW signed, 9,587 MW applications, 8,604 MW inquiries",
+"Dec 2025",
+"CEC staff",
+"https://www.energy.ca.gov/sites/default/files/2026-08/Data_Center_Data_Collection_and_Forecasting_ada.pdf"
+]
+],
+"policy": [
+"A community choice aggregator: interconnection and tariffs are PG&E\u2019s or SCE\u2019s.",
+"California SB 886 (signed Sep 21, 2026): CPUC must adopt data center tariffs by Jan 1, 2028, with upgrade costs on data centers and a 10-year early-termination fee; publicly owned utilities are encouraged to adopt similar tariffs."
+],
+"neighbors": [
+[
+"PG&E",
+"CISO:PGAE",
+"Northern California"
+],
+[
+"Southern California Edison",
+"CISO:SCE",
+"Southern California"
+],
+[
+"LADWP",
+"LDWP",
+"Los Angeles"
+]
+],
+"ghi": [
+2.4,
+3.3,
+4.7,
+6.2,
+7.0,
+7.5,
+7.6,
+6.9,
+5.8,
+4.3,
+2.9,
+2.3
+],
+"ghi_label": "Salinas / Santa Cruz",
+"lat": 36.7,
+"wind_cf": 0.3,
+"wind_note": "CAISO and California wind at Tehachapi and Altamont, about 30% (approximate, inherited from state review).",
+"notes": [
+"Load shape is the CAISO PG&E zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Salinas Valley groundwater (overdrafted basins).",
+"stress": [
+"High: WRI ranked California among the most water-stressed U.S. states (fifth, 2023)",
+"WRI via Phys.org",
+"https://phys.org/news/2023-08-colorado-river-basin-world-water-stressed.pdf"
+],
+"rights": "Dual system: riparian and prior appropriation (State Water Resources Control Board); groundwater under SGMA basin plans."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"California data center laws (2026)",
+"https://www.ballardspahr.com/insights/alerts-and-articles/2026/09/california-signs-sweeping-data-center-energy-laws"
+]
+],
+"value": [
+"California 2026",
+18430,
+4250
+]
+}
+},
+"9216": {
+"headline": "IID faces a contested 330 MW data center near the City of Imperial; it denied the developer\u2019s Colorado River water request (now in court) and adopted rules putting data centers first in line for power cuts.",
+"nerc": [
+"WECC (California)",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"load": "IID",
+"dc": [
+[
+"Imperial Valley Computer Manufacturing campus",
+"~330 MW proposed",
+"2026",
+"APPA",
+"https://www.publicpower.org/node/29107"
+],
+[
+"IID large-load pricing rules",
+"Data centers first to be curtailed in emergencies",
+"Sep 2026",
+"KPBS",
+"https://www.kpbs.org/news/environment/2026/09/16/imperial-valley-utility-adopts-new-pricing-rules-putting-data-centers-first-for-power-cuts"
+],
+[
+"Water request denied, lawsuit filed",
+"~260M gal/yr Colorado River water",
+"Jun 2026",
+"Data Center Knowledge",
+"https://www.datacenterknowledge.com/regulations/lawsuit-tests-water-strategy-behind-california-s-lithium-valley"
+],
+[
+"California data center requests (all utilities)",
+"5,086 MW signed, 9,587 MW applications, 8,604 MW inquiries",
+"Dec 2025",
+"CEC staff",
+"https://www.energy.ca.gov/sites/default/files/2026-08/Data_Center_Data_Collection_and_Forecasting_ada.pdf"
+]
+],
+"policy": [
+"Imperial County suspended data center projects on county land through May 2027.",
+"California SB 886 (signed Sep 21, 2026): CPUC must adopt data center tariffs by Jan 1, 2028, with upgrade costs on data centers and a 10-year early-termination fee; publicly owned utilities are encouraged to adopt similar tariffs."
+],
+"neighbors": [
+[
+"PG&E",
+"CISO:PGAE",
+"Northern California"
+],
+[
+"Southern California Edison",
+"CISO:SCE",
+"Southern California"
+],
+[
+"LADWP",
+"LDWP",
+"Los Angeles"
+]
+],
+"ghi": [
+3.4,
+4.4,
+5.7,
+7.0,
+7.8,
+8.0,
+7.5,
+7.0,
+6.2,
+5.0,
+3.8,
+3.1
+],
+"ghi_label": "El Centro",
+"lat": 32.8,
+"wind_cf": 0.3,
+"wind_note": "CAISO and California wind at Tehachapi and Altamont, about 30% (approximate, inherited from state review).",
+"notes": [
+"Load shape is the IID balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Colorado River (All-American Canal); IID holds the water rights.",
+"stress": [
+"High: WRI ranked California among the most water-stressed U.S. states (fifth, 2023)",
+"WRI via Phys.org",
+"https://phys.org/news/2023-08-colorado-river-basin-world-water-stressed.pdf"
+],
+"rights": "Dual system: riparian and prior appropriation (State Water Resources Control Board); groundwater under SGMA basin plans."
+},
+"land": {
+"sites": [
+[
+"Aten and Clark Roads, unincorporated Imperial County",
+"330 MW proposed",
+"Litigation",
+"KPBS",
+"https://cdn.kpbs.org/f8/15/208c856542c68ced8bb0bcf6836f/imperial-valley-computer-manufacturing-v-imperial-irrigation-district.pdf"
+]
+],
+"rules": [
+[
+"California data center laws (2026)",
+"https://www.ballardspahr.com/insights/alerts-and-articles/2026/09/california-signs-sweeping-data-center-energy-laws"
+]
+],
+"value": [
+"California 2026",
+18430,
+4250
+]
+}
+},
+"12745": {
+"headline": "Modesto Irrigation District has no announced large data center; it is a small Central Valley public utility (water and power).",
+"nerc": [
+"WECC (California)",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"load": "BANC",
+"dc": [
+[
+"Large data centers announced",
+"None found",
+"Dec 2026",
+"Grid Atlas review",
+"https://www.tid.org/wp-content/uploads/2026/01/TID-LHMP-2026-1-21-26-Sections-1-2-3-and-4-260127-updated.pdf"
+],
+[
+"California data center requests (all utilities)",
+"5,086 MW signed, 9,587 MW applications, 8,604 MW inquiries",
+"Dec 2025",
+"CEC staff",
+"https://www.energy.ca.gov/sites/default/files/2026-08/Data_Center_Data_Collection_and_Forecasting_ada.pdf"
+]
+],
+"policy": [
+"California SB 886 (signed Sep 21, 2026): CPUC must adopt data center tariffs by Jan 1, 2028, with upgrade costs on data centers and a 10-year early-termination fee; publicly owned utilities are encouraged to adopt similar tariffs."
+],
+"neighbors": [
+[
+"PG&E",
+"CISO:PGAE",
+"Northern California"
+],
+[
+"Southern California Edison",
+"CISO:SCE",
+"Southern California"
+],
+[
+"LADWP",
+"LDWP",
+"Los Angeles"
+]
+],
+"ghi": [
+1.9,
+2.9,
+4.4,
+6.0,
+7.2,
+7.9,
+8.0,
+7.2,
+5.9,
+4.1,
+2.4,
+1.7
+],
+"ghi_label": "Modesto",
+"lat": 37.6,
+"wind_cf": 0.3,
+"wind_note": "CAISO and California wind at Tehachapi and Altamont, about 30% (approximate, inherited from state review).",
+"notes": [
+"Load shape is the BANC balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Tuolumne River (Don Pedro Reservoir) and groundwater.",
+"stress": [
+"High: WRI ranked California among the most water-stressed U.S. states (fifth, 2023)",
+"WRI via Phys.org",
+"https://phys.org/news/2023-08-colorado-river-basin-world-water-stressed.pdf"
+],
+"rights": "Dual system: riparian and prior appropriation (State Water Resources Control Board); groundwater under SGMA basin plans."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"California data center laws (2026)",
+"https://www.ballardspahr.com/insights/alerts-and-articles/2026/09/california-signs-sweeping-data-center-energy-laws"
+]
+],
+"value": [
+"California 2026",
+18430,
+4250
+]
+}
+},
+"19281": {
+"headline": "Turlock Irrigation District has no announced large data center; it is a small Central Valley public utility (water and power).",
+"nerc": [
+"WECC (California)",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"load": "TIDC",
+"dc": [
+[
+"Large data centers announced",
+"None found",
+"Dec 2026",
+"Grid Atlas review",
+"https://www.tid.org/wp-content/uploads/2026/01/TID-LHMP-2026-1-21-26-Sections-1-2-3-and-4-260127-updated.pdf"
+],
+[
+"California data center requests (all utilities)",
+"5,086 MW signed, 9,587 MW applications, 8,604 MW inquiries",
+"Dec 2025",
+"CEC staff",
+"https://www.energy.ca.gov/sites/default/files/2026-08/Data_Center_Data_Collection_and_Forecasting_ada.pdf"
+]
+],
+"policy": [
+"California SB 886 (signed Sep 21, 2026): CPUC must adopt data center tariffs by Jan 1, 2028, with upgrade costs on data centers and a 10-year early-termination fee; publicly owned utilities are encouraged to adopt similar tariffs."
+],
+"neighbors": [
+[
+"PG&E",
+"CISO:PGAE",
+"Northern California"
+],
+[
+"Southern California Edison",
+"CISO:SCE",
+"Southern California"
+],
+[
+"LADWP",
+"LDWP",
+"Los Angeles"
+]
+],
+"ghi": [
+1.9,
+2.9,
+4.4,
+6.0,
+7.2,
+7.9,
+8.0,
+7.2,
+5.9,
+4.1,
+2.4,
+1.7
+],
+"ghi_label": "Turlock",
+"lat": 37.5,
+"wind_cf": 0.3,
+"wind_note": "CAISO and California wind at Tehachapi and Altamont, about 30% (approximate, inherited from state review).",
+"notes": [
+"Load shape is the TID balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Tuolumne River (Don Pedro Reservoir) and groundwater.",
+"stress": [
+"High: WRI ranked California among the most water-stressed U.S. states (fifth, 2023)",
+"WRI via Phys.org",
+"https://phys.org/news/2023-08-colorado-river-basin-world-water-stressed.pdf"
+],
+"rights": "Dual system: riparian and prior appropriation (State Water Resources Control Board); groundwater under SGMA basin plans."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"California data center laws (2026)",
+"https://www.ballardspahr.com/insights/alerts-and-articles/2026/09/california-signs-sweeping-data-center-energy-laws"
+]
+],
+"value": [
+"California 2026",
+18430,
+4250
+]
+}
+},
+"590": {
+"headline": "Anaheim Public Utilities has no announced large data center; Southern California data center growth is mostly smaller urban facilities.",
+"nerc": [
+"WECC (California)",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"load": "CISO:SCE",
+"dc": [
+[
+"Large data centers announced",
+"None found",
+"Dec 2026",
+"Grid Atlas review",
+"https://www.energy.ca.gov/sites/default/files/2026-04/Data_Center_Methodology_Memo_ada.pdf"
+],
+[
+"California data center requests (all utilities)",
+"5,086 MW signed, 9,587 MW applications, 8,604 MW inquiries",
+"Dec 2025",
+"CEC staff",
+"https://www.energy.ca.gov/sites/default/files/2026-08/Data_Center_Data_Collection_and_Forecasting_ada.pdf"
+]
+],
+"policy": [
+"Municipal utility in the CAISO balancing area.",
+"California SB 886 (signed Sep 21, 2026): CPUC must adopt data center tariffs by Jan 1, 2028, with upgrade costs on data centers and a 10-year early-termination fee; publicly owned utilities are encouraged to adopt similar tariffs."
+],
+"neighbors": [
+[
+"PG&E",
+"CISO:PGAE",
+"Northern California"
+],
+[
+"Southern California Edison",
+"CISO:SCE",
+"Southern California"
+],
+[
+"LADWP",
+"LDWP",
+"Los Angeles"
+]
+],
+"ghi": [
+2.9,
+3.7,
+4.9,
+6.1,
+6.6,
+7.0,
+7.3,
+6.8,
+5.7,
+4.4,
+3.3,
+2.7
+],
+"ghi_label": "Anaheim",
+"lat": 33.8,
+"wind_cf": 0.3,
+"wind_note": "CAISO and California wind at Tehachapi and Altamont, about 30% (approximate, inherited from state review).",
+"notes": [
+"Load shape is the CAISO SCE zone, which surrounds the city."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Metropolitan Water District imports and local groundwater.",
+"stress": [
+"High: WRI ranked California among the most water-stressed U.S. states (fifth, 2023)",
+"WRI via Phys.org",
+"https://phys.org/news/2023-08-colorado-river-basin-world-water-stressed.pdf"
+],
+"rights": "Dual system: riparian and prior appropriation (State Water Resources Control Board); groundwater under SGMA basin plans."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"California data center laws (2026)",
+"https://www.ballardspahr.com/insights/alerts-and-articles/2026/09/california-signs-sweeping-data-center-energy-laws"
+]
+],
+"value": [
+"California 2026",
+18430,
+4250
+]
+}
+},
+"16088": {
+"headline": "Riverside Public Utilities has no announced large data center; Southern California data center growth is mostly smaller urban facilities.",
+"nerc": [
+"WECC (California)",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"load": "CISO:SCE",
+"dc": [
+[
+"Large data centers announced",
+"None found",
+"Dec 2026",
+"Grid Atlas review",
+"https://www.energy.ca.gov/sites/default/files/2026-04/Data_Center_Methodology_Memo_ada.pdf"
+],
+[
+"California data center requests (all utilities)",
+"5,086 MW signed, 9,587 MW applications, 8,604 MW inquiries",
+"Dec 2025",
+"CEC staff",
+"https://www.energy.ca.gov/sites/default/files/2026-08/Data_Center_Data_Collection_and_Forecasting_ada.pdf"
+]
+],
+"policy": [
+"Municipal utility in the CAISO balancing area.",
+"California SB 886 (signed Sep 21, 2026): CPUC must adopt data center tariffs by Jan 1, 2028, with upgrade costs on data centers and a 10-year early-termination fee; publicly owned utilities are encouraged to adopt similar tariffs."
+],
+"neighbors": [
+[
+"PG&E",
+"CISO:PGAE",
+"Northern California"
+],
+[
+"Southern California Edison",
+"CISO:SCE",
+"Southern California"
+],
+[
+"LADWP",
+"LDWP",
+"Los Angeles"
+]
+],
+"ghi": [
+2.9,
+3.7,
+4.9,
+6.1,
+6.6,
+7.0,
+7.3,
+6.8,
+5.7,
+4.4,
+3.3,
+2.7
+],
+"ghi_label": "Riverside",
+"lat": 34.0,
+"wind_cf": 0.3,
+"wind_note": "CAISO and California wind at Tehachapi and Altamont, about 30% (approximate, inherited from state review).",
+"notes": [
+"Load shape is the CAISO SCE zone, which surrounds the city."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Metropolitan Water District imports and local groundwater.",
+"stress": [
+"High: WRI ranked California among the most water-stressed U.S. states (fifth, 2023)",
+"WRI via Phys.org",
+"https://phys.org/news/2023-08-colorado-river-basin-world-water-stressed.pdf"
+],
+"rights": "Dual system: riparian and prior appropriation (State Water Resources Control Board); groundwater under SGMA basin plans."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"California data center laws (2026)",
+"https://www.ballardspahr.com/insights/alerts-and-articles/2026/09/california-signs-sweeping-data-center-energy-laws"
+]
+],
+"value": [
+"California 2026",
+18430,
+4250
+]
+}
 }
 }
 }

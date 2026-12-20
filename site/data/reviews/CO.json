@@ -128,6 +128,175 @@
 ]
 ]
 }
+},
+"3989": {
+"headline": "Colorado Springs Utilities has a large-load rate for 10 MW+ customers and faces public pushback over Project Taurus, a proposed data center at a site already wired for 100 MW+.",
+"nerc": [
+"WECC (Colorado)",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"load": "WACM",
+"dc": [
+[
+"Project Taurus",
+"Site with infrastructure for 100 MW+",
+"Apr 2026",
+"CPR News",
+"https://www.cpr.org/2026/04/09/colorado-springs-proposed-data-center-backlash-public-meeting/"
+],
+[
+"Large-load rate threshold",
+"10 MW+; customers pay for infrastructure",
+"2026",
+"Springs Utilities",
+"https://www.csu.org/blog/data-centers-protecting-customers"
+]
+],
+"policy": [
+"Large water users need a water study before service.",
+"Colorado PUC adopted large-load tariff guidelines for Xcel (Dec 2026); municipal utilities set their own."
+],
+"neighbors": [
+[
+"Xcel Energy Colorado",
+"PSCO",
+"Front Range"
+],
+[
+"Black Hills Colorado",
+"WACM",
+"Pueblo"
+],
+[
+"Tri-State members",
+"WACM",
+"Rural Colorado"
+]
+],
+"ghi": [
+2.8,
+3.7,
+5.0,
+6.0,
+6.6,
+7.3,
+7.1,
+6.3,
+5.4,
+4.1,
+3.0,
+2.5
+],
+"ghi_label": "Colorado Springs",
+"lat": 38.8,
+"wind_cf": 0.38,
+"wind_note": "Eastern plains wind, about 38% (approximate).",
+"notes": [
+"Load shape is WACM (approximate; Springs Utilities joined SPP)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Transmountain Colorado River diversions and Arkansas River; large water users need a study.",
+"stress": [
+"High: all seven Colorado River states face high or extremely high stress (WRI, 2023)",
+"WRI via Phys.org",
+"https://phys.org/news/2023-08-colorado-river-basin-world-water-stressed.pdf"
+],
+"rights": "Prior appropriation, decided in water courts."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"Springs Utilities large-load rate",
+"https://www.aol.com/articles/springs-utilities-talks-potential-data-011356528.html"
+]
+],
+"value": [
+"Colorado 2026",
+2960,
+1200
+]
+}
+},
+"9336": {
+"headline": "Intermountain Rural Electric Association (south Denver suburbs and foothills) has no announced large data center; Colorado\u2019s data center growth centers on Xcel territory in the Denver metro.",
+"nerc": [
+"WECC (Colorado)",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"load": "PSCO",
+"dc": [
+[
+"Large data centers announced",
+"None found",
+"Dec 2026",
+"Colorado Sun (60 Colorado data centers, 49 in Denver area)",
+"https://coloradosun.com/?p=467146"
+]
+],
+"policy": [
+"Colorado PUC adopted Xcel large-load tariff guidelines (Dec 2026); co-op boards set their own."
+],
+"neighbors": [
+[
+"Xcel Energy Colorado",
+"PSCO",
+"Front Range"
+],
+[
+"Black Hills Colorado",
+"WACM",
+"Pueblo"
+],
+[
+"Tri-State members",
+"WACM",
+"Rural Colorado"
+]
+],
+"ghi": [
+2.8,
+3.7,
+5.0,
+6.0,
+6.6,
+7.3,
+7.1,
+6.3,
+5.4,
+4.1,
+3.0,
+2.5
+],
+"ghi_label": "Douglas County",
+"lat": 39.4,
+"wind_cf": 0.38,
+"wind_note": "Eastern plains wind, about 38% (approximate).",
+"notes": [
+"Load shape is Public Service Co. of Colorado (approximate)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Denver Basin aquifers (non-renewable) and South Platte.",
+"stress": [
+"High: all seven Colorado River states face high or extremely high stress (WRI, 2023)",
+"WRI via Phys.org",
+"https://phys.org/news/2023-08-colorado-river-basin-world-water-stressed.pdf"
+],
+"rights": "Prior appropriation, decided in water courts."
+},
+"land": {
+"sites": [],
+"rules": [],
+"value": [
+"Colorado 2026",
+2960,
+1200
+]
+}
 }
 }
 }

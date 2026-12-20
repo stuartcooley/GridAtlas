@@ -122,6 +122,90 @@
 ]
 ]
 }
+},
+"19497": {
+"headline": "United Illuminating (New Haven\u2013Bridgeport) has no proposed hyperscale data center; Connecticut lawmakers considered requiring UI and Eversource to file tariffs for 50 MW+ loads.",
+"nerc": [
+"NPCC-New England",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"load": "ISNE:4004",
+"dc": [
+[
+"Hyperscale proposals in Connecticut",
+"None formally proposed or signed",
+"2026",
+"Hartford Business Journal",
+"https://hartfordbusiness.com/article/under-study-developers-explore-hyperscale-data-centers-in-ct-despite-pushback/"
+]
+],
+"policy": [
+"HB 5469 (2026) would require UI and Eversource large-load tariffs for 50 MW+ customers.",
+"Connecticut offers sales and property tax waivers for qualifying data centers."
+],
+"neighbors": [
+[
+"Eversource CT",
+"ISNE:4004",
+"Rest of Connecticut"
+],
+[
+"ISO-NE",
+"ISNE",
+"Regional market"
+],
+[
+"NYISO",
+"NYIS",
+"West"
+]
+],
+"ghi": [
+1.9,
+2.8,
+3.9,
+4.8,
+5.5,
+5.8,
+5.8,
+5.1,
+4.2,
+3.0,
+2.0,
+1.6
+],
+"ghi_label": "New Haven",
+"lat": 41.3,
+"wind_cf": 0,
+"wind_note": "Little onshore wind.",
+"notes": [
+"Load shape is ISO-NE Connecticut zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Regional water authorities (South Central CT RWA, Aquarion).",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian with DEEP diversion permits."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"HB 5469 analysis",
+"https://prdext2.cga.ct.gov/2026/ba/pdf/2026HB-05469-R000421-BA.pdf"
+]
+],
+"value": [
+"Connecticut 2026",
+23200,
+13000
+]
+}
 }
 }
 }

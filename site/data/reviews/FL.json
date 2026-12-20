@@ -122,6 +122,968 @@
 ]
 ]
 }
+},
+"6455": {
+"headline": "Duke Energy Florida has no large-load customer yet; the PSC rejected its data center tariff in November 2026 under the new state law, so Duke must refile.",
+"nerc": [
+"SERC-Florida Peninsula",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"load": "FPC",
+"dc": [
+[
+"Large-load customers served",
+"None (Duke statement)",
+"Oct 2026",
+"Spectrum News",
+"https://spectrumlocalnews.com/product-pages/nyc/news/2026/10/01/tampa-electric-files-plan-to-protect-customers-from-data-center-costs"
+],
+[
+"Large-load tariff",
+"Rejected by PSC; refiling required",
+"Nov 2026",
+"WUSF",
+"https://wusf.org/politics-issues/2026-11-04/regulators-reject-dukes-data-center-rate-structure"
+]
+],
+"policy": [
+"Residents in Citrus County organized against a proposed data center (May 2026).",
+"Florida SB 484 (effective Jul 1, 2026): utilities had to file large-load tariffs (50 MW+) by Oct 1, 2026 so data centers bear their full cost of service; it also sets data center water-permit rules."
+],
+"neighbors": [
+[
+"FPL",
+"FPL",
+"South and east Florida"
+],
+[
+"Duke Energy Florida",
+"FPC",
+"Central and west"
+],
+[
+"Seminole Electric (co-op G&T)",
+"SEC",
+"Co-op wholesale"
+]
+],
+"ghi": [
+3.6,
+4.4,
+5.4,
+6.3,
+6.2,
+5.8,
+6.0,
+5.7,
+5.1,
+4.5,
+3.8,
+3.4
+],
+"ghi_label": "St. Petersburg / Orlando",
+"lat": 28.5,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape is the Duke Energy Florida (FPC) balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Floridan aquifer; SB 484 requires reclaimed water for large data centers where available.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Regulated riparian: consumptive use permits from the five water management districts or DEP."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"SB 484 summary",
+"https://flsenate.gov/Session/Bill/2026/484/Analyses/2026s00484.ca.PDF"
+]
+],
+"value": [
+"Florida 2026",
+11100,
+7650
+]
+}
+},
+"18454": {
+"headline": "Tampa Electric serves no large-load customers yet but reports interest; its SB 484 tariff would require 20-year contracts and exit fees.",
+"nerc": [
+"SERC-Florida Peninsula",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"load": "TEC",
+"dc": [
+[
+"Large-load customers served",
+"None; interest from data centers",
+"Oct 2026",
+"FOX 13",
+"https://www.fox13news.com/news/teco-files-state-plan-protect-power-customers-from-data-centers"
+],
+[
+"Tariff terms filed",
+"Contracts of at least 20 years; early-termination penalties",
+"Oct 2026",
+"ABC Action News",
+"https://www.tampabay28.com/news/local-news/tampa-metro-west-hillsborough-county/teco-proposes-sweeping-safeguards-as-florida-prepares-for-data-center-growth"
+]
+],
+"policy": [
+"Florida SB 484 (effective Jul 1, 2026): utilities had to file large-load tariffs (50 MW+) by Oct 1, 2026 so data centers bear their full cost of service; it also sets data center water-permit rules."
+],
+"neighbors": [
+[
+"FPL",
+"FPL",
+"South and east Florida"
+],
+[
+"Duke Energy Florida",
+"FPC",
+"Central and west"
+],
+[
+"Seminole Electric (co-op G&T)",
+"SEC",
+"Co-op wholesale"
+]
+],
+"ghi": [
+3.6,
+4.4,
+5.4,
+6.3,
+6.2,
+5.8,
+6.0,
+5.7,
+5.1,
+4.5,
+3.8,
+3.4
+],
+"ghi_label": "Tampa",
+"lat": 28.0,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape is the Tampa Electric balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Floridan aquifer; SB 484 requires reclaimed water for large data centers where available.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Regulated riparian: consumptive use permits from the five water management districts or DEP."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"SB 484 summary",
+"https://flsenate.gov/Session/Bill/2026/484/Analyses/2026s00484.ca.PDF"
+]
+],
+"value": [
+"Florida 2026",
+11100,
+7650
+]
+}
+},
+"9617": {
+"headline": "JEA has fielded about 50 data center inquiries but says it lacks electric and water capacity for a hyperscale site today; a 50 MW+ rate class is being developed into 2027.",
+"nerc": [
+"SERC-Florida Peninsula",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"load": "JEA",
+"dc": [
+[
+"Data center inquiries",
+"~50; none under evaluation",
+"Oct 2026",
+"News4JAX",
+"https://www.news4jax.com/news/local/2026/10/07/jacksonville-city-council-members-jea-planners-answer-residents-data-center-questions/"
+],
+[
+"Hyperscale readiness",
+"Not ready; would need a new substation",
+"Oct 2026",
+"News4JAX",
+"https://www.news4jax.com/news/local/2026/10/07/jea-has-received-inquiries-about-large-data-centers-could-jacksonville-handle-one/"
+]
+],
+"policy": [
+"JEA is a municipal utility (City of Jacksonville); new combined cycle at St. Johns River Power Park sought in 2026.",
+"Florida SB 484 (effective Jul 1, 2026): utilities had to file large-load tariffs (50 MW+) by Oct 1, 2026 so data centers bear their full cost of service; it also sets data center water-permit rules."
+],
+"neighbors": [
+[
+"FPL",
+"FPL",
+"South and east Florida"
+],
+[
+"Duke Energy Florida",
+"FPC",
+"Central and west"
+],
+[
+"Seminole Electric (co-op G&T)",
+"SEC",
+"Co-op wholesale"
+]
+],
+"ghi": [
+3.6,
+4.4,
+5.4,
+6.3,
+6.2,
+5.8,
+6.0,
+5.7,
+5.1,
+4.5,
+3.8,
+3.4
+],
+"ghi_label": "Jacksonville",
+"lat": 30.3,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape is the JEA balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Floridan aquifer; SB 484 requires reclaimed water for large data centers where available.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Regulated riparian: consumptive use permits from the five water management districts or DEP."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"SB 484 summary",
+"https://flsenate.gov/Session/Bill/2026/484/Analyses/2026s00484.ca.PDF"
+]
+],
+"value": [
+"Florida 2026",
+11100,
+7650
+]
+}
+},
+"7801": {
+"headline": "Gulf Power is now FPL\u2019s Northwest Florida division; FPL says its 2026\u201329 rates already make data centers pay 100% of new generation, and NextEra expects 8 GW of large-load demand at FPL by 2032.",
+"nerc": [
+"SERC-Florida Peninsula",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"load": "FPL",
+"dc": [
+[
+"FPL large-load outlook",
+"8 GW by 2032",
+"2026",
+"DCD",
+"https://www.datacenterdynamics.com/en/news/nextera-raises-data-center-forecast-to-8gw-by-2032-at-florida-subsidiary-fpl/"
+],
+[
+"FPL large-load rules",
+"Applicant funds study and 100% of new generation",
+"Oct 2026",
+"WUSF",
+"https://wusf.org/text/politics-issues/2026-10-04/fpl-tells-regulators-rate-structure-complies-with-data-center-law"
+]
+],
+"policy": [
+"Florida SB 484 (effective Jul 1, 2026): utilities had to file large-load tariffs (50 MW+) by Oct 1, 2026 so data centers bear their full cost of service; it also sets data center water-permit rules."
+],
+"neighbors": [
+[
+"FPL",
+"FPL",
+"South and east Florida"
+],
+[
+"Duke Energy Florida",
+"FPC",
+"Central and west"
+],
+[
+"Seminole Electric (co-op G&T)",
+"SEC",
+"Co-op wholesale"
+]
+],
+"ghi": [
+3.6,
+4.4,
+5.4,
+6.3,
+6.2,
+5.8,
+6.0,
+5.7,
+5.1,
+4.5,
+3.8,
+3.4
+],
+"ghi_label": "Pensacola",
+"lat": 30.4,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"EIA still lists Gulf Power separately; load shape uses the FPL balancing area (approximate for the Panhandle)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Sand-and-gravel and Floridan aquifers.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Regulated riparian: consumptive use permits from the five water management districts or DEP."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"SB 484 summary",
+"https://flsenate.gov/Session/Bill/2026/484/Analyses/2026s00484.ca.PDF"
+]
+],
+"value": [
+"Florida 2026",
+11100,
+7650
+]
+}
+},
+"14610": {
+"headline": "Orlando Utilities Commission has no announced data center; DOE ordered it to keep a Stanton coal unit running in 2026, citing data center demand nationally.",
+"nerc": [
+"SERC-Florida Peninsula",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"load": "FMPP",
+"dc": [
+[
+"Large data centers announced",
+"None found",
+"Dec 2026",
+"Central Florida Public Media",
+"https://www.cfpublic.org/environment/2026-06-08/energy-secretary-orders-ouc-to-keep-a-coal-fired-power-plant-running"
+],
+[
+"DOE 202(c) order",
+"Stanton Unit 1 retirement halted",
+"Jun 2026",
+"Central Florida Public Media",
+"https://www.cfpublic.org/environment/2026-06-08/energy-secretary-orders-ouc-to-keep-a-coal-fired-power-plant-running"
+]
+],
+"policy": [
+"Florida SB 484 (effective Jul 1, 2026): utilities had to file large-load tariffs (50 MW+) by Oct 1, 2026 so data centers bear their full cost of service; it also sets data center water-permit rules."
+],
+"neighbors": [
+[
+"FPL",
+"FPL",
+"South and east Florida"
+],
+[
+"Duke Energy Florida",
+"FPC",
+"Central and west"
+],
+[
+"Seminole Electric (co-op G&T)",
+"SEC",
+"Co-op wholesale"
+]
+],
+"ghi": [
+3.6,
+4.4,
+5.4,
+6.3,
+6.2,
+5.8,
+6.0,
+5.7,
+5.1,
+4.5,
+3.8,
+3.4
+],
+"ghi_label": "Orlando",
+"lat": 28.5,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape is the Florida Municipal Power Pool balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Floridan aquifer; SB 484 requires reclaimed water for large data centers where available.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Regulated riparian: consumptive use permits from the five water management districts or DEP."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"SB 484 summary",
+"https://flsenate.gov/Session/Bill/2026/484/Analyses/2026s00484.ca.PDF"
+]
+],
+"value": [
+"Florida 2026",
+11100,
+7650
+]
+}
+},
+"20885": {
+"headline": "Withlacoochee River Electric Cooperative has no announced large data center; Florida had no operating hyperscale data center as of early 2026.",
+"nerc": [
+"SERC-Florida Peninsula",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"load": "SEC",
+"dc": [
+[
+"Large data centers announced",
+"None found",
+"Dec 2026",
+"WUSF",
+"https://www.wusf.org/text/environment/2026-02-16/proposals-massive-data-centers-across-florida-are-local-governments-prepared"
+]
+],
+"policy": [
+"Co-op boards set their own large-load terms; wholesale supply comes from Seminole Electric.",
+"Florida SB 484 (effective Jul 1, 2026): utilities had to file large-load tariffs (50 MW+) by Oct 1, 2026 so data centers bear their full cost of service; it also sets data center water-permit rules."
+],
+"neighbors": [
+[
+"FPL",
+"FPL",
+"South and east Florida"
+],
+[
+"Duke Energy Florida",
+"FPC",
+"Central and west"
+],
+[
+"Seminole Electric (co-op G&T)",
+"SEC",
+"Co-op wholesale"
+]
+],
+"ghi": [
+3.6,
+4.4,
+5.4,
+6.3,
+6.2,
+5.8,
+6.0,
+5.7,
+5.1,
+4.5,
+3.8,
+3.4
+],
+"ghi_label": "Dade City / Brooksville",
+"lat": 28.4,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape is the Seminole Electric balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Floridan aquifer; SB 484 requires reclaimed water for large data centers where available.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Regulated riparian: consumptive use permits from the five water management districts or DEP."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"SB 484 summary",
+"https://flsenate.gov/Session/Bill/2026/484/Analyses/2026s00484.ca.PDF"
+]
+],
+"value": [
+"Florida 2026",
+11100,
+7650
+]
+}
+},
+"10857": {
+"headline": "Lee County Electric Cooperative has no announced large data center; Florida had no operating hyperscale data center as of early 2026.",
+"nerc": [
+"SERC-Florida Peninsula",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"load": "FPL",
+"dc": [
+[
+"Large data centers announced",
+"None found",
+"Dec 2026",
+"WUSF",
+"https://www.wusf.org/text/environment/2026-02-16/proposals-massive-data-centers-across-florida-are-local-governments-prepared"
+]
+],
+"policy": [
+"LCEC buys wholesale power under contract; its board sets large-load terms.",
+"Florida SB 484 (effective Jul 1, 2026): utilities had to file large-load tariffs (50 MW+) by Oct 1, 2026 so data centers bear their full cost of service; it also sets data center water-permit rules."
+],
+"neighbors": [
+[
+"FPL",
+"FPL",
+"South and east Florida"
+],
+[
+"Duke Energy Florida",
+"FPC",
+"Central and west"
+],
+[
+"Seminole Electric (co-op G&T)",
+"SEC",
+"Co-op wholesale"
+]
+],
+"ghi": [
+3.6,
+4.4,
+5.4,
+6.3,
+6.2,
+5.8,
+6.0,
+5.7,
+5.1,
+4.5,
+3.8,
+3.4
+],
+"ghi_label": "Fort Myers",
+"lat": 26.6,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape is the FPL balancing area (approximate)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Floridan aquifer; SB 484 requires reclaimed water for large data centers where available.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Regulated riparian: consumptive use permits from the five water management districts or DEP."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"SB 484 summary",
+"https://flsenate.gov/Session/Bill/2026/484/Analyses/2026s00484.ca.PDF"
+]
+],
+"value": [
+"Florida 2026",
+11100,
+7650
+]
+}
+},
+"18304": {
+"headline": "SECO Energy (Sumter Electric) has no announced large data center; Florida had no operating hyperscale data center as of early 2026.",
+"nerc": [
+"SERC-Florida Peninsula",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"load": "SEC",
+"dc": [
+[
+"Large data centers announced",
+"None found",
+"Dec 2026",
+"WUSF",
+"https://www.wusf.org/text/environment/2026-02-16/proposals-massive-data-centers-across-florida-are-local-governments-prepared"
+]
+],
+"policy": [
+"Co-op boards set their own large-load terms; wholesale supply comes from Seminole Electric.",
+"Florida SB 484 (effective Jul 1, 2026): utilities had to file large-load tariffs (50 MW+) by Oct 1, 2026 so data centers bear their full cost of service; it also sets data center water-permit rules."
+],
+"neighbors": [
+[
+"FPL",
+"FPL",
+"South and east Florida"
+],
+[
+"Duke Energy Florida",
+"FPC",
+"Central and west"
+],
+[
+"Seminole Electric (co-op G&T)",
+"SEC",
+"Co-op wholesale"
+]
+],
+"ghi": [
+3.6,
+4.4,
+5.4,
+6.3,
+6.2,
+5.8,
+6.0,
+5.7,
+5.1,
+4.5,
+3.8,
+3.4
+],
+"ghi_label": "Sumterville",
+"lat": 28.7,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape is the Seminole Electric balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Floridan aquifer; SB 484 requires reclaimed water for large data centers where available.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Regulated riparian: consumptive use permits from the five water management districts or DEP."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"SB 484 summary",
+"https://flsenate.gov/Session/Bill/2026/484/Analyses/2026s00484.ca.PDF"
+]
+],
+"value": [
+"Florida 2026",
+11100,
+7650
+]
+}
+},
+"3757": {
+"headline": "Clay Electric Cooperative has no announced large data center; Florida had no operating hyperscale data center as of early 2026.",
+"nerc": [
+"SERC-Florida Peninsula",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"load": "SEC",
+"dc": [
+[
+"Large data centers announced",
+"None found",
+"Dec 2026",
+"WUSF",
+"https://www.wusf.org/text/environment/2026-02-16/proposals-massive-data-centers-across-florida-are-local-governments-prepared"
+]
+],
+"policy": [
+"Co-op boards set their own large-load terms; wholesale supply comes from Seminole Electric.",
+"Florida SB 484 (effective Jul 1, 2026): utilities had to file large-load tariffs (50 MW+) by Oct 1, 2026 so data centers bear their full cost of service; it also sets data center water-permit rules."
+],
+"neighbors": [
+[
+"FPL",
+"FPL",
+"South and east Florida"
+],
+[
+"Duke Energy Florida",
+"FPC",
+"Central and west"
+],
+[
+"Seminole Electric (co-op G&T)",
+"SEC",
+"Co-op wholesale"
+]
+],
+"ghi": [
+3.6,
+4.4,
+5.4,
+6.3,
+6.2,
+5.8,
+6.0,
+5.7,
+5.1,
+4.5,
+3.8,
+3.4
+],
+"ghi_label": "Keystone Heights",
+"lat": 29.8,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape is the Seminole Electric balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Floridan aquifer; SB 484 requires reclaimed water for large data centers where available.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Regulated riparian: consumptive use permits from the five water management districts or DEP."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"SB 484 summary",
+"https://flsenate.gov/Session/Bill/2026/484/Analyses/2026s00484.ca.PDF"
+]
+],
+"value": [
+"Florida 2026",
+11100,
+7650
+]
+}
+},
+"10623": {
+"headline": "Lakeland Electric has only one small data center (under 0.5 MW); the city adopted a one-year moratorium on 50 MW+ users in August 2026 and is hiring a consultant to write rules.",
+"nerc": [
+"SERC-Florida Peninsula",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"load": "FMPP",
+"dc": [
+[
+"Moratorium",
+"One year on new data centers and 50 MW+ users",
+"Aug 2026",
+"WUSF",
+"https://wusf.org/text/politics-issues/2026-08-03/lakeland-approves-one-year-moratorium-on-data-centers"
+],
+[
+"Existing data center load",
+"One, under 0.5 MW",
+"Aug 2026",
+"WUSF",
+"https://wusf.org/text/politics-issues/2026-08-03/lakeland-approves-one-year-moratorium-on-data-centers"
+]
+],
+"policy": [
+"Florida SB 484 (effective Jul 1, 2026): utilities had to file large-load tariffs (50 MW+) by Oct 1, 2026 so data centers bear their full cost of service; it also sets data center water-permit rules."
+],
+"neighbors": [
+[
+"FPL",
+"FPL",
+"South and east Florida"
+],
+[
+"Duke Energy Florida",
+"FPC",
+"Central and west"
+],
+[
+"Seminole Electric (co-op G&T)",
+"SEC",
+"Co-op wholesale"
+]
+],
+"ghi": [
+3.6,
+4.4,
+5.4,
+6.3,
+6.2,
+5.8,
+6.0,
+5.7,
+5.1,
+4.5,
+3.8,
+3.4
+],
+"ghi_label": "Lakeland",
+"lat": 28.0,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape is the Florida Municipal Power Pool balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Floridan aquifer; SB 484 requires reclaimed water for large data centers where available.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Regulated riparian: consumptive use permits from the five water management districts or DEP."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"SB 484 summary",
+"https://flsenate.gov/Session/Bill/2026/484/Analyses/2026s00484.ca.PDF"
+]
+],
+"value": [
+"Florida 2026",
+11100,
+7650
+]
+}
+},
+"18445": {
+"headline": "City of Tallahassee Utilities has no announced large data center.",
+"nerc": [
+"SERC-Florida Peninsula",
+"Unconfirmed \u2014 check the 2025 LTRA map"
+],
+"load": "TAL",
+"dc": [
+[
+"Large data centers announced",
+"None found",
+"Dec 2026",
+"Florida PSC 2026 Ten-Year Site Plan review",
+"https://www.psc.state.fl.us/library/filings/2026/03723-2026/03723-2026.pdf"
+]
+],
+"policy": [
+"Municipal utility; the City Commission sets rates.",
+"Florida SB 484 (effective Jul 1, 2026): utilities had to file large-load tariffs (50 MW+) by Oct 1, 2026 so data centers bear their full cost of service; it also sets data center water-permit rules."
+],
+"neighbors": [
+[
+"FPL",
+"FPL",
+"South and east Florida"
+],
+[
+"Duke Energy Florida",
+"FPC",
+"Central and west"
+],
+[
+"Seminole Electric (co-op G&T)",
+"SEC",
+"Co-op wholesale"
+]
+],
+"ghi": [
+3.6,
+4.4,
+5.4,
+6.3,
+6.2,
+5.8,
+6.0,
+5.7,
+5.1,
+4.5,
+3.8,
+3.4
+],
+"ghi_label": "Tallahassee",
+"lat": 30.4,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape is the City of Tallahassee balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Floridan aquifer wells.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Regulated riparian: consumptive use permits from the five water management districts or DEP."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"SB 484 summary",
+"https://flsenate.gov/Session/Bill/2026/484/Analyses/2026s00484.ca.PDF"
+]
+],
+"value": [
+"Florida 2026",
+11100,
+7650
+]
+}
 }
 }
 }
