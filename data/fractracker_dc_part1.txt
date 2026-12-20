@@ -1,0 +1,809 @@
+Prudhoe Bay|AK|70.18|-148.44|O|120|
+Stak Energy|AK|69.90|-148.81|P|3000|2028
+Google|AL|34.92|-85.74|O||
+Meta|AL|34.84|-86.63|O||
+DC Blox|AL|34.71|-86.69|O||
+US Space Command|AL|34.65|-86.66|P||2031
+DC Blox|AL|33.50|-86.82|O||
+BHM01 Nebius|AL|33.43|-86.88|P|300|
+Project Marvel|AL|33.34|-87.03|P|1200|2032
+Western Hospitality Partners|AL|33.34|-86.34|P|500|
+Wilsonville|AL|33.26|-86.50|P|1108|
+Applied Digital Delta Forge 2|AL|33.22|-87.28|P|210|2028
+Montgomery Meta|AL|32.28|-86.33|A|200|
+Beacon|AL|31.12|-88.03|P||2027
+Edged "Project Gateway"|AL|30.74|-88.07|P|8|2026
+Harrison|AR|36.21|-93.08|O||
+Clarksville ARK1|AR|35.45|-93.45|A|432|
+Brightspeed|AR|35.28|-93.14|O||
+Google Project Pyramid|AR|35.12|-90.21|A||
+ForgeLight Ventures|AR|35.01|-92.55|P||
+Little Rock Port "Project Boar"|AR|34.72|-92.17|P||
+Project Leo|AR|34.62|-92.27|P|1000|2027
+Grant County|AR|34.31|-92.40|P|500|2028
+Page|AZ|36.90|-111.48|P||
+Aligned|AZ|33.66|-112.11|O|180|
+Aligned Waddell|AZ|33.58|-112.45|A||
+Takanock|AZ|33.57|-112.37|P|700|2028
+PHX1|AZ|33.56|-112.11|O|4|
+Expedient|AZ|33.56|-112.11|O|2|
+Arizona Land Consulting Co.|AZ|33.50|-112.78|P|1500|
+QTS|AZ|33.46|-112.00|O|42|
+QTS|AZ|33.45|-112.07|O|32|
+Vantage|AZ|33.45|-112.37|A|176|
+Compass|AZ|33.44|-112.38|A||
+Stream|AZ|33.42|-112.36|A|200|
+Prime|AZ|33.41|-112.31|A|240|
+Goodyear Microsoft|AZ|33.41|-112.37|E||
+Tract Phoenix|AZ|33.41|-112.71|A||
+Meta|AZ|33.35|-111.67|A||
+NTT|AZ|33.35|-111.61|O|240|
+Apple|AZ|33.35|-111.60|O||
+Mesa Amazon 2|AZ|33.34|-111.60|P||
+Edged Mesa|AZ|33.34|-111.64|O|36|
+MD-PHX1|AZ|33.31|-111.98|P|180|
+Mesa Amazon 1|AZ|33.30|-111.61|P||
+NTT|AZ|33.30|-111.61|A|200|
+H5|AZ|33.28|-111.89|O|26|
+Maricopa|AZ|33.19|-112.67|P||
+Vermaland|AZ|32.55|-111.45|P|3000|
+Project Blue Marana|AZ|32.49|-111.29|P|600|2027
+Davis-Monthan Air Force Base|AZ|32.16|-110.86|P||
+Project Blue Tucson|AZ|32.05|-110.78|A||
+EdgeConneX Edge|CA|38.59|-121.28|O|3|
+Project North Bay Solutions|CA|38.30|-121.94|P|150|2029
+Buena Vista Biomass Power site|CA|38.28|-120.92|P|41|
+Global Stack - Solano County Fairg|CA|38.14|-122.23|P||
+AVAIO Perseus|CA|38.01|-121.91|A|99|2027
+Nautilus Data Technology|CA|37.96|-121.37|O||
+Former Oakland Scientific Facility|CA|37.81|-122.27|P|20|
+Proposed|CA|37.78|-122.41|R||
+NetworkOcean|CA|37.73|-122.33|O|20|
+Global Stack - Cow Palace|CA|37.71|-122.42|P||
+Guadalupe Quarry Redevelopment Pro|CA|37.69|-122.42|P||
+NorthPoint|CA|37.65|-121.02|P||
+Global Stack - San Mateo County Ev|CA|37.55|-122.30|P||
+Prologis|CA|37.42|-121.94|P|396|
+Microsoft Alviso|CA|37.42|-121.93|A|48|2028
+Nvidia|CA|37.42|-121.95|A|20|
+Menlo Equities e|CA|37.40|-122.03|P|49|
+ECL|CA|37.40|-122.05|O||
+EdgeCore|CA|37.38|-121.97|O|72|
+Cerebras Systems|CA|37.38|-121.99|O||
+LBA Realty|CA|37.38|-121.94|P||
+Colovore SJC02|CA|37.38|-121.95|O||
+Colovore SJC01|CA|37.38|-121.95|O||
+Digital Realty SJC14|CA|37.38|-121.96|P|9|
+CoreSite SV9|CA|37.37|-121.97|P|34|
+Walsh Bowers Technology Center: Co|CA|37.37|-121.98|E|72|2030
+Digital Realty SJC37|CA|37.37|-121.95|A|100|2027
+EdgeConneX Edge Santa Clara|CA|37.36|-121.96|O||
+Global Stack - Santa Clara County|CA|37.30|-121.85|P||
+Prologis|CA|37.26|-121.79|P|99|2028
+Equinix|CA|37.23|-121.78|A|40|
+Blackstart Digital|CA|37.21|-121.81|P||
+AWS Gilroy|CA|37.02|-121.56|A|98|2026
+Global Stack - Tulare County Fairg|CA|36.20|-119.34|P|10|
+Inyokern|CA|35.65|-117.81|P|99|2028
+Beacon|CA|35.27|-119.40|P|275|
+Edwards AFB|CA|34.91|-117.93|P||
+Global Stack - Ventura County Fair|CA|34.28|-119.30|P||
+AWS|CA|34.17|-118.09|P||
+Digital|CA|34.00|-118.23|P|32|
+Coachella Valley Technology|CA|33.67|-116.13|P|600|
+Imperial|CA|32.82|-115.56|A|330|2027
+Sterling|CO|40.85|-103.45|P|2000|
+Global AI|CO|40.46|-104.87|P|24|
+Cielo Hudson|CO|40.10|-104.61|P|750|
+Vantage Aurora campus (Trident / C|CO|39.79|-104.70|P|500|
+CoreSite DE3|CO|39.79|-104.96|A|75|2026
+CoreSite DE1|CO|39.75|-105.00|O||
+CoreSite DE2|CO|39.75|-104.98|O||
+Denver 1 QTS|CO|39.73|-104.71|A|177|
+DEN1|CO|39.58|-104.84|O|2|
+Colorado Springs|CO|39.00|-104.79|O|5|
+Project Taurus|CO|38.89|-104.86|A|50|
+Flexential Denver - Parker|CO|39.56|-104.81|A|50|2027
+Atlas Capital Group|CT|41.88|-72.74|P||
+Bristol Technology Center|CT|41.67|-72.93|P|4|
+GotSpace|CT|41.56|-72.17|P||
+The Newark Project|DE|39.68|-75.72|P||
+Frightland|DE|39.53|-75.65|P||
+Jacksonville|FL|30.25|-81.58|P||
+HostDime|FL|28.61|-81.39|P||
+Project Swan|FL|28.03|-82.01|P||
+H5|FL|27.95|-82.46|P||
+Fort Meade|FL|27.79|-81.82|A||
+Iron Mountain|FL|25.89|-80.25|A|16|
+|GA|34.76|-84.97|O||
+Core Scientific Dalton 1 & 2|GA|34.71|-84.95|O|195|
+Dalton 3|GA|34.70|-84.95|P|142|
+Core Scientific|GA|34.69|-84.94|O|195|
+CORE DALTON 4|GA|34.68|-84.94|P||
+|GA|34.48|-84.97|P||
+Project Sassy|GA|34.38|-85.03|P|200|
+Project Firecracker ATL80|GA|34.30|-85.31|P|422|2032
+Rome|GA|34.30|-85.31|P||
+Project Gracie (Atlas Development)|GA|34.27|-85.30|P||
+Atlas Battey Business Complex|GA|34.27|-85.30|P|900|
+Kingston Technology Hub|GA|34.25|-84.91|P|150|2030
+Northern Data|GA|34.24|-83.55|P|180|2027
+Project Indo|GA|34.24|-84.80|P|200|2032
+Project Turbo|GA|34.23|-83.78|P||2027
+Switch|GA|34.11|-84.79|P||
+Project Bunkhouse|GA|34.10|-84.92|P|1830|
+Carrier Connect Data Solutions|GA|34.10|-84.24|P|4|
+Atlanta-Alpharetta|GA|34.09|-84.25|O|6|
+AT&T|GA|34.09|-84.28|O|11|
+Alpharetta GA1|GA|34.06|-84.27|O|4|
+ATL2|GA|34.06|-84.27|O|12|
+Atlanta Suwanee DC2|GA|34.04|-84.06|O|30|
+QTS Suwanee|GA|34.04|-84.06|O||
+ATL1 - Atlanta|GA|34.04|-84.06|O|12|
+Atlanta Suwanee DC1|GA|34.04|-84.06|O|26|
+Marietta|GA|33.99|-84.55|P|180|
+Grindcap|GA|33.99|-84.55|P|108|
+Athens Shoals Crossing|GA|33.99|-83.30|P||
+Athens Studio|GA|33.97|-83.32|P||
+Atlanta-Norcross|GA|33.95|-84.20|O|2|
+Equinix Atlanta AT5|GA|33.94|-84.23|O||
+ATL1|GA|33.93|-84.33|O|15|
+Prime Storage|GA|33.93|-84.49|P|18|
+Atlanta AT2|GA|33.93|-84.48|O|2|
+Lumen Doraville 1|GA|33.91|-84.24|O||
+Equinix Atlanta AT4|GA|33.90|-84.45|O|12|
+Coloblox SMY1|GA|33.89|-84.47|O||
+Marrietta|GA|33.88|-84.47|O||
+Smyrna GA2|GA|33.84|-84.52|O|4|
+Colo@ Atlanta #3|GA|33.84|-84.37|O|3|
+Windstream Atlanta|GA|33.84|-84.33|O|75|
+Verizon Atlanta|GA|33.83|-84.50|O|1|
+Edged ATL01-1|GA|33.81|-84.45|O|27|
+Edged ATL01-2|GA|33.81|-84.45|O|100|
+Edged ATL01-3|GA|33.81|-84.45|O|42|
+Atlanta Metro DC4|GA|33.78|-84.42|O||
+Sungard Availability Services Atla|GA|33.78|-84.39|O||
+Atlanta Metro DC3|GA|33.78|-84.42|O||
+Atlanta Metro DC2|GA|33.78|-84.42|O|74|
+QTS Atlanta Metro|GA|33.78|-84.42|O|275|
+Atlanta Metro DC1|GA|33.78|-84.42|O|70|
+DataBank ATL1 Midtown Atlanta|GA|33.78|-84.39|O|14|
+DataBank ATL1|GA|33.78|-84.39|O|10|
+H5 Atlanta|GA|33.77|-84.38|O|8|
+T5 @ Atlanta III|GA|33.76|-84.60|O|300|
+Southern Telecom Atlanta|GA|33.76|-84.39|O|1|
+ATL2 Colo|GA|33.76|-84.39|O|3|
+Atlanta ATL14|GA|33.76|-84.39|O|4|
+STACK Atlanta ATL02|GA|33.76|-84.60|A|160|
+Equinix Atlanta AT1|GA|33.76|-84.39|O|4|
+Lumen Atlanta 2|GA|33.76|-84.39|O||
+Switch Atlanta: The Keep|GA|33.76|-84.60|O|150|
+Atlanta AT1|GA|33.76|-84.39|O|10|
+ATLDC 55 Marietta|GA|33.76|-84.39|O||
+Cogent Atlanta 1|GA|33.76|-84.39|O||
+AT&T Southern Bell Telephone Compa|GA|33.76|-84.39|O||
+Digital Realty 10 Forsyth Street N|GA|33.76|-84.39|P|45|
+Atlanta|GA|33.76|-84.39|O|3|
+Atlanta ATL13|GA|33.76|-84.39|O|5|
+Equinix Atlanta AT2 AT3|GA|33.76|-84.39|O|1|
+FOGO Atlanta|GA|33.76|-84.39|O||
+ColoCrossing GA1|GA|33.76|-84.39|O|2|
+Lumen Atlanta 6|GA|33.75|-84.36|O||
+DataBank ATL4|GA|33.75|-84.55|P|40|
+Lithia Springs Google|GA|33.75|-84.58|O|78|
+Rock House Road|GA|33.75|-84.61|P||
+Data Bank ATL5|GA|33.75|-84.54|P|72|
+Digital Realty Atlanta ATL11|GA|33.75|-84.58|O||
+Atlanta ATL1a|GA|33.74|-84.58|O|7|
+Atlanta ATL1b|GA|33.74|-84.58|O|18|
+PWC Lithia Springs|GA|33.74|-84.60|O||
+Stream Atlanta West|GA|33.74|-84.81|O|240|
+Atlanta West End|GA|33.74|-84.41|P||
+Stream|GA|33.74|-84.81|P||
+DataBank ATL3|GA|33.73|-84.43|O|6|
+DC BLOX Atlanta West|GA|33.73|-84.62|O|120|
+DataBank ATL2|GA|33.73|-84.43|O|4|
+EDC ATL02|GA|33.73|-84.42|O|14|
+Microsoft: FTY101|GA|33.73|-84.62|P||
+Douglasville|GA|33.73|-84.62|O|150|
+Atlanta-Douglasville 1|GA|33.73|-84.62|O|23|
+Atlanta-Douglasville 2|GA|33.73|-84.61|O|36|
+EDC ATL01|GA|33.73|-84.42|O|2|
+Lumen Atlanta 5|GA|33.73|-84.42|O||
+Cogent Atlanta 2|GA|33.72|-84.41|O||
+Vantage|GA|33.71|-84.63|P||
+Atlas|GA|33.71|-84.95|P||
+Westlake|GA|33.71|-84.58|O|113|
+Vantage College Parks|GA|33.71|-84.53|O|105|
+Vantage: Westlake Project|GA|33.71|-84.58|P||
+Avemore GA LLC|GA|33.70|-84.94|P||
+American Tower EDC Atlanta|GA|33.69|-84.51|O|1|
+DC BLOX Atlanta East|GA|33.69|-84.05|A|216|
+Rockdale Technology Park 1|GA|33.69|-84.05|P|126|
+0 Social Circle Parkway|GA|33.66|-83.69|P||
+Atlanta ATL12|GA|33.66|-84.42|O||
+Project Lighthouse|GA|33.65|-83.81|P|360|2027
+Gregory Road|GA|33.65|-83.82|P||
+East Point|GA|33.64|-84.51|O|38|
+Microsoft: Project Fulton|GA|33.64|-84.52|P||
+Lumen College Park|GA|33.64|-84.46|O||
+Clayton Commerce III|GA|33.64|-84.30|P|180|
+EdgeConneX|GA|33.63|-84.58|P|324|
+Amazon Covington|GA|33.63|-83.83|A||
+Microsoft|GA|33.63|-84.56|P|324|
+Microsoft Union City|GA|33.62|-84.56|A|324|
+Digital Realty Fort Gillem|GA|33.62|-84.33|P||
+Stonewall Tell|GA|33.62|-84.55|P||
+ATL|GA|33.61|-84.47|O|6|
+Microsoft ATL50|GA|33.61|-84.57|P||2032
+Intero Systems|GA|33.61|-84.45|O||
+Serverfarm ATL2|GA|33.61|-83.83|O|75|
+Vantage Stacks Road|GA|33.61|-84.53|P||
+Stanton Springs|GA|33.60|-83.70|E||
+ATL03/Red Oak|GA|33.56|-84.51|P|150|
+Union City|GA|33.56|-84.51|P||
+FOGO Carrollton|GA|33.56|-85.09|O||
+Fairburn Technology Center|GA|33.53|-84.59|P||
+T5 ATL IV|GA|33.53|-84.61|P||
+Palmetto|GA|33.53|-84.64|O|38|
+Microsoft|GA|33.52|-84.58|P||
+Project Rita|GA|33.52|-84.58|O|96|
+White Oak Technology Park/ Columbi|GA|33.51|-82.34|P||
+Project Peach|GA|33.50|-84.67|P||
+Project JGK (same project as Colum|GA|33.50|-82.34|P||
+T5|GA|33.49|-84.66|P||
+T5 @ Atlanta IV|GA|33.49|-84.66|O|200|
+Fairwater 2|GA|33.46|-84.52|O|1100|
+QTS ATL2 East|GA|33.45|-84.52|P||2029
+Project Azalea|GA|33.45|-82.40|A||2029
+QTS Atlanta Fayetteville Campus/ P|GA|33.45|-84.52|A|500|
+T5: Project Eisenhower|GA|33.44|-82.16|A||
+Project Sail|GA|33.43|-84.88|A|936|
+Central Coweta Industrial Phase II|GA|33.43|-84.73|P||
+Pumpkin Tech|GA|33.42|-82.32|P|500|
+Rocky Creek|GA|33.40|-84.22|P||
+0 Rocky Creek|GA|33.40|-84.22|P||
+Hampton|GA|33.38|-84.26|P||
+3 G Investments|GA|33.36|-81.99|P||2028
+Eatonton 379|GA|33.30|-83.41|P|520|2031
+River Park|GA|33.28|-84.09|P||
+Wallace Jackson|GA|33.27|-84.12|P||
+75 South|GA|33.26|-84.14|P||
+Project Spalding|GA|33.25|-84.23|A||
+Spalding Investments LLC|GA|33.24|-84.20|P||
+Lamar County Amazon|GA|33.18|-84.06|P||
+Hogansville|GA|33.15|-84.94|P|600|
+Trammell Crow Company|GA|33.10|-84.01|A||2037
+Barnesville Amazon|GA|33.06|-84.12|P||
+Cleanspark Sandersville|GA|33.00|-82.84|O|175|
+Rumble Technology|GA|32.99|-83.84|P||
+Project Pegasus|GA|32.99|-85.06|E|400|
+Project West|GA|32.96|-85.02|P|600|
+Eagle Rock Partners LLC and Thomas|GA|32.92|-83.38|P||
+Upson County Megasite|GA|32.89|-84.24|P||
+Robins Air Force Base|GA|32.64|-83.59|P||
+Project Eagle|GA|32.63|-83.51|P|900|
+Project Ruby|GA|32.58|-84.71|P||
+JMF IXP Farm Colombus|GA|32.50|-84.88|O|13|
+Edge Presence|GA|32.43|-81.76|O||
+Burkhalter|GA|32.40|-81.75|A||
+Canoochee River RV Resort|GA|32.37|-82.08|P||2031
+Project Camelia|GA|32.27|-81.25|P|3200|2028
+Project Splice|GA|31.97|-83.73|P||
+Project Arrowhead|GA|31.60|-83.37|P|1250|2030
+Project Blue Hole|GA|31.41|-84.91|P||2035
+Valdosta|GA|30.89|-83.33|P||
+Mililani Technology Park|HI|21.48|-158.02|E||
+Simple Mining|IA|42.48|-92.49|P||
+Dubuque|IA|42.44|-90.68|O||
+Karis|IA|42.40|-90.72|P||
+MidAmerican|IA|42.33|-96.27|P||
+Simple Mining|IA|42.29|-91.02|P||
+LightEdge|IA|42.03|-93.87|P|46|
+Jackson County|IA|42.03|-90.66|P||
+Cedar Rapids Google|IA|41.91|-91.72|P||
+QTS Fairfax|IA|41.90|-91.72|A||
+Microsoft|IA|41.83|-93.92|P||
+Edged DSM01-1|IA|41.66|-93.56|A|13|
+IA01|IA|41.62|-93.85|E|2|
+Cielo Digital Infrastructure|IA|41.57|-93.58|P|150|
+Project Mountain|IA|41.54|-93.82|O||
+Project Ginger West|IA|41.53|-93.87|A|200|
+Project Alluvion|IA|41.52|-93.71|O||
+Project Ginger East (Microsoft)|IA|41.51|-93.72|P|200|
+DSM14|IA|41.51|-93.71|A||
+Project Osmium|IA|41.50|-93.79|O||
+Project Ruthenium|IA|41.49|-93.80|P|200|
+Applied Digital|IA|41.46|-94.61|P|200|
+Project West|IA|41.46|-93.70|P||
+Edged|IA|41.28|-95.82|A|200|
+Council Bluffs Google|IA|41.22|-95.86|O||
+Deep Atomic|ID|43.52|-112.05|P|60|
+Meta|ID|43.47|-116.27|A||2026
+Diode Ventures|ID|43.45|-116.36|A||
+T5 Grayslake|IL|42.31|-88.04|A|1200|2027
+Aligned|IL|42.04|-87.98|P||
+Aligned|IL|42.04|-87.98|P||
+Aligned|IL|42.03|-87.98|P||
+T5|IL|42.02|-87.98|A|36|
+Stream|IL|42.01|-87.95|P||
+Nexstar Media Group|IL|42.01|-88.03|P||
+Stream : Chicago 1|IL|42.00|-87.95|O|15|
+Whiterose Partners LLC|IL|42.00|-88.27|P|48|
+Stream : Chicago 2|IL|42.00|-87.96|O|32|
+Meta DeKalb|IL|41.93|-88.80|A|300|2028
+ORD-01|IL|41.91|-87.92|O|42|
+ORD-02|IL|41.91|-87.92|A||
+Karis Critical|IL|41.89|-88.72|P||
+DKL Meta|IL|41.89|-88.72|O||
+300 West Adams|IL|41.88|-87.64|P||
+CyrusOne|IL|41.85|-88.03|A|18|
+HydraVault|IL|41.85|-87.63|A|20|
+Karis|IL|41.81|-88.15|P||
+Edged|IL|41.81|-88.24|A|72|2027
+Cloud Centers|IL|41.80|-88.06|P|50|2027
+US Signal|IL|41.77|-88.22|O|6|
+CyrusOne|IL|41.68|-88.47|P||
+CyrusOne|IL|41.68|-88.48|A||
+Robbins Incinerator|IL|41.65|-87.70|P||
+Cielo Digital Infrastructure|IL|41.51|-87.97|P|350|
+Joliet Technology Center|IL|41.47|-88.06|A|1800|
+Cielo Digital Infrastructure|IL|41.46|-88.28|P|500|
+Tract Morris|IL|41.40|-88.38|P|1000|2028
+Hut8|IL|39.97|-89.19|P|500|2029
+CyrusOne|IL|39.55|-89.90|A|632|2027
+Eagle Rock|IL|39.50|-89.38|P|1000|
+Gail Technology|IL|39.16|-88.52|P||2027
+TerraWatt|IL|38.88|-90.15|P|1000|2027
+Troy Cloverleaf|IL|38.73|-89.91|P|500|2028
+Granger Expansion|IN|41.72|-86.13|A|1000|
+Digital Crossroad|IN|41.71|-87.52|O||
+CoreWeave|IN|41.71|-87.52|P|180|
+New Carlisle|IN|41.69|-86.47|O|2200|
+Provident Realty Advisors|IN|41.61|-87.10|P||
+Microsoft LaPorte|IN|41.58|-86.69|A||2029
+Project Maize|IN|41.57|-86.73|P||
+Hobart|IN|41.50|-87.28|A|2400|
+Province Group|IN|41.45|-87.30|P||
+Wylie Capital|IN|41.45|-87.33|P||
+Karis Critical|IN|41.44|-87.31|P||
+Sentinel : Project Shirley|IN|41.29|-87.27|P|500|
+Amazon|IN|41.23|-87.01|P||
+Project Zodiac|IN|41.04|-85.05|A|400|
+Blue Ladder "Project Wolcott"|IN|40.76|-87.09|P||
+Digital Realty|IN|40.53|-86.12|P|1000|2033
+Project Domino|IN|40.05|-86.54|A|1000|
+IND1|IN|39.96|-86.15|O|4|
+US Signal|IN|39.87|-86.24|O||
+Project Redline|IN|39.83|-85.78|P||
+Brightwood|IN|39.80|-86.10|A||
+Lifeline|IN|39.78|-86.04|O||
+Thunderbird Commerce Center Projec|IN|39.77|-86.05|A|100|2028
+Netrality|IN|39.76|-86.17|O||
+Radius|IN|39.74|-86.36|P||
+Sabey|IN|39.67|-86.30|P|250|2028
+Project Louie|IN|39.60|-86.46|P||
+Jumping Bison LLC|IN|39.38|-85.52|P||
+DartPoints|IN|39.18|-85.90|O||
+Sullivan County|IN|39.06|-87.49|P|430|2026
+Jefferson Proving Ground|IN|38.84|-85.41|P||
+QLevr|IN|38.43|-85.68|P|3|
+Meta|IN|38.36|-85.66|A||
+Red Wolf Properties|KS|39.13|-94.88|P|600|
+Project Bluestem (pre-proposal)|KS|39.08|-95.09|R|1200|
+Project Pilot|KS|38.95|-95.03|A||2027
+Mount Sunflower Properties LLC|KS|38.95|-95.03|P||
+Digital Realty|KS|38.95|-94.99|P|2000|2028
+DAMAC|KS|38.78|-94.97|P||
+Alcove Development|KS|38.52|-94.93|P|150|
+Flint Hills Digital|KS|38.41|-96.25|P|1000|
+HyperDataGrid|KS|37.38|-95.26|P|20|
+Fortune 500/ Meta|KY|38.66|-83.87|P|2200|
+PowerHouse|KY|38.63|-85.13|P||
+Rubix|KY|38.50|-82.67|P|2000|
+Muskie Data Campus|KY|38.40|-82.80|P|2000|2028
+Project Lincoln: OC (second versio|KY|38.39|-85.41|P||
+PowerHouse|KY|38.20|-85.85|A|402|2026
+Lexington|KY|38.04|-84.50|O||
+TeraWulf|KY|37.94|-86.79|P|480|
+Mercer County|KY|37.77|-84.78|P|645|2030
+Panattoni "Project Bluegrass"|KY|37.77|-84.78|P||
+Jenkins KY (pre-proposal)|KY|37.16|-82.66|R||
+Brookfield|KY|37.11|-88.81|P|1200|2032
+Riot 2|KY|37.09|-88.68|E|60|
+Riot 1|KY|37.09|-88.70|E||
+Sphere 3D|KY|36.87|-87.48|P|15|
+TenKey LandCo|KY|36.67|-86.57|A||
+Project Sophie|KY|36.61|-88.32|O|25|
+TXLAAR LLC|LA|32.73|-93.73|P||
+State Line Project|LA|32.66|-93.90|P||
+DartPoints|LA|32.51|-93.75|O||
+Meta RPL-10X Hyperion/Project Sucr|LA|32.51|-91.63|E|5000|2028
+Shreveport|LA|32.45|-93.91|P||
+AWS|LA|32.45|-93.90|P||
+Applied Digital Delta Forge 1|LA|31.39|-92.69|A|430|2027
+River Bend|LA|30.76|-91.34|P|245|2027
+River Bend|LA|30.75|-91.27|A|300|2026
+Hut 8 River Bend|LA|30.72|-91.32|A|330|
+Juban Holdings W Colyell Creek|LA|30.46|-90.88|P|500|
+Azimuth Moss Bluff|LA|30.35|-93.25|R||
+Project Cayman|LA|30.13|-91.05|P||
+Medford|MA|42.41|-71.08|O|3|
+Everett|MA|42.40|-71.06|P||
+Markely|MA|42.35|-71.06|O|30|
+Servistar|MA|42.16|-72.74|P|300|
+BWI1|MD|39.43|-76.81|O|1|
+Aligned IAD-06|MD|39.34|-77.46|A|72|
+Quantum Frederick|MD|39.33|-77.47|P|2400|
+Security Land and Development LLC|MD|39.32|-76.75|P|150|
+Tidepoint|MD|39.27|-76.59|O|2|
+Mag Partners|MD|39.27|-76.61|P||
+Dickerson|MD|39.21|-77.46|P|1000|
+Sandy Farms|MD|39.15|-76.68|P||
+Eternal Rings|MD|39.13|-76.85|P||
+Prosperity Drive|MD|39.06|-76.96|O|100|
+AWS|MD|38.39|-76.44|P||
+TeraWulf|MD|38.37|-76.97|P|1000|
+Morgantown|MD|38.36|-76.98|P|500|
+Loring Commerce Center|ME|46.95|-67.89|P|50|
+DeepGreen Western Passage SPV LLC|ME|44.95|-67.02|P|51|
+Yankee Nuclear Power Plant|ME|43.96|-69.69|P||
+Charlevoix Big Rock and Small Modu|MI|45.36|-85.20|R||
+Lower Peninsula|MI|43.66|-84.67|P|1000|
+Project Peninsula|MI|43.21|-85.60|P||
+Switch Pyramid|MI|42.85|-85.56|A|320|
+Microsoft Grand Rapids|MI|42.85|-85.55|P||
+Microsoft Caledonia|MI|42.84|-85.56|P||
+Washington Township|MI|42.80|-82.99|P||
+Microsoft Dorr|MI|42.74|-85.69|P||
+Oakland University|MI|42.67|-83.21|P|26|
+Lyon Township / Project Flex|MI|42.50|-83.61|P|525|
+Southfield|MI|42.49|-83.32|P|100|
+Harbor Farmz|MI|42.26|-85.54|P|15|
+Alterra Development Corporation|MI|42.24|-84.96|P||
+US Signal|MI|42.24|-83.44|E|2|
+Panattoni Project Cannoli|MI|42.23|-83.43|P|2700|
+University of Michigan Los Alamos|MI|42.20|-83.56|P||
+Related Digital/The Barn|MI|42.11|-83.89|A|1400|
+Thor Equities|MI|42.09|-83.64|P||
+Hyperscale Data Michigan|MI|41.99|-86.10|O|340|2029
+Cielo Digital Infrastructure|MN|45.36|-92.92|P|300|
+Monitcello /Project Groundhog|MN|45.28|-93.82|P||
+US Internet|MN|45.02|-93.33|P||
+Legacy Investments|MN|44.99|-93.28|P|20|
+Cologix MN3 Minneapolis|MN|44.97|-93.25|O|10|
+DataBank|MN|44.84|-93.15|O|5|
+MSP1|MN|44.83|-93.12|A|12|
+TRACT|MN|44.63|-93.12|P||
+TRACT|MN|44.53|-92.93|P||
+Project Skyway|MN|44.22|-92.64|P|1900|
+ReLoad|MO|40.26|-94.97|P||
+Project Kestrel|MO|39.35|-94.70|P||
+Project Tiger Zou|MO|39.35|-92.45|P||
+Meta Data Kansas City Center|MO|39.32|-94.60|O||
+Project Micah|MO|39.32|-94.58|A|700|
+Metrobloks/ Lincoln|MO|39.21|-94.46|P|150|
+Metrobloks|MO|39.21|-94.46|P||
+Shenandoah Computing|MO|39.17|-94.46|P||
+Nebius|MO|39.07|-94.33|A|880|
+Patmos|MO|39.07|-94.33|P||
+Cielo Digital Infrastructure|MO|39.02|-94.57|P|500|
+Crusoe|MO|39.01|-91.88|P||
+Columbia|MO|38.99|-92.28|P||
+Project Green|MO|38.91|-91.42|P||
+Project Spade|MO|38.89|-91.44|P|1200|
+Crusoe|MO|38.83|-91.18|A||
+St Charles|MO|38.82|-90.54|P||
+Project Cumulus|MO|38.82|-90.55|P||
+Armory Innovation|MO|38.63|-90.24|P|120|2028
+Tierpoint|MO|38.63|-90.24|P||
+1831 Chestnut Condominium|MO|38.63|-90.21|O||
+TierPoint - St Louis Olive|MO|38.63|-90.20|O||
+Netrality St. Louis- 210 North Tuc|MO|38.63|-90.20|O||
+Netrality St. Louis - 900 Walnut|MO|38.63|-90.20|O||
+Provident /Gateway Digital|MO|38.48|-90.85|A||
+Festus|MO|38.19|-90.42|P||
+Lumon Solutions|MO|37.37|-92.88|P||
+Swarm Systems|MO|37.33|-92.92|P|20|2027
+Sarcoxie|MO|37.14|-94.09|P||
+Wildwood Ranch|MO|37.07|-94.60|A|200|
+xAI|MS|34.99|-90.03|P||
+Clarksville|MS|34.15|-90.54|P||
+Starkville Crypto Mine|MS|33.44|-88.84|P|30|
+Amazon Madison Mega Site|MS|32.60|-90.10|O|819|
+Project Atlas|MS|32.49|-90.17|P|1000|
+Amazon Ridgeland|MS|32.41|-90.19|A|1000|2026
+Amazon Clinton|MS|32.35|-90.37|P||
+AVAIO Digital|MS|32.27|-90.02|A|116|
+Project Steamboat|MS|32.26|-90.94|P||
+Big Woods Technology Park|MS|31.50|-89.61|P||
+TAC : Project Cardinal|MT|47.53|-111.18|P|600|
+Quantica|MT|46.04|-108.27|P|1000|
+Quantica LLC Big Sky|MT|45.89|-108.88|P|1000|2028
+Person County Mega Site|NC|36.48|-78.99|P||
+WhiteFiber/ Enovum , NC-1/ MAD01|NC|36.40|-79.99|O|40|2026
+Enovum|NC|36.40|-79.99|P|200|
+Drox Group|NC|36.24|-80.30|P||
+WhiteFiber , NC-2 and NC-3|NC|36.14|-80.65|P|200|
+DC Blox: High Point|NC|36.05|-79.95|P|10|
+Crexi Cryptomine|NC|35.92|-80.04|O|9|
+Google Lenoir|NC|35.89|-81.55|E||
+American Tower Edge|NC|35.79|-78.73|P|4|
+Compass|NC|35.77|-80.97|A||
+Project Agate|NC|35.73|-81.21|A||
+Project Pine|NC|35.72|-81.28|P||
+Project Rockforge|NC|35.63|-81.31|P||
+Newton|NC|35.60|-81.31|P||
+Apple Maiden|NC|35.59|-81.26|O||
+Project Yoga|NC|35.59|-81.23|A||
+Deep River Data|NC|35.54|-79.26|P||
+DartPoints|NC|35.49|-82.56|O||
+Facebook Forest City|NC|35.32|-81.83|O||
+Digital Reality Charlotte|NC|35.26|-81.00|P|400|
+T5|NC|35.25|-81.40|O||
+CLT10|NC|35.22|-80.84|O|2|
+Fort Bragg|NC|35.16|-79.02|P||
+Amazon Hamlet|NC|34.83|-79.73|A||
+Nixxy-Tachyon 9|ND|48.26|-103.32|P|1000|2027
+Project Fighting Pike|ND|48.22|-103.63|O|455|
+Atlas Power|ND|48.15|-103.77|O|700|
+CoreWeave/ Applied Digital|ND|47.03|-98.68|O|100|
+Applied Digital: Polaris Forge 2|ND|46.97|-96.85|A|280|
+Aurum Capital Ventures|ND|46.81|-100.72|P||
+Applied Digital: Polaris Forge 1|ND|46.01|-98.57|E|400|
+Omaha|NE|41.34|-96.09|O|474|
+H5|NE|41.18|-96.09|O|17|
+Bellevue|NE|41.18|-95.92|O||
+TierPoint Midlands|NE|41.13|-96.04|O||
+Meta|NE|41.12|-96.14|O||
+Google Lincoln|NE|40.82|-96.76|A||
+Lincoln|NE|40.81|-96.70|O||
+Sequitor Edge|NE|40.73|-99.04|P||2027
+Monolith-Olive Creek|NE|40.55|-96.78|P||
+First Light|NH|42.93|-71.46|O||
+Prism Capital Partners|NJ|40.83|-74.15|P||
+GI Partners|NJ|40.82|-74.13|O||
+Equinix (NY2, NY3, NY4)|NJ|40.78|-74.07|O||
+DataVerge|NJ|40.73|-74.03|O||
+Comcast|NJ|40.63|-74.92|P||
+QTS|NJ|40.28|-74.55|O|14|
+NJFX|NJ|40.16|-74.05|O|10|
+Joint Base McGuire-Dix-Lakehurst|NJ|40.02|-74.61|P||
+Comcast|NJ|39.99|-74.89|P||
+Hexa|NJ|39.56|-74.82|P||
+DataOne/ Nebius|NJ|39.43|-75.01|A|2000|
+H5|NM|35.09|-106.65|O||
+Centersquare Albuquerque|NM|35.09|-106.65|O||
+bigbyte.cc Corp.|NM|35.08|-106.65|O||
+Zenith Volts|NM|33.39|-104.54|P|1240|
+New Era Energy & Digital|NM|32.88|-103.43|P|7000|2028
+Hobbs|NM|32.70|-103.14|O||
+Aerospace Data Facility Southwest|NM|32.50|-106.61|O||
+Project Jupiter|NM|31.82|-106.68|A|2500|2026
+Webb|NV|39.61|-119.88|A|28|
+Oppidan|NV|39.61|-119.88|A|8|
+Apple|NV|39.56|-119.55|O||
+NV11–NV14|NV|39.55|-119.47|P|224|
+Peru Ridge/ Peru Shelf|NV|39.54|-119.50|P|2000|
+Centra|NV|39.53|-119.83|A|12|
+Lumen Technologies mini|NV|39.52|-119.83|O|2|
+South Valley Technology Park|NV|39.51|-119.44|P|1200|
+Tract|NV|39.47|-119.41|A|1200|
+Tract|NV|39.43|-119.23|P|1600|
+Jet.AI|NV|36.69|-114.63|P|50|
+Novva (site 2)|NV|36.34|-114.94|P||
+Novva|NV|36.27|-115.05|O|100|
+Switch|NV|36.22|-115.31|P||
+Switch Las Vegas CORE|NV|36.06|-115.21|O|495|
+Google Henderson NV|NV|36.04|-114.98|E|125|
+Switch|NV|36.02|-115.20|P||
+Former Alcoa East Plant|NY|44.98|-74.75|P|635|
+North Country Colocation Services|NY|44.96|-74.75|E|635|2026
+St Lawrence Data and Agricultural|NY|44.95|-74.85|P|200|
+Former Sears|NY|44.95|-74.84|P||
+Lake Mariner|NY|43.36|-78.61|E|750|
+Ranalli Super DC, LLC|NY|43.19|-76.36|P|300|
+H5|NY|43.17|-78.75|O|44|
+9Lives|NY|43.12|-79.04|P|600|
+STAMP "Project Double Reed"|NY|43.09|-78.40|P|500|
+Niagara Digital|NY|43.08|-79.05|A|140|
+BlockFusion aka North East LLC|NY|43.08|-79.00|O|50|
+North Tonawanda|NY|43.06|-78.85|O|46|
+Former Remington Gun Factory|NY|43.01|-75.03|P|200|
+H5 Buffalo|NY|42.88|-78.88|O|1|
+Vulcan Infrastructure and Power In|NY|42.68|-76.94|O|260|
+Kenwood Commons|NY|42.63|-73.77|P|300|
+Lake Hawkeye|NY|42.60|-76.64|P|400|
+Camp Monterey|NY|42.34|-77.02|P||
+Global AI|NY|42.10|-76.04|O|32|
+IBM Quantum|NY|41.66|-73.94|A|100|
+Holtec Decommissioning Internation|NY|41.27|-73.95|P|200|
+DataBank LGA3 and LGA4|NY|41.04|-73.99|O|40|2025
+Bloomberg-RDC 8/ Sentinel NY-1|NY|41.04|-73.99|O|7|
+Orangeburg|NY|41.03|-73.98|O|24|
+Brookhaven Logistics Center|NY|40.83|-72.95|R|176|
+Telehouse: Chelsea|NY|40.74|-74.01|O|4|
+Oxford Quantum Circuits|NY|40.74|-74.00|O||
+LGA2|NY|40.74|-74.00|O|1|
+LGA1|NY|40.72|-74.01|O|1|2024
+DataVerge/ Industry City|NY|40.66|-74.00|O|10|
+Telehouse: Teleport|NY|40.61|-74.17|O|10|
+Oregon|OH|41.66|-83.42|P|500|
+Waterville Land Advertisement|OH|41.50|-83.75|R||
+Slavic Village|OH|41.46|-81.65|P|150|
+Meta Bowling Green / Project Accor|OH|41.45|-83.65|A|514|2027
+Aligned NEO-01|OH|41.43|-82.72|P||
+CLE2|OH|41.43|-81.57|O|2|
+CLE1|OH|41.43|-81.57|O|5|
+Cervenka Development Partners (pre|OH|41.39|-82.21|R||
+Bitdeer Technologies|OH|41.25|-81.25|P|750|
+Stargate|OH|41.15|-80.88|P|1500|
+Valor Energy|OH|41.13|-80.64|P|18|
+Viking|OH|41.05|-81.47|O|400|
+Canton|OH|40.85|-81.44|O|3|
+Project BOSC|OH|40.80|-84.12|A||2030
+Bitdeer Crypto Mine|OH|40.77|-81.54|O|221|
+Sammis Power Plant|OH|40.53|-80.63|P||
+Amazon Project Galaxy|OH|40.27|-84.20|P||
+Project Cosmos|OH|40.22|-83.33|A||
+COL 5 (Cologix)|OH|40.19|-83.01|P|120|2026
+Aligned|OH|40.19|-81.87|P||
+CMH3|OH|40.15|-83.01|O|7|
+Karis Critical|OH|40.12|-82.75|A|36|
+COL 4 (Cologix)|OH|40.12|-83.00|O|33|
+Johnstown (Beech Rd.)|OH|40.12|-82.75|P||
+COL 1 (Cologix)|OH|40.12|-83.00|O|30|
+COL 3 (Cologix)|OH|40.12|-83.00|O|18|
+COL 2 (Cologix)|OH|40.12|-83.00|O|30|
+Guernsey County|OH|40.11|-81.39|P||
+J5 LLC|OH|40.11|-84.26|P||2030
+Johnstown (Beech Rd)|OH|40.10|-82.75|P||
+CyrusOne COL-1|OH|40.10|-82.72|A|180|2026
+Johnstown (Beech Rd NW)|OH|40.09|-82.75|O||
+DartPoints|OH|40.09|-83.13|O||
+Mink East|OH|40.09|-82.70|P||
+CMH2|OH|40.09|-83.14|O|5|
+Johnstown (Harrison Rd)|OH|40.09|-82.73|P||
+EdgeConneX New Albany|OH|40.09|-82.76|A|766|2026
+Urbana Technology Hub|OH|40.09|-83.77|P|100|
+New Albany Meta /Prometheus|OH|40.07|-82.75|O|1400|
+Amazon Hilliard|OH|40.06|-83.13|E|73|
+Google New Albany|OH|40.06|-82.77|A|679|
+CMH1|OH|40.06|-83.08|O|2|
+Aligned|OH|39.99|-82.73|P||
+OH2|OH|39.90|-82.56|P|800|
+Columbus|OH|39.85|-83.00|O||
+EdgeConneX Ashville|OH|39.73|-82.97|A|200|
+Lancaster|OH|39.73|-82.68|P||
+Mara Holdings|OH|39.70|-80.85|P|600|2027
+Amazon Jeffersonville|OH|39.63|-83.57|O|1184|
+Project Mila|OH|39.46|-84.46|P|240|
+AWS|OH|39.44|-84.49|P||
+Logistix|OH|39.38|-84.56|P|240|
+H5|OH|39.11|-84.54|O|6|
+DartPoints|OH|39.10|-84.52|E|5|
+SoftBank /PORTS Technology|OH|39.01|-83.00|A|10000|2028
+Aberdeen|OH|38.64|-83.69|P|1300|2028
+Project Dazzler|OH|38.61|-82.84|A||
+Ravel|OH|38.57|-82.78|P||
+Project Mustang|OK|36.34|-95.61|P||2028
+Google Project Clydesdale|OK|36.27|-95.91|A||
+Cherokee|OK|36.26|-95.91|O||
+Lambda|OK|36.25|-95.29|P||
+Project Spring|OK|36.25|-96.11|A||
+Google Pryor|OK|36.24|-95.33|O|584|
+Project Anthem|OK|36.15|-95.73|A||
+Tierpoint|OK|36.10|-95.84|O||
+Broken Arrow|OK|36.04|-95.74|P||
+Cloverleaf /Project Open Sky|OK|35.72|-97.79|P|1400|
+Luther|OK|35.68|-97.22|P||
+Cerebras Systems|OK|35.54|-97.52|O|10|
+Valor C3|OK|35.43|-97.60|O||
+Sabey|OR|45.93|-119.27|A|120|2027
+Amazon Boardman|OR|45.84|-119.69|P||
+Arlington|OR|45.72|-120.19|P||
+Google Dalles|OR|45.63|-121.20|P||
+Amazon|OR|45.60|-119.57|P|1200|2027
+Flexential Hillsboro 1|OR|45.56|-122.94|O|12|
+Flexential Hillsboro 3|OR|45.56|-122.94|O|20|
+Flexential Hillsboro 5|OR|45.56|-122.94|O|36|
+Flexential Hillsboro 4|OR|45.56|-122.94|O|20|
+Portland Edge (EDC)|OR|45.55|-122.92|O|9|
+Stack Infrastructure POR01 and POR|OR|45.55|-122.95|P|108|
+Stack Infrastructure POR03A Flagsh|OR|45.55|-122.94|E|200|2027
+Adobe|OR|45.55|-122.93|O||
+Flexential Hillsboro 2|OR|45.55|-122.89|O|20|
+Stack Infrastructure POR01A|OR|45.55|-122.93|E|4|
+Flexential Hillsboro 6|OR|45.55|-122.89|P|27|
+Crane|OR|45.52|-123.08|A||
+Meta Prineville|OR|44.30|-120.89|O||
+Apple Prineville|OR|44.29|-120.88|O||
+Soltier Cryptomine|PA|41.77|-76.43|P||
+Wyalusing|PA|41.65|-76.24|P|248|
+Project North|PA|41.52|-75.55|P||
+Project Gravity|PA|41.52|-75.56|P||
+Project Scott|PA|41.52|-75.56|P||
+Project Green Mountain|PA|41.51|-75.53|P||
+Archbald|PA|41.51|-75.56|P||
+Dickson City Development LLC s|PA|41.48|-75.64|P||
+Breaker Street Associates LLC|PA|41.48|-75.56|P|600|
+Catalyst Commercial Development LL|PA|41.47|-75.55|P||
+Clarks Summit|PA|41.45|-75.71|P||
+Mudiita Infra|PA|41.39|-75.76|P|750|
+Keel Infrastructure Scrubgrass|PA|41.27|-79.81|O|63|
+Project Gold|PA|41.25|-75.52|P|1500|
+Sharon|PA|41.24|-80.51|A|110|
+Muncy|PA|41.23|-76.81|A||
+QTS Salem|PA|41.09|-76.17|P||
+Iron Mountain|PA|41.09|-79.91|O|16|
+Nautilus crypto mine|PA|41.08|-76.15|O|50|
+Dorrance Township|PA|41.08|-75.96|P||
+Smithfield Gateway|PA|41.00|-75.15|P||
+Mahoning Township|PA|40.99|-80.43|P||
+LBT Investment Group LLC|PA|40.97|-76.04|P||
+Slate Belt|PA|40.91|-75.09|P||
+Jim Thorpe|PA|40.90|-75.68|P||
+Kline Township|PA|40.87|-76.02|P||
+Keel Infrastructure AI|PA|40.86|-75.87|P||2028
+Keel Infrastructure Panther Creek|PA|40.86|-75.88|A|500|
+Switch Pitt Race|PA|40.85|-80.35|P||
+Misty Hollow Energy and Data|PA|40.81|-80.06|P|300|2029
+Centre WISP SCDC1|PA|40.79|-77.90|O||
+KRNL|PA|40.77|-76.23|P||
+Ark Pittsburgh|PA|40.75|-79.64|O|2|
+Rochester|PA|40.72|-80.29|R||
+Tierpoint Lehigh Valley|PA|40.68|-75.38|O||
+Tierpoint Bethlehem|PA|40.67|-75.37|O||
+Atlas Industrial|PA|40.64|-75.54|P|725|
+Big Digital Energy Midland|PA|40.63|-80.45|E|144|
+Shippingport Bruce Mansfield / Pro|PA|40.63|-80.42|A|3600|2029
+Aliquippa Land Advertisement|PA|40.63|-80.24|R|496|
+J.G. Petrucci|PA|40.63|-75.45|P|100|2027
+Tarentum (Rockpointe)|PA|40.60|-79.82|O||
+CloudHQ Berks 61 Hyperscale|PA|40.57|-76.01|P||
+PA Partners|PA|40.57|-77.62|P||
+West Emaus Avenue / Quantum Group|PA|40.57|-75.47|P|80|
+Upper Burrell /TECfusions Keystone|PA|40.55|-79.65|O|3000|2031
+Tierpoint Allentown TekPark|PA|40.54|-75.65|O||
+Springdale/ Dynamo|PA|40.54|-79.79|A|350|
+Consolidated Communications Pittsb|PA|40.52|-80.02|O|4|
+Homer City Energy|PA|40.51|-79.20|P|4500|2027
+Ascent Data|PA|40.50|-79.87|O||
+viLogics Ebensburg|PA|40.46|-78.76|O|3|
+Lumen: Pittsburgh 1|PA|40.45|-79.98|O||
+H5 Pittsburgh|PA|40.45|-79.98|O||
+DataBank Summit Park|PA|40.45|-80.19|O|5|
+DataBank Downtown Pittsburgh|PA|40.45|-80.01|O|2|
+Expedient PIT2|PA|40.45|-80.01|O|4|
+Northern Data/ Ardent|PA|40.44|-80.14|O|20|
+MRP|PA|40.43|-77.01|P||
+Lumen: Pittsurgh 2|PA|40.43|-79.96|O||
+Starpointe Industrial Park|PA|40.43|-80.43|P|450|
+Expedient PIT1|PA|40.43|-80.04|O|2|
+Champion Land Advertisement|PA|40.42|-80.30|R||
+Direct LTx Cloud|PA|40.38|-75.98|O|6|
+DaSTOR (Reading)|PA|40.38|-75.98|O|6|
+Fort Cherry Development District|PA|40.37|-80.26|A|1000|2027
+Contegix Wyomissing|PA|40.35|-75.99|O|2|
+Omega Systems Reading|PA|40.34|-76.01|O||
+Elizabeth Township|PA|40.29|-79.79|P|1000|
+HCI DP Land Acquisition|PA|40.28|-76.70|P||
+PAX-1|PA|40.25|-77.11|A|1800|2027
+Project Laurel|PA|40.23|-75.58|P|750|
+Harrisburg|PA|40.23|-76.81|P||
+Pottstown|PA|40.21|-75.60|P||
+Fairview Crossroads|PA|40.21|-76.87|P||
+Pennhurst|PA|40.19|-75.56|P||
+Zediker Station Land Advertisement|PA|40.18|-80.16|R|700|
+Amazon Falls Township|PA|40.15|-74.74|P||
+Flexential Collegeville|PA|40.15|-75.48|O|7|
+Tierpoint Valley Forge|PA|40.12|-75.42|O||
+Philadelphia Vanguard|PA|40.12|-75.00|O||
+DaSTOR|PA|40.09|-75.34|O|4|
+CoreWeave Lancaster 2|PA|40.06|-76.33|P|300|
+Lumen: Lancaster 1|PA|40.05|-76.25|O||
+CoreWeave Lancaster 1|PA|40.05|-76.26|P|300|
+Sentinel|PA|40.04|-75.58|P||
+Fairview Crossroads LLC|PA|40.01|-76.74|P||
+Comcast West Chester|PA|40.00|-75.57|O||
+365 Philadelphia|PA|39.96|-75.16|O|10|

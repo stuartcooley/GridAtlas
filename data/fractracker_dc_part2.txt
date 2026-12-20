@@ -1,0 +1,772 @@
+H5 Philadelphia|PA|39.96|-75.16|O||
+Netrality Philadelphia|PA|39.96|-75.16|O||
+Philadelphia IBX|PA|39.96|-75.16|O||
+Lumen Philadelphia 1|PA|39.96|-75.16|O||
+365 Philadelphia|PA|39.96|-75.20|O||
+Lumen Philadelphia 3|PA|39.95|-75.18|O||
+Lumen Philadelphia 2|PA|39.95|-75.15|O||
+Lumen Philadelphia 4|PA|39.95|-75.18|O||
+Tierpoint Philadelphia Navy Yard|PA|39.89|-75.17|O||
+Project Hummingbird|PA|39.83|-79.93|A|1000|2028
+Energy Capital Partners|PA|39.76|-76.28|P|828|
+Conshohocken Road|PA|40.09|-75.32|P||
+Cielo Digital Infrastructure|SC|35.08|-81.60|P|300|
+York 1|SC|35.03|-81.11|O||
+DC Blox|SC|34.81|-82.35|O||
+Project Alpaca|SC|34.71|-81.66|P|49|2027
+Terra Nexus Ventures|SC|34.30|-80.53|P||
+Meta|SC|33.63|-81.84|A|100|
+Google Winding Woods|SC|33.17|-80.54|A||
+DC Blox: Camp Hall|SC|33.13|-80.27|P|45|
+Walterboro|SC|32.84|-80.60|P|1000|
+Sequitor Edge|SD|44.03|-103.19|P|15|
+Gemini SD LLC|SD|43.59|-96.64|P|500|
+Google Clarksville|TN|36.62|-87.26|O||
+Cielo Digital Infrastructure|TN|36.57|-87.34|P|350|
+Gallatin|TN|36.41|-86.37|O||
+Quantum Leap / Fisk University|TN|36.17|-86.81|P|30|
+H5|TN|36.16|-86.78|P||
+DC Blox|TN|36.09|-86.75|P||
+Hixson|TN|35.72|-85.84|P|25|
+Arnold Air Force Base|TN|35.38|-86.07|P||
+xAI Colossus 1|TN|35.06|-90.16|O|498|
+Jailhouse Studios|TN|35.05|-85.31|A||
+DC Blox|TN|35.03|-85.30|O||
+xAI Colossus 2|TN|35.00|-90.04|E|1400|
+Project Pumpkin 2A|TX|35.69|-100.64|P||2027
+APR Energy|TX|35.54|-101.00|A|400|2026
+Athlon Blockchain Technology|TX|35.49|-97.96|O||
+Fermi America HyperGrid/ Project M|TX|35.29|-101.55|A|17000|2026
+AIG Amarillo|TX|35.19|-101.81|O||
+Goodnight Campus/Project Llano|TX|35.02|-101.31|E|1030|
+Project Dorothy 1A and 1B|TX|34.39|-101.32|O|50|
+Project Dorothy 2 and 3|TX|34.39|-101.31|A|300|
+Childress|TX|34.38|-100.06|O|750|
+Lancium Childress|TX|34.38|-100.05|P||
+Project Fei|TX|34.37|-100.09|A|100|
+Project Hyper|TX|34.37|-100.04|P||2028
+Project Rise 1A and Project Rise 2|TX|34.12|-99.15|P||
+Rowdy|TX|34.08|-99.18|O|400|
+Amazon/ Floydada|TX|33.88|-101.37|P||2027
+Project Caprock|TX|33.86|-101.85|A|540|2027
+Google Abernathy|TX|33.83|-101.85|P|240|2026
+Helios|TX|33.78|-100.87|E|2700|
+Project Annie|TX|33.65|-95.60|A|75|
+Texas Solarworks LLC|TX|33.62|-101.79|P||
+Project Big Pine|TX|33.46|-94.33|P|800|2032
+Texarkana|TX|33.42|-94.04|O||
+Project Hyper - Spur Building 1|TX|33.32|-100.94|P||2029
+Denton|TX|33.22|-97.21|O|391|
+Qumulus AI|TX|33.21|-97.18|P|20|
+Experian McKinney|TX|33.17|-96.73|O||
+Journey 1A and 2A|TX|33.14|-99.57|P||2026
+Project Saltworks|TX|33.12|-98.64|P||
+Centersquare Allen DFW2|TX|33.10|-96.68|O|14|
+DataBank Legacy Park Plano|TX|33.09|-96.81|O||
+Experian Allen|TX|33.09|-96.68|O||
+MSB Global Services Matrix|TX|33.09|-95.55|P|3000|2028
+Equinix DA7|TX|33.06|-96.81|O||
+Evocative DAL6|TX|33.02|-96.77|O|12|
+CoreWeave Plano|TX|33.01|-96.77|O|30|
+BT Gateway|TX|33.01|-96.29|P||2027
+Aligned DFW Plano|TX|33.01|-96.67|E|36|2026
+Cornerstone Southwest|TX|33.01|-97.25|O||
+Skybox Atlantic Station|TX|33.01|-96.74|O|100|
+DFW-04|TX|33.00|-96.65|O||
+Digital Realty|TX|33.00|-97.00|O||
+Colovore DFW02|TX|33.00|-97.30|P|32|2028
+Flexential Dallas - Richardson|TX|32.99|-96.75|O|4|
+QTS- Fort Worth-Dallas|TX|32.99|-97.26|E||
+Core Scientific Hunt County|TX|32.99|-96.08|A|430|2027
+Richardson|TX|32.99|-96.70|O|24|
+Meta Forth Worth|TX|32.98|-97.26|O||
+NTT Global Americas - Dallas TX1|TX|32.98|-96.66|O||
+THM1A|TX|32.98|-99.57|P||
+365 - Richardson|TX|32.98|-96.71|O|6|
+Digital Realty DFW45|TX|32.98|-96.65|P|80|2029
+Digital Realty DFW37|TX|32.98|-96.65|P||
+Powerhouse|TX|32.97|-97.24|P|300|
+PowerHouse (DAL130)|TX|32.97|-97.24|P|300|2027
+Digital Realty Dallas DFW28|TX|32.97|-96.71|O|7|
+Digital Realty Dallas DFW18|TX|32.97|-96.71|P|100|
+Digital Realty Dallas DFW16|TX|32.97|-96.72|O|7|
+Centersquare Dallas/Fort Worth|TX|32.91|-96.87|O||
+CyrusOne/Eolian|TX|32.90|-97.39|A|70|2026
+QTS-Irving|TX|32.90|-96.98|O|147|
+Powerhouse|TX|32.89|-96.94|P|201|
+Dallas|TX|32.84|-96.88|O|12|
+Centersquare Dallas/Fort Worth|TX|32.83|-97.04|O||
+CoreSite DA1|TX|32.83|-96.90|P||2028
+Equinix: DA12-1 and DA12-2|TX|32.82|-96.86|P||2027
+Edged (DFW01-1)|TX|32.82|-96.92|O|24|
+TierPoint - Dallas|TX|32.81|-96.86|O||
+Stemmons Corridor data|TX|32.81|-96.83|P|245|2027
+CleanArc/ Crow Holdings|TX|32.80|-96.83|P|245|
+Cologix Dallas|TX|32.80|-96.82|O||
+Equinix|TX|32.79|-96.79|O||
+Colovore DFW01|TX|32.77|-96.57|O|45|
+Flexential|TX|32.71|-96.38|P|108|2028
+Edged Fort Worth|TX|32.69|-97.49|P||
+Edged Energy Outpost|TX|32.68|-97.50|P||2027
+Black Mountain|TX|32.64|-97.26|P||
+Project Labrador|TX|32.60|-96.73|P||
+Stack (DFW02)|TX|32.59|-96.74|A|500|2027
+QTS Wilmer (DFW2 and DC1)|TX|32.58|-96.70|E||2027
+Digital Bridge|TX|32.58|-96.70|P|550|
+Project Oranger|TX|32.57|-96.70|P|252|
+Skybox PowerCampus Dallas|TX|32.57|-96.77|O|300|
+Frontier Vantage|TX|32.55|-99.57|A|1400|
+Red Oak|TX|32.54|-96.80|A|350|
+Cawley Partners|TX|32.54|-96.63|P||
+Red Oak Google|TX|32.54|-96.80|O||2025
+Red Oak 2|TX|32.54|-96.80|O||
+Databank Red Oak Campus (DFW9, DFW|TX|32.54|-96.73|E|480|2026
+IREN Sweetwater Hub|TX|32.53|-100.41|A|2000|2027
+Open AI/ SoftBank Stargate (Lanciu|TX|32.50|-99.79|O|1200|2025
+AREP PowerHouse Grand Prairie|TX|32.48|-97.07|A|1800|2027
+Google Project Sharka|TX|32.44|-97.05|A||2027
+Venus|TX|32.43|-97.09|P||
+Midlothian 1|TX|32.40|-97.05|P||
+Barber Lake|TX|32.40|-100.92|O|300|2026
+Midlothian 2|TX|32.39|-97.05|P||
+Midlothian 3|TX|32.39|-97.06|P||
+Midlothian 4|TX|32.39|-97.06|P||
+Midlothian 6|TX|32.38|-97.10|P||
+Midlothian 5|TX|32.38|-97.08|P||
+MARA Bitcoin Mining|TX|32.34|-97.73|O||
+Comanche Circle|TX|32.31|-97.83|A|3200|
+Provident|TX|32.09|-97.10|P||
+Meta Project Seafox|TX|31.99|-106.37|P|1000|2029
+Project Aquilla: Abbott Holding|TX|31.96|-97.12|P|1235|
+Riot Platforms|TX|31.96|-96.52|E|1000|
+CyrusOne Fairfield|TX|31.89|-96.12|A|380|
+CyrusOne: DFW10|TX|31.86|-97.36|A|400|2026
+Texas Critical|TX|31.84|-102.33|P|1000|
+Fort Bliss|TX|31.83|-106.40|P||
+Nexus : Apex DFW HB1 and HB2|TX|31.82|-96.75|P|1200|2027
+Lone Star Project|TX|31.79|-101.58|P|1000|
+FO Permian Partners and HiVolt Ene|TX|31.77|-101.90|P||
+Black Pearl|TX|31.69|-103.08|A|300|2026
+Oppidan|TX|31.68|-106.29|P|5|2026
+Lacy Lakeview|TX|31.66|-97.11|A|1000|2030
+Core Scientific|TX|31.53|-103.80|E|1500|2027
+Emergent|TX|31.53|-100.33|P||
+Pyote|TX|31.53|-103.12|O|300|
+Cipher|TX|31.48|-96.97|P|500|2028
+Galaxy Digital|TX|31.41|-97.40|P|300|2028
+Project Merlin|TX|31.39|-97.45|P||
+HyperDataGrid|TX|31.38|-94.87|P|20|2027
+Project LufKin: Amp Z|TX|31.36|-94.68|P|2100|2026
+Kahla Project|TX|31.32|-96.27|P|1500|
+PowerBridge/LandBridge|TX|31.32|-103.11|P|2000|
+Fort Hood|TX|31.16|-97.80|P||
+GW Ranch Project|TX|31.15|-102.89|A|7650|2028
+Temple Meta|TX|31.13|-97.36|O|152|2026
+Rowan AUS02|TX|31.07|-97.29|P||
+Rowan AUS01|TX|31.06|-97.29|A|300|
+Amazon|TX|31.05|-102.89|P||2026
+Project Freebird|TX|31.01|-97.01|A|1200|2026
+Milam County|TX|30.99|-97.00|P||
+Jarrell|TX|30.82|-97.63|P|200|
+Research and AI Compute Center (RA|TX|30.64|-96.47|P|73|
+TeraFab Chip Manufacturing Facilit|TX|30.61|-96.04|P||
+Georgetown|TX|30.60|-97.68|O||
+Blueprint Project|TX|30.58|-97.67|A|35|2027
+Riot Platforms Rockdale|TX|30.57|-97.08|E|700|2027
+Bitdeer AI|TX|30.57|-97.07|P|742|
+Blueprint Projects|TX|30.57|-97.39|A|60|
+Taylor Technology Campus (previous|TX|30.56|-97.38|A|1000|2028
+Skybox Round Rock|TX|30.55|-97.64|A|75|
+Project Comal|TX|30.55|-97.44|A|360|
+Colovore AUS01/ Project Raptor|TX|30.55|-97.57|P|40|2028
+Project Raptor|TX|30.54|-97.57|P||
+Skybox Hutto 4|TX|30.54|-97.52|P||2028
+Skybox Hutto PowerCampus (Hutto 1)|TX|30.54|-97.52|A|600|
+Iron Mountain|TX|30.51|-97.49|P||2030
+Sabey|TX|30.49|-97.65|O||
+Skybox Austin|TX|30.48|-97.62|A|30|2025
+Willis|TX|30.43|-95.48|P||
+Project Horizon|TX|30.42|-102.51|P|2000|
+Oracle Austin|TX|30.38|-97.69|O||
+Giga Texas|TX|30.22|-97.62|O||
+LightEdge/Lumen (Austin 1)|TX|30.21|-97.71|O|3.2|
+Data Foundry 01|TX|30.20|-97.71|O|24|
+Viridien|TX|30.14|-96.41|P|45|
+Project Longhorn - Building One|TX|30.07|-97.44|P|490|2028
+Project Mockingbird|TX|30.05|-97.68|P|500|
+BaRupOn|TX|30.05|-94.68|P|3000|
+EdgeConneX AUS02|TX|30.00|-97.43|P|240|2029
+EdgeConneX AUS01|TX|30.00|-97.43|A|96|2028
+EdgeConneX AUS03-04|TX|30.00|-97.44|E||
+Serverfarm (CTX 1, CTX 2)|TX|30.00|-95.56|E|100|
+Prime DC AUS01 and AUS02|TX|29.92|-97.75|P||2027
+PowerHouse|TX|29.92|-97.77|P||
+Tract|TX|29.92|-97.77|P|1600|2028
+CleanSpark Sealy|TX|29.88|-96.22|P|285|2027
+Edged Austin|TX|29.87|-97.81|P||2028
+CyrusOne LLC - Houston West III|TX|29.84|-95.56|O||
+Houston One|TX|29.80|-95.76|O|26|
+CloudBurst|TX|29.76|-97.99|A|1200|2029
+Palomino Alpha|TX|29.74|-97.99|P|360|
+Sugar Land|TX|29.62|-95.63|O||
+Legacy|TX|29.52|-98.15|P|150|2027
+Chevron|TX|29.48|-98.70|O||
+TX22: Vantage|TX|29.48|-98.70|P||2027
+Microsoft San Antonio|TX|29.48|-98.69|O||
+TX21: Vantage|TX|29.48|-98.70|P||2025
+Lowes San Antonio|TX|29.47|-98.69|O||
+Stream|TX|29.47|-98.67|O||
+Microsoft : SAT14|TX|29.47|-98.68|P||
+CyrusOne: SAT2-SAT3|TX|29.47|-98.67|O|36|
+CyrusOne: SAT4|TX|29.47|-98.67|O||
+Microsoft : SAT15|TX|29.47|-98.70|P||
+Microsoft|TX|29.47|-98.71|P||
+CyrusOne: SAT1|TX|29.47|-98.69|O|9|
+AWS Rockfish 2|TX|29.45|-98.64|A||
+Amazon San Antonio|TX|29.45|-98.64|P||2027
+QTS San Antonio|TX|29.45|-98.65|O||
+NSA Texas Cryptology Center|TX|29.45|-98.64|A||2026
+SAT 80-82|TX|29.43|-98.83|P||
+H5|TX|29.43|-98.49|O||
+SAT 93 and SAT94|TX|29.42|-98.81|P||2029
+AWS Rockfish 3|TX|29.42|-98.78|A||
+TX12: Vantage|TX|29.42|-98.81|P|96|2027
+CyrusOne: SAT5-SAT6|TX|29.42|-98.79|O|18|
+TX11: Vantage|TX|29.42|-98.79|P|32|2026
+CloudHQ SAT|TX|29.42|-98.80|P|600|
+Microsoft : SAT46|TX|29.41|-98.80|O||
+Citicorp Data Systems|TX|29.41|-98.78|O||
+Microsoft Castroville|TX|29.35|-98.94|P||2028
+CyrusOne Castroville|TX|29.35|-98.95|P||2027
+AWS Rockfish 1|TX|29.30|-98.39|A||
+Bitter Blue|TX|29.29|-98.39|P||
+Black Mountain Power|TX|29.27|-98.57|P||
+AWS Project Eagle|TX|29.26|-95.95|P|75|2027
+North East LLC|TX|29.22|-98.82|P|300|
+CleanSpark|TX|29.18|-95.48|P|600|
+Matagorda County|TX|28.74|-95.93|P|20|
+Crusoe/ Blue Energy|TX|28.69|-96.96|P|1500|2028
+Hut 8 Beacon Point|TX|27.84|-97.61|E|597|
+Hut 8 / Beacon Point|TX|27.79|-97.62|P||2027
+Beacon Point|TX|27.79|-97.67|P|1000|2027
+Project Gladys (Soluna)|TX|27.58|-97.64|P|150|
+Project Kati 1 and 2|TX|26.38|-97.59|A|266|2026
+Project Hedy|TX|26.32|-97.58|A|120|
+Project Ellen|TX|26.25|-97.49|A|100|
+Project Rosa|TX|26.24|-97.82|A|187|
+Eneus Energy|TX|26.23|-97.63|P|2000|
+Chase Tower McAllen|TX|26.20|-98.23|O|5|
+Project Stratos Eastern|UT|41.79|-112.64|A|9000|
+Project Stratos Western|UT|41.78|-112.90|A||
+SLC , SLC-01, 02, 03|UT|40.59|-111.97|E|200|
+Meta Eagle Mountain|UT|40.27|-112.02|E||
+Dugway Proving Ground|UT|40.22|-112.74|P||
+Summit Ridge|UT|39.95|-111.81|P|20|
+Project Beehive|UT|39.61|-110.69|P|9600|2028
+BluSky AI|UT|39.51|-112.60|P|50|
+Fibernet MercuryDelta Campus/Delta|UT|39.29|-112.47|P|10000|
+Joule Power|UT|39.20|-112.37|P|12000|
+Creekstone Gigasite|UT|39.20|-112.36|P||
+Google|UT|38.50|-112.92|P|396|
+Antelope|UT|37.80|-113.37|A|1500|
+Leesburg Gateway|VA|39.11|-77.54|P||
+Leesburg Gateway|VA|39.10|-77.54|P||
+Oaklawn|VA|39.09|-77.56|P||
+Villages at Leesburg|VA|39.09|-77.52|P||
+NVA06|VA|39.08|-77.57|O|48|
+NVA06|VA|39.08|-77.56|O|24|
+Vantage VA 3|VA|39.08|-77.51|P||
+Vantage VA 3|VA|39.08|-77.51|E||
+Tuscarora Crossing Landbay 3|VA|39.08|-77.53|P||
+JK Land Freedom Trail Road|VA|39.08|-77.50|P||
+Cochran Mill Road|VA|39.07|-77.52|P||
+Belmont Innovation|VA|39.07|-77.51|P||
+Leesburg|VA|39.07|-77.53|P||
+IAD 01-04|VA|39.07|-77.56|O||
+TELOS|VA|39.07|-77.48|P||
+Cross Mill Center|VA|39.06|-77.55|P||
+Cross Mill Center|VA|39.06|-77.55|P||
+Orme Farm Rezoning|VA|39.06|-77.56|P||
+Project Celtic Phase 1|VA|39.06|-77.55|E||
+Greenlin Park|VA|39.06|-77.55|P||
+Project Celtic Phase 2|VA|39.05|-77.54|E||
+HAYDEN TECHNOLOGIES|VA|39.05|-77.54|E||
+VISA USA INC|VA|39.05|-77.45|O||
+COMPASS IAD I|VA|39.04|-77.54|O||
+CORSCALE VA2 BLDG 1|VA|39.04|-77.43|P||
+Curata Partners Leesburg|VA|39.04|-77.56|P||
+BEAUMEADE LC PHASE III LLC|VA|39.04|-77.45|O||
+Amazon AWS IAD114|VA|39.04|-77.45|O||
+CYRUSONE BROADLANDS|VA|39.03|-77.52|P||
+MECP3 ASHBURN 3 LLC|VA|39.03|-77.43|O||
+MECP2 ASHBURN 2 LLC|VA|39.03|-77.43|O||
+Amazon AWS IAD50|VA|39.03|-77.46|O||
+MECP1 ASHBURN 1 LLC|VA|39.03|-77.43|O||
+Ashburn|VA|39.03|-77.44|P||
+TA Digital Sterling Thayer Road|VA|39.03|-77.42|P||
+BCORE COPT DC-15|VA|39.03|-77.45|O||
+C1 NORTHERN VA - STERLING I-III|VA|39.03|-77.41|O|48|
+EdgeCore Horseshoe Drive|VA|39.03|-77.41|P||
+DBT-DATA ASHBURN HOLDING I|VA|39.02|-77.46|O||
+CYXTERA COLOCATION|VA|39.02|-77.41|O||
+RIDGETOP CENTER|VA|39.02|-77.41|P||
+CyrusOne Northern Virginia Sterlin|VA|39.02|-77.43|O||
+MARIES TECH PARK LLC|VA|39.02|-77.42|O||
+Csquare Northern Virginia|VA|39.02|-77.42|O||
+Amazon AWS - Manekin Plaza|VA|39.02|-77.41|P||
+Equinix DC12 International Busines|VA|39.02|-77.45|O||
+CYXTERA DC2 COLOCATION|VA|39.02|-77.41|O||
+RAGING WIRE VA1|VA|39.02|-77.45|O||
+Loudoun Commerce Center|VA|39.02|-77.41|P||
+Equinix DC3|VA|39.02|-77.46|O||
+MECP 1 ASHBURN 2 LLC|VA|39.02|-77.42|P||
+Centersquare Washington DC|VA|39.02|-77.45|O||
+GI TC 45360 SEVERN WAY LLC|VA|39.02|-77.43|O||
+Amazon AWS IAD - Severn & Squire|VA|39.02|-77.43|O||
+Digital Realty ACC2|VA|39.02|-77.46|O||
+Equinix|VA|39.02|-77.45|O||
+NV-8 CYRUSONE|VA|39.02|-77.41|O||
+ACC5 ACC6 Digital Realty|VA|39.02|-77.46|O||
+Digital Realty Northern Virginia A|VA|39.02|-77.46|O||
+PowerHouse/AREP ABX-1|VA|39.02|-77.45|O||
+DC 21/IAD 98|VA|39.02|-77.43|O||
+Cologix Ashburn (ASH1 & ASH2)|VA|39.02|-77.46|E||
+Cologix ASH1 Scalelogix|VA|39.02|-77.46|O||
+NTT Global|VA|39.02|-77.47|E|32|
+Amazon AWS IAD - 21641 Charles Vie|VA|39.02|-77.44|O||
+ACC4 Digital Realty|VA|39.02|-77.46|E||
+Databank - Intergate.Ashburn Build|VA|39.02|-77.48|O|40|
+Middletown|VA|39.02|-78.29|O|7|
+ACC7 Digital Realty|VA|39.02|-77.47|O||
+Filigree Ct|VA|39.02|-77.46|O||
+Amazon AWS IAD-169/179|VA|39.02|-77.45|O||
+AID1 DataBank|VA|39.02|-77.48|P|70|
+Sabey|VA|39.02|-77.48|A|85|
+BLUE SLING ACC 9|VA|39.02|-77.47|O||
+Paragon Park Lot 3B|VA|39.02|-77.43|P||
+ACC11 Digital Realty|VA|39.01|-77.46|E||
+Sabey - Intergate.Ashburn Building|VA|39.01|-77.48|O||
+Sabey - Building B|VA|39.01|-77.48|P|23|
+Aligned AID01|VA|39.01|-77.47|O||
+H5|VA|39.01|-77.45|O|42|
+EQUINIX ASHBURN EAST|VA|39.01|-77.45|P||
+Digital Filigree|VA|39.01|-77.46|P||
+DIGITAL REALTY ACC10|VA|39.01|-77.47|O||
+ALIGNED ENERGY ASHBURN|VA|39.01|-77.47|O||
+EQUINEX DC13|VA|39.01|-77.48|O||
+CloudHQ LC2|VA|39.01|-77.46|O||
+Project Tallmadge|VA|39.01|-78.36|P|180|2030
+EQUINIX DC21|VA|39.01|-77.45|O||
+AREP Beaumeade|VA|39.01|-77.45|P||
+Regency HOA area|VA|39.01|-77.49|P|432|
+CLOUD HQ LC3|VA|39.01|-77.46|O||
+Aligned - Ashburn IAD-02|VA|39.01|-77.47|O||
+CloudHQ LC1|VA|39.01|-77.46|O|144|
+Digital Realty Northern Virginia I|VA|39.01|-77.46|O||
+Dulles 28 Technology Park|VA|39.01|-77.44|P||
+IAD Round Table|VA|39.01|-77.47|O||
+DARAB VENTURES SIX|VA|39.01|-77.48|P||
+DIGITAL LOUDOUN IV|VA|39.01|-77.45|O||
+Zebra East|VA|39.01|-77.47|P||
+Arcola Pacific|VA|39.00|-77.45|P||
+Digital Realty Northern Virginia I|VA|39.00|-77.48|O||
+NVA01 STACK INFRASTRUCTURE|VA|39.00|-77.44|O||
+Digital Realty Northern Virginia I|VA|39.00|-77.49|O||
+VANTAGE VA12|VA|39.00|-77.44|O||
+DIGITAL-GCEAR1 ASHBURN|VA|39.00|-77.48|O||
+STACK NVA04|VA|39.00|-77.46|E||
+Digital Realty IAD13|VA|39.00|-77.49|O||
+DULLES BERRY LC4|VA|39.00|-77.47|O||
+VANTAGE VA11|VA|39.00|-77.44|O||
+Digital Realty Northern Virginia I|VA|39.00|-77.48|O||
+Digital Realty Northern Virginia I|VA|39.00|-77.48|O||
+STACK NVA04|VA|39.00|-77.46|O||
+SENTINEL ASHBURN II|VA|39.00|-77.44|O||
+ME-DC Pacific|VA|39.00|-77.45|P||
+STACK NVA04|VA|39.00|-77.46|O||
+QTS BRODERICK ACQUISITION CO LLC|VA|39.00|-77.45|O||
+Vantage Ashburn I Campus - Buildin|VA|39.00|-77.44|O||
+ASH3 DC2|VA|39.00|-77.47|O||
+ASH1-BRODERICK DC2|VA|39.00|-77.45|P||
+QTS ASH3-DC1|VA|39.00|-77.48|O||
+Vantage Ashburn II|VA|39.00|-77.43|O||
+VERISIGN INC|VA|39.00|-77.44|O||
+Amazon AWS IAD - 22370 Kipper Driv|VA|39.00|-77.44|O||
+SDC ASHBURN I|VA|39.00|-77.47|E||
+QTS Ashburn - Building 1 (ASH1)|VA|39.00|-77.46|O||
+QTS Ashburn - Building 2 (ASH2)|VA|39.00|-77.46|O||
+DULLES NORTH CORPORATE PARK 8|VA|39.00|-77.43|P||
+EdgeCore Ashburn AS02|VA|39.00|-77.45|P||
+Amazon AWS IAD - 22350 Kipper Driv|VA|39.00|-77.44|O||
+QTS Ashburn-Moran|VA|38.99|-77.45|O||
+Amazon AWS IAD - 22520 Randolph Dr|VA|38.99|-77.45|O||
+Aligned Ashburn Campus - Building|VA|38.99|-77.43|O||
+BUILDING C|VA|38.99|-77.45|O||
+Dulles Electric|VA|38.99|-77.43|P||
+Sterling|VA|38.99|-77.44|O||
+108 Carpenter Drive|VA|38.99|-77.42|P||
+DCT DULLES DOWNS Land Bay A|VA|38.99|-77.44|O||
+Prologis Executive Drive|VA|38.99|-77.44|P||
+DCT DULLES DOWNS Land Bay B|VA|38.99|-77.44|O||
+DIGITAL STERLING PREMIER|VA|38.99|-77.43|O||
+Prologis Executive Dr|VA|38.99|-77.44|P||
+Prologis NOVA 1|VA|38.99|-77.45|E||
+DCT DULLES DOWNS Land Bay B|VA|38.99|-77.44|P||
+FR SUMMIT AWS|VA|38.99|-77.45|O||
+Aligned Ashburn Campus - Building|VA|38.99|-77.44|O|72|
+Prologis Glenn Drive North & South|VA|38.99|-77.42|P||
+DCT DULLES PHASE II|VA|38.99|-77.45|O||
+PROLOGIS PARK GATEWAY II|VA|38.99|-77.44|P||
+CPUS STERLING LP|VA|38.99|-77.41|O||
+IAD57|VA|38.99|-77.44|O||
+Amazon AWS IAD - 22760 Pacific Blv|VA|38.99|-77.44|O||
+Amazon AWS IAD - 22745 Relocation|VA|38.99|-77.44|O||
+MERCURE BUSINESS PARK LOT 22|VA|38.99|-77.48|P||
+MERCURE BUSINESS PARK LOTS 19 AND|VA|38.98|-77.48|P||
+MERCURE BUSINESS PARK LOT 4A1B|VA|38.98|-77.48|P||
+NV-4 CYRUSONE LLC|VA|38.98|-77.43|O|13|
+IAD2 Evoque Cyxtera|VA|38.98|-77.42|O||
+DULLES NCP LLC|VA|38.98|-77.42|O||
+Amazon AWS IAD - 22945 Internation|VA|38.98|-77.43|O||
+Shaw Road Business Park|VA|38.98|-77.42|P||
+WATERSIDE AWS|VA|38.98|-77.42|O||
+IAD3 Evoque Cyxtera|VA|38.98|-77.44|O||
+Northwoods Property|VA|38.98|-77.49|E||
+DULLES DISTRIBUTION Landbay A|VA|38.98|-77.44|P||
+Amazon AWS IAD - 23005 Internation|VA|38.98|-77.43|O||
+DULLES DISTRIBUTION Landbay B|VA|38.98|-77.44|P||
+Dulles 2000 Redevelopment|VA|38.98|-77.43|P||
+Dulles Commerce|VA|38.96|-77.50|E||
+Equinix Washinton (DC97)|VA|38.96|-77.38|O||
+IAD44|VA|38.96|-77.49|O||
+BRAMBLETON SHREVEPORT SOUTH|VA|38.96|-77.53|P||
+NV-9 CYRUSONE|VA|38.96|-77.51|E|135|
+PROLOGIS-EXCHANGE 43461 OLD OX ROA|VA|38.96|-77.50|E||
+Farah-Naples|VA|38.96|-77.51|P||
+Tech Park at Brambleton|VA|38.96|-77.53|P||
+Allegro North|VA|38.96|-77.55|P||
+Western Lands|VA|38.95|-77.49|P||
+Dulles Trade Center West|VA|38.95|-77.53|P||
+Brambleton Business Campus|VA|38.95|-77.52|P||
+PROLOGIS-EXCHANGE 43461 OLD OX ROA|VA|38.95|-77.50|E||
+Science Applications International|VA|38.95|-77.35|O||
+SUNRISE TECHNOLOGY PARK|VA|38.95|-77.36|O||
+Allegro South|VA|38.95|-77.55|O||
+Amazon AWS IAD - Quail|VA|38.95|-77.56|O||
+Fadeley|VA|38.95|-77.52|O||
+RDC-1807 MICHAEL FARADAY COURT|VA|38.95|-77.33|O||
+LEMUR PROPERTIES LLC|VA|38.95|-77.33|O||
+Coresite 12100 SV & 12098 SV|VA|38.95|-77.37|E||
+Amazon AWS IAD - Quail|VA|38.95|-77.56|O||
+Microsoft Growth Mindset Campus -|VA|38.95|-77.56|O||
+JK Technology Park #3|VA|38.95|-77.54|P||
+Amazon AWS IAD - 42090 Reeds Farm|VA|38.94|-77.55|P||
+Google Arcola|VA|38.94|-77.54|P||
+WHEELER SURVEY COMPANY|VA|38.94|-77.53|E||
+Renaissance Technology Park|VA|38.93|-77.42|P||
+Valo Park|VA|38.93|-77.22|O||
+Perspecta|VA|38.92|-77.43|E||
+Northrop Grumman Systems Corporati|VA|38.92|-77.21|O||
+Amazon AWS IAD - H&M Property|VA|38.92|-77.49|E||
+Firefox Dulles|VA|38.92|-77.47|P||
+Roosevelt Building|VA|38.92|-77.21|O||
+ELIAS DC ASSETS|VA|38.92|-77.21|O||
+AWS IAD61-IAD63 South Riding|VA|38.92|-77.49|O||
+Amazon AWS IAD - Sutton Bay|VA|38.92|-77.48|O||
+SCG Global Holdings LLC|VA|38.91|-77.45|P||
+CHANTILLY TECHNOLOGY PARTNERS|VA|38.91|-77.47|O||
+Tysons Enterprise West|VA|38.91|-77.22|E||
+Penzance Development|VA|38.91|-77.46|A||2027
+Amazon Web Services Mallory|VA|38.90|-77.45|E||
+Chantilly Premier|VA|38.90|-77.47|P||
+AWS Westfax B|VA|38.90|-77.45|O||
+AWS Westfax A|VA|38.90|-77.45|O||
+Lee Road Property|VA|38.89|-77.45|O||
+Independence Center I|VA|38.88|-77.46|O||
+COPT STONECROFT|VA|38.88|-77.46|O||
+Parkstone Tech Park|VA|38.87|-77.47|P||
+Northrop Grummon Systems Corporati|VA|38.87|-77.22|O||
+BIT HOLDINGS FIFTY-FOUR|VA|38.86|-77.39|O||
+Black Chamber Partners, LLC|VA|38.85|-77.37|P||
+Amazon AWS IAD - John Marshall|VA|38.82|-77.65|O||
+Amazon AWS IAD55|VA|38.82|-77.65|O||
+MCI COMMUNICATION SERVICES LLC VER|VA|38.80|-77.51|O||
+John Marshall CommonsTech Park|VA|38.80|-77.62|P||
+EQUINIX LLC|VA|38.80|-77.51|O||
+Corscale Gainesville - Building 1|VA|38.80|-77.58|E||
+Plaza 500|VA|38.80|-77.14|P||
+Village Place at Gainesville Techn|VA|38.80|-77.62|P||
+Gainesville Crossing Data|VA|38.80|-77.58|E|306|
+NTT Gainesville|VA|38.80|-77.61|P||
+NTT|VA|38.80|-77.61|P|96|
+Aligned Manassas|VA|38.80|-77.53|P||
+Amazon - Centuty Park|VA|38.80|-77.54|P||
+Westview 66|VA|38.80|-77.54|P||
+Gardner Property|VA|38.80|-77.62|P||
+Freedom I-66 Business Center (Parc|VA|38.80|-77.54|P||
+Wellington / University Business P|VA|38.79|-77.58|P||
+Amazon AWS IAD44|VA|38.79|-77.55|O||
+Amazon - AWS Bethlehem Road|VA|38.79|-77.54|P||
+Amazon AWS IAD7- Mason|VA|38.79|-77.54|O||
+Amazon AWS - Brewers Spring Road|VA|38.79|-77.55|O||
+Gainsville East AWS IAD|VA|38.79|-77.59|P||
+Amazon AWS IAD11|VA|38.79|-77.54|O||
+Amazon AWS IAD14|VA|38.79|-77.55|O||
+Sharpless Enterprises LLC|VA|38.79|-77.58|P||
+MICROSOFT CORPORATION|VA|38.78|-77.57|P||
+Manassas Point|VA|38.78|-77.54|P||
+SES Americom Inc.|VA|38.78|-77.57|O||
+Project Industry|VA|38.78|-77.58|P||
+Project Well|VA|38.78|-77.56|P||
+Gainsville Tech Park|VA|38.78|-77.57|P||
+COPT DC 19 LLC|VA|38.78|-77.54|O||
+Amazon AWS IAD73|VA|38.78|-77.56|O||
+Digital Realty Linton Hall|VA|38.78|-77.59|O||
+Iron Mountain VA-1|VA|38.78|-77.55|O|280|
+Iron Mountain VA-5|VA|38.78|-77.54|O||
+South Point Phase II|VA|38.78|-77.56|P||
+Nova Mango Farms|VA|38.78|-77.58|O||
+Compton Property SUP|VA|38.78|-77.51|P||
+Iron Mountain Building 7|VA|38.78|-77.54|P||
+KH Data Capital Development|VA|38.77|-77.54|O||
+Hunter Property|VA|38.77|-77.59|P||
+Iron Mountain VA-5|VA|38.77|-77.54|A||
+Vulcan|VA|38.77|-77.51|P||
+VA6B1 and VA6B2|VA|38.77|-77.54|O||
+Delvin Technology Park|VA|38.77|-77.58|P||
+Stoneview|VA|38.77|-77.52|P||
+WELLINGTON GLEN TECHNOLOGY PARK|VA|38.76|-77.54|P||
+Wellington Road PRA|VA|38.76|-77.51|P||
+Amazon AWS IAD83|VA|38.76|-77.53|P||
+NVA05C|VA|38.76|-77.51|P||
+MANASSAS NCP LLC|VA|38.76|-77.52|O||
+NVA05A & NVA05B Proffer Amendment|VA|38.76|-77.52|P||
+Alexandria Technology Center|VA|38.76|-77.51|P||
+QTS Manassas DC 5|VA|38.75|-77.52|O||
+QTS MANASSAS I DC6 LLC|VA|38.75|-77.51|E||
+Manassas|VA|38.75|-77.52|P||
+QTS MANASSAS I DC3 LLC|VA|38.75|-77.51|E||
+INNOVATION EXECUTIVE CENTER DC-3|VA|38.75|-77.51|P||
+Iron Mountain VA-4|VA|38.75|-77.52|P||
+QTS Manassas DC 2|VA|38.75|-77.51|O||
+CyrusOne Vint Hill|VA|38.75|-77.67|P||
+NVA16 LLC|VA|38.75|-77.54|P|48|
+Stack Infrastructure NVA05|VA|38.75|-77.52|O||
+Black Chamber Partners|VA|38.75|-77.50|P||
+VINT HILL|VA|38.75|-77.67|E||
+POWERLOFT @ INNOVATION I|VA|38.75|-77.53|O||
+Stack Infrastructure NVA06|VA|38.75|-77.52|O||
+Stack Infrastructure NVA07|VA|38.75|-77.52|O||
+Stack Infrastructure NVA08|VA|38.75|-77.52|O||
+Stack Infrastructure NVA04|VA|38.75|-77.54|O||
+Vint Hill Corners|VA|38.74|-77.69|P||
+Stack Infrastructure NVA02A|VA|38.74|-77.53|O||
+Amazon AWS IAD81|VA|38.74|-77.53|O||
+NVA15 LLC|VA|38.74|-77.54|P|48|
+Stack Infrastructure NVA02B|VA|38.74|-77.53|O||
+AWS Loisdale Station|VA|38.74|-77.19|P||
+VA 95 BUILDING NINE LP|VA|38.74|-77.21|O||
+Bristow|VA|38.74|-77.54|P||
+Digital Second Manassas|VA|38.74|-77.51|P||
+Amazon AWS Tanner Way|VA|38.73|-77.50|O||
+Stack Infrastructure Bristow|VA|38.73|-77.55|P||
+Amazon AWS IAD104|VA|38.73|-77.52|P||
+Ashwood Addition|VA|38.73|-77.51|P||
+Warrenton Amazon|VA|38.73|-77.79|A||
+CloudHQ MCC2|VA|38.72|-77.50|O||
+Manassas Corporate Center MCC-7 PR|VA|38.72|-77.50|P||
+Airport Gateway Commerce Center|VA|38.72|-77.50|P||
+Cloud HQ MCC5|VA|38.72|-77.49|P||
+CloudHQ MCC3 - Manassas Corporate|VA|38.72|-77.50|P||
+CloudHQ Manassas|VA|38.72|-77.50|O||
+Airport Gateway Commerce Center|VA|38.72|-77.50|P||
+MANUCHEHR VENTURES LLC|VA|38.72|-77.49|O||
+Maple Tree Farm|VA|38.69|-77.78|P||
+Catlett|VA|38.66|-77.63|P||
+PARSONS BUSINESS PARK LLC|VA|38.65|-77.44|P||
+Mid-County Industrial Park|VA|38.63|-77.41|P||
+Remington Innovation|VA|38.56|-77.78|P||
+Convergent Technology Park|VA|38.55|-77.81|P||
+SAMX|VA|38.54|-77.78|P||
+Remington Technology Park|VA|38.54|-77.79|P|300|
+Gigaland Remington|VA|38.54|-77.78|P|136|
+XX Tech Park|VA|38.50|-77.90|P||
+Culpeper|VA|38.47|-77.97|P|432|
+Keyser Farm/ Blue Owl|VA|38.47|-77.97|P||
+Cielo Digital Infrastructure|VA|38.47|-77.96|P||
+Copper Ridge|VA|38.47|-77.99|P||
+DBT Data Cyber Integration Center|VA|38.46|-78.86|E||
+CloudHQ|VA|38.46|-77.98|P||
+Culpeper Technology|VA|38.46|-77.99|P||
+Swift Culpeper|VA|38.46|-77.98|O||
+Equinix|VA|38.45|-77.98|O||
+DataBank|VA|38.45|-77.98|P||
+Marvell Developments|VA|38.44|-77.88|P||
+George Washington Village|VA|38.42|-77.45|P||
+Austin Ridge Logisitics Center|VA|38.41|-77.44|P||
+Old Potomac Church|VA|38.41|-77.40|P||
+George Washington Village|VA|38.41|-77.45|P||
+Accokeek Center|VA|38.40|-77.43|P||
+Vantage|VA|38.39|-77.47|O||
+Stafford Technology|VA|38.39|-77.43|P|1000|
+Stack|VA|38.39|-77.43|P|1100|
+Cranes Corner|VA|38.37|-77.45|P||
+Enon Road Technology Park|VA|38.37|-77.47|P||
+Wilderness Crossing|VA|38.33|-77.73|P||
+Blaisdell Property|VA|38.33|-77.49|P||
+Neon Project at Celebrate Virginia|VA|38.32|-77.52|P||
+Stack Infrastructure|VA|38.32|-77.52|P||
+Oasis|VA|38.31|-77.11|A|1200|
+Dahlgren West|VA|38.31|-77.11|P||
+Forest Lane|VA|38.27|-77.39|P||
+Sisson North|VA|38.26|-77.39|P||
+Green Energy Ventures|VA|38.26|-77.29|P||
+PowerHouse95|VA|38.22|-77.48|E|900|
+Hunters Ridge LLC|VA|38.22|-77.48|P||
+Hunters Ridge South (Amazon Data S|VA|38.21|-77.48|A||
+Cosner Tech|VA|38.21|-77.48|P||
+Amazon Data Services: Cosner Tech|VA|38.20|-77.48|P||
+Amazon AWS IAD450 - Cosner Tech|VA|38.20|-77.47|P||
+Summit Technology Park|VA|38.20|-77.43|P||
+Amazon Summit Crossing|VA|38.19|-77.44|A||2026
+Amazon Data Services: Carter's Sto|VA|38.19|-77.47|P||2035
+Carter's Store Tech|VA|38.19|-77.45|P||
+Summit Crossing Tech|VA|38.19|-77.44|P||
+Gateway Commerce Center|VA|38.17|-77.53|P||
+SpotsyTech|VA|38.16|-77.51|P|800|2030
+Hunter's Ridge South|VA|38.12|-77.50|P||
+Mattameade Tech Campus- Caroline|VA|38.12|-77.50|P||
+Mattameade Tech Campus - Spotsylva|VA|38.11|-77.49|P||
+Lake Anna Tech|VA|38.05|-77.81|P||
+Ladysmith Technology Park|VA|38.03|-77.50|P||
+CleanArc VA1|VA|38.02|-77.50|A|600|2027
+Bull Church|VA|38.01|-77.49|P||
+ADP Ladysmith Data Hub|VA|38.00|-77.50|P||
+Airlee Industrial and Site|VA|38.00|-77.50|P||
+Amazon|VA|37.98|-77.95|P||
+Desper Creek Technology Campus - A|VA|37.97|-77.95|P||
+North Creek Tech|VA|37.97|-77.95|P||
+Thornberry|VA|37.95|-77.41|P||
+Caroline Center for Innovation - N|VA|37.95|-77.42|P||
+Caroline Center for Innovation|VA|37.94|-77.42|P||
+Carmel Church Data Hub|VA|37.94|-77.48|P||
+VALCO|VA|37.94|-77.55|P||
+VALCO|VA|37.92|-77.54|P||
+Carmel Technology & Enterprise Cen|VA|37.92|-77.51|P||
+EdgeCore|VA|37.88|-78.04|A|1100|
+LS Power|VA|37.81|-77.45|P||
+Tract Technology|VA|37.79|-77.44|P|2400|
+Ironhorse East Ashland|VA|37.76|-77.45|P||
+Hanover-Ashland|VA|37.76|-77.45|P||
+WestDulles|VA|37.76|-77.45|P||
+Pixel Factory|VA|37.70|-77.44|O||
+Cavalier Innsbrook|VA|37.66|-77.57|O||
+Lumen Richmond 1|VA|37.65|-77.44|O||
+EdgeConneX Richmond - EDCRIC01|VA|37.64|-77.47|O||
+Lumen Richmond 2|VA|37.62|-77.50|O||
+Tuckahoe Technology Park|VA|37.62|-77.68|P|900|
+Infotel Systems|VA|37.61|-77.47|O||
+Richmond|VA|37.61|-77.42|O||
+Azalea|VA|37.60|-77.42|P|10|
+Province Group @Powhatan Technolog|VA|37.51|-77.73|A|2400|
+Atlantic Crossing|VA|37.50|-77.26|P||
+Project Loch|VA|37.50|-77.69|P||
+Project Loch|VA|37.50|-77.69|P||
+Bank of America|VA|37.50|-77.24|O||
+QTS Richmond (RIC1)|VA|37.49|-77.25|O||
+Meta Henrico|VA|37.48|-77.24|O||
+Meta Richmond|VA|37.48|-77.23|O||
+Sandston|VA|37.48|-77.23|O|200|
+Project Tropical|VA|37.47|-77.23|E||
+Project Skye|VA|37.45|-77.78|P||
+Google Botetourt County|VA|37.45|-79.92|P||
+Upper Magnolia Green West Tract A|VA|37.44|-77.77|P||
+Greenfield|VA|37.44|-79.91|P||
+Google Botetourt (Greenfield)|VA|37.44|-79.91|A||
+Upper Magnolia Green East|VA|37.42|-77.76|P||
+CoreWeave|VA|37.36|-77.33|P||
+Digital Fortress: Richmond|VA|37.36|-77.33|O|25|
+Virginia Information Technologies|VA|37.36|-77.33|O||
+Avaio Digital Partners|VA|37.36|-78.82|P|300|
+Chesterfield Google|VA|37.35|-77.31|P|200|
+Project Peanut|VA|37.34|-77.30|P||
+Google : Center for Research and T|VA|37.34|-80.00|P||
+Google|VA|37.34|-80.00|R||
+Hopewell|VA|37.30|-77.29|R|20|
+Heartland Innovative Technology (H|VA|37.29|-78.35|P||
+Google Botetourt County .|VA|37.27|-80.17|P||
+Menlo Equities MD-VA3|VA|37.21|-77.36|A|104|
+NuVu|VA|37.21|-77.36|A||
+Brush Mountain Blacksburg|VA|37.20|-80.41|O||
+Wagner Properties|VA|37.20|-77.34|P||
+Warrenton Group|VA|37.19|-77.42|P||
+Green Energy Center|VA|37.15|-76.69|P||
+Google : Summit View Business Park|VA|37.08|-79.93|P|100|
+Gretna|VA|36.98|-79.35|P||
+Mineral Gap|VA|36.98|-82.53|E||
+EdgeConneX Norfolk|VA|36.86|-76.24|O||
+Globalinx Virginia Beach|VA|36.78|-76.01|E|25|
+LYH03 Bailey – Microsoft|VA|36.78|-78.47|P||
+Telxius Cable Landing Station Virg|VA|36.78|-76.01|E||
+South Hill|VA|36.75|-78.10|P||
+Mid-Atlantic Advanced Manufacturin|VA|36.74|-77.51|P||
+Scott County Regional Business & T|VA|36.72|-82.80|P||
+Duffield Premier Site|VA|36.71|-82.80|O||
+Microsoft South Hill|VA|36.71|-78.13|A||
+Hillcrest|VA|36.70|-78.13|P||
+Microsoft Azure|VA|36.70|-78.36|E||
+Microsoft Ridge Road|VA|36.69|-78.36|P||
+Microsoft|VA|36.68|-78.38|O||
+Clarksville|VA|36.64|-78.52|P||
+Stack|VA|36.55|-79.60|P|299|2031
+North Olympic Peninsula|WA|48.04|-122.78|O||
+Csquare Seattle|WA|47.84|-122.30|O||
+Digital Fortress|WA|47.82|-122.29|O||
+TierPoint - Spokane (SPO03)|WA|47.67|-117.10|O||
+H5|WA|47.62|-122.34|O||
+TierPoint - Seattle|WA|47.62|-122.35|O||
+Digital Reality|WA|47.61|-122.34|O|13|
+Digital Reality|WA|47.61|-122.34|P||
+Starbucks|WA|47.58|-122.34|P|20|
+Seattle EdgeConneX Edge|WA|47.50|-122.29|O|5|
+Digital Fortress Seattle|WA|47.49|-122.29|O||
+Csquare Seattle SEA2-A|WA|47.44|-122.26|O||
+Equinix|WA|47.42|-122.25|O||
+Sabey - Columbia|WA|47.41|-120.19|O||
+Microsoft Malaga|WA|47.36|-120.16|O||
+Vantage|WA|47.25|-119.81|O||
+H5|WA|47.25|-119.82|O|82|
+CyrusOne Quincy|WA|47.24|-119.87|O||
+Blue Fern|WA|47.20|-120.97|P|20|
+Keel Infrastucture Grant Node|WA|47.20|-119.29|A|18|
+State|WA|47.03|-122.89|O||
+Atlas Agro|WA|46.36|-119.31|P||
+Beaver Dam Meta|WI|43.51|-88.82|A||2027
+Edge|WI|43.50|-88.81|P||
+Fredonia|WI|43.46|-87.94|P||
+Vantage Lighthouse|WI|43.45|-87.85|A|3599|2028
+Expedient Milwaukee (MKE1)|WI|42.86|-87.98|O|2|
+Microsoft International Drive|WI|42.70|-87.94|P||
+Microsoft Fairwater|WI|42.69|-87.93|P||
+Microsoft Fairwater|WI|42.68|-87.90|O|3300|2026
+Janesville|WI|42.66|-89.02|P|200|
+Kenosha Microsoft|WI|42.62|-87.97|P||
+Meta|WI|42.58|-89.00|P||
+Project Cornmaze|WI|42.58|-89.00|P||
+Stokes|WV|40.10|-80.70|P|100|2026
+NETL Computational Science & Eng|WV|39.67|-79.98|A||
+Penzance Management|WV|39.53|-77.89|P|600|
+NOAA Environmental Security Comput|WV|39.43|-80.20|P||2026
+Hog Lick Aggregates|WV|39.42|-80.21|P|700|
+QTS Kearneysville|WV|39.34|-77.85|P||
+Ridgeline Microgrid|WV|39.14|-79.49|A|1656|
+Mountaineer Gigasystem/ Monarch Cl|WV|38.91|-82.11|E|8000|2028
+Google Buffalo|WV|38.64|-81.97|P||
+Alpha Technologies|WV|38.42|-82.44|A||
+Adams Fork Harless|WV|37.75|-82.12|P|2399|
+Adams Fork Wharncliffe|WV|37.60|-81.95|P|2399|
+Wyoming Hyperscale Whitebox|WY|41.19|-110.77|A|5000|2030
+Related Digital Cheyenne|WY|41.14|-104.72|P|250|
+Microsoft Azure|WY|41.12|-104.90|A||
+Meta|WY|41.09|-104.83|P||
+Microsoft Cheyenne|WY|41.06|-104.77|P||

@@ -75,13 +75,16 @@ button,select,input{font:inherit}
 <main id="home" class="home" hidden>
  <section><div class="wrap">
   <h1 style="font-size:clamp(30px,4.5vw,46px)">Pick a state, then a utility</h1>
+  <div style="display:flex;flex-wrap:wrap;gap:4px 22px">
   <a class="natlink" href="#national">National view: constrained grid and large data center sites →</a>
-  <a class="natlink" href="#screen" style="margin-left:18px">Screening table: every utility, sortable →</a>
-  <a class="natlink" href="#re300" style="margin-left:18px">300 MW data center: cheapest renewable share →</a>
+  <a class="natlink" href="#screen">Screening table: every utility, sortable →</a>
+  <a class="natlink" href="#re300">300 MW data center: cheapest renewable share →</a>
+  <a class="natlink" href="#datacenters">Data centers: existing and proposed →</a>
+  </div>
   <p class="lead">Grid Atlas maps service territories, interties, load and data center demand for U.S. electric utilities from public data. Every utility opens an automated page built from public data. Hand-checked reviews add interties, data center requests and firming; they go state by state, ordered by data center pressure rather than a fixed list.</p>
   <div class="hgrid">
    <div class="card" style="padding:10px"><svg id="us" viewBox="0 0 960 600" role="img" aria-label="Map of U.S. states"></svg>
-    <div class="note" style="margin:4px 8px"><span class="chip" style="background:#e0b84b"></span>Has a reviewed utility &nbsp; <span class="chip" style="background:#2f7d68"></span>Automated pages; darker = more utilities</div></div>
+    <div class="lg" id="homeLg" style="margin:4px 8px"></div></div>
    <div class="card"><h3 id="stTitle">California</h3><p class="note" id="stNote" style="margin-top:0"></p><div class="ulist" id="ulist"></div></div>
   </div>
  </div></section>
@@ -141,6 +144,26 @@ button,select,input{font:inherit}
  </div></section>
 </main>
 
+<main id="dcv" class="scr" hidden>
+ <section><div class="wrap">
+  <h1 style="font-size:clamp(28px,4vw,40px)" id="dcTitle">Data centers, existing and proposed</h1>
+  <p class="lead" id="dcLead">Every data center in FracTracker’s national tracker, by status. Click a state to see its utility service territories with the sites on top.</p>
+  <div class="sfil">
+   <label>State<select id="dcSt"><option value="">United States</option></select></label>
+   <label class="ck"><input type="checkbox" id="dcO" checked> <span class="dot o"></span>Existing</label>
+   <label class="ck"><input type="checkbox" id="dcA" checked> <span class="dot a"></span>Under construction</label>
+   <label class="ck"><input type="checkbox" id="dcP" checked> <span class="dot p"></span>Proposed</label>
+   <button class="homebtn" id="dcBack" type="button" hidden style="background:var(--panel);color:var(--ink);border:1px solid var(--line)">← Whole country</button>
+  </div>
+  <p class="note" id="dcSum" style="margin:0 0 8px"></p>
+  <div class="dcgrid">
+   <div class="card" style="padding:10px"><svg id="dcmap" viewBox="0 0 960 600" role="img" aria-label="Map of data centers by status"></svg><div class="lg" id="dcLg"></div></div>
+   <div class="card"><h3 id="dcTblT">Top states</h3><p class="note" id="dcTblN" style="margin-top:0"></p><div class="stwrap" style="max-height:560px"><table class="stab" id="dcTbl" style="min-width:0"><thead></thead><tbody></tbody></table></div></div>
+  </div>
+  <p class="vint" id="dcVint"></p>
+ </div></section>
+</main>
+
 <!-- ================= NATIONAL ================= -->
 <style>
 .nat .ngrid{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);gap:16px;align-items:start}
@@ -149,6 +172,20 @@ button,select,input{font:inherit}
 #natmap .ar{stroke:light-dark(#fff,#10181a);stroke-width:.6}
 #natmap .stl{fill:none;stroke:light-dark(#555,#9aa);stroke-width:.5;pointer-events:none}
 #natmap circle{cursor:pointer}
+.dcgrid{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);gap:16px;align-items:start}
+@media(max-width:900px){.dcgrid{grid-template-columns:minmax(0,1fr)}}
+#dcmap{width:100%;height:auto;display:block}
+#dcmap .st{fill:light-dark(#f1efe8,#223036);stroke:light-dark(#b9b2a6,#3c4c52);stroke-width:.7;cursor:pointer}
+#dcmap .st:hover{fill:light-dark(#e6e1d4,#2c3c43)}
+#dcmap .ut{fill:light-dark(#2f7d68,#5aac89);fill-opacity:.07;stroke:light-dark(#2f7d68,#86c9a9);stroke-opacity:.55;stroke-width:.7;cursor:pointer}
+#dcmap .ut:hover,#dcmap .ut.on{fill-opacity:.28;stroke-width:1.6;stroke-opacity:1}
+#dcmap .so{fill:none;stroke:light-dark(#333,#ccc);stroke-width:1.3;pointer-events:none}
+#dcmap circle{stroke-width:1;cursor:pointer}
+#dcmap circle.o{fill:light-dark(#257de0,#338ced);stroke:light-dark(#fff,#10181a);fill-opacity:.85}
+#dcmap circle.a{fill:light-dark(#f47230,#e76624);stroke:light-dark(#fff,#10181a);fill-opacity:.9}
+#dcmap circle.p{fill:light-dark(#fff,#10181a);fill-opacity:.6;stroke:light-dark(#f47230,#e76624);stroke-width:1.6}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:-1px;margin-right:4px}
+.dot.o{background:light-dark(#257de0,#338ced)}.dot.a{background:light-dark(#f47230,#e76624)}.dot.p{border:2px solid light-dark(#f47230,#e76624)}
 #remap .st{fill:light-dark(#f1efe8,#223036);stroke:light-dark(#fff,#10181a);stroke-width:.8}
 #remap circle{cursor:pointer;stroke:light-dark(#fff,#10181a);stroke-width:1.5}
 #remap circle:hover,#remap circle:focus{stroke:var(--ink);stroke-width:2;outline:none}
@@ -461,7 +498,7 @@ const hideTip=()=>{tip.style.display='none'};
 const hover=(node,html)=>{node.addEventListener('pointermove',e=>{if(e.pointerType==='mouse')showTip(e,html())});node.addEventListener('pointerleave',hideTip)};
 
 const LIVE={'17609':'sce'};
-let REVIEWED=['CA'],RVU={};
+let REVIEWED=['CA'],RVU={},RVC={};
 const ABBR={Alabama:'AL',Alaska:'AK',Arizona:'AZ',Arkansas:'AR',California:'CA',Colorado:'CO',Connecticut:'CT',Delaware:'DE','District of Columbia':'DC',Florida:'FL',Georgia:'GA',Hawaii:'HI',Idaho:'ID',Illinois:'IL',Indiana:'IN',Iowa:'IA',Kansas:'KS',Kentucky:'KY',Louisiana:'LA',Maine:'ME',Maryland:'MD',Massachusetts:'MA',Michigan:'MI',Minnesota:'MN',Mississippi:'MS',Missouri:'MO',Montana:'MT',Nebraska:'NE',Nevada:'NV','New Hampshire':'NH','New Jersey':'NJ','New Mexico':'NM','New York':'NY','North Carolina':'NC','North Dakota':'ND',Ohio:'OH',Oklahoma:'OK',Oregon:'OR',Pennsylvania:'PA','Rhode Island':'RI','South Carolina':'SC','South Dakota':'SD',Tennessee:'TN',Texas:'TX',Utah:'UT',Vermont:'VT',Virginia:'VA',Washington:'WA','West Virginia':'WV',Wisconsin:'WI',Wyoming:'WY'};
 const ALIAS={pepco:'potomac electric',bge:'baltimore gas',comed:'commonwealth edison','con ed':'consolidated edison',coned:'consolidated edison',conedison:'consolidated edison',dominion:'virginia electric','dominion energy':'virginia electric',fpl:'florida power & light',pge:'pacific gas','pg&e':'pacific gas',sdge:'san diego gas','sdg&e':'san diego gas',sce:'southern california edison',edison:'edison',ladwp:'los angeles department',aps:'arizona public service',srp:'salt river',tep:'tucson electric','nv energy':'nevada power',pseg:'public service elec','pse&g':'public service elec',xcel:'northern states power',smud:'sacramento municipal',lipa:'long island',tva:'tennessee valley',aep:'appalachian power',pge_or:'portland general',pse:'puget sound',jcp:'jersey central',peco:'peco',ppl:'ppl electric',duquesne:'duquesne',entergy:'entergy',duke:'duke energy',ameren:'ameren',evergy:'evergy',oncor:'oncor',centerpoint:'centerpoint'};
 const NAME=Object.fromEntries(Object.entries(ABBR).map(([k,v])=>[v,k]));
@@ -487,13 +524,15 @@ hits.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)retur
 // ---------- home ----------
 let usDrawn=false,curSt='CA';
 function drawUS(S){
- const svg=$('#us');const cnt={};for(const r of U)for(const a of r[8]||[r[2]])cnt[a]=(cnt[a]||0)+1;const mx=Math.max(...Object.values(cnt));
- for(const s of S){const a=ABBR[s.n];if(!a)continue;const n=cnt[a]||0;
-  const base=REVIEWED.includes(a)?'#e0b84b':`color-mix(in srgb, #2f7d68 ${Math.round(18+62*Math.sqrt(n/mx))}%, light-dark(#f4f2ec,#22313a))`;
-  const p=el('path',{d:s.d,fill:base,tabindex:0,role:'button','aria-label':s.n,'data-st':a},svg);
-  hover(p,()=>`<b>${esc(s.n)}</b><span>${n} utilities, all with automated pages${REVIEWED.includes(a)?' · '+(a==='CA'?'SCE':'main utility')+' reviewed':''}</span>`);
+ const svg=$('#us');const cnt={};for(const r of U)for(const a of r[8]||[r[2]])cnt[a]=(cnt[a]||0)+1;
+ const BIN=[[1,1],[2,3],[4,6],[7,99]],COL=['light-dark(#7dbd9f,#2f7259)','light-dark(#56a382,#3f8c6c)','light-dark(#3a8f6c,#5aac89)','light-dark(#236e51,#86c9a9)'];
+ const bi=v=>BIN.findIndex(([a,b])=>v>=a&&v<=b);
+ for(const s of S){const a=ABBR[s.n];if(!a)continue;const n=cnt[a]||0,r=RVC[a]||(a==='CA'?1:0);
+  const p=el('path',{d:s.d,fill:r?COL[bi(r)]:'light-dark(#e6e6e6,#2a3439)',tabindex:0,role:'button','aria-label':`${s.n}: ${r} reviewed utilities`,'data-st':a},svg);
+  hover(p,()=>`<b>${esc(s.n)}</b><span>${r} reviewed ${r===1?'utility':'utilities'} · ${n} utilities with automated pages</span>`);
   p.addEventListener('click',()=>pickState(a));p.addEventListener('keydown',e=>{if(e.key==='Enter')pickState(a)});
  }
+ $('#homeLg').innerHTML='<span style="font-weight:600">Hand-checked reviews per state</span>'+BIN.map(([a,b],i)=>`<span><span class="chip" style="background:${COL[i]}"></span>${a===b?a:b>50?a+'+':a+'\u2013'+b}</span>`).join('')+'<span class="dim">Every utility also has an automated page.</span>';
  usDrawn=true;
 }
 function pickState(a,hl){
@@ -507,26 +546,27 @@ function pickState(a,hl){
 $('#ulist').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const r=U.find(x=>x[0]===b.dataset.u);if(r&&openable(r,curSt))location.hash=hrefFor(r,curSt)});
 
 // ---------- routing ----------
-let sceReady=false,natReady=false,scrReady=false,reReady=false,PACKS=new Set(),genKey='';
+let sceReady=false,natReady=false,scrReady=false,reReady=false,dcReady=false,PACKS=new Set(),genKey='';
 async function route(){
  hideTip();
  const h=location.hash,gm=h.match(/^#([a-z]{2})-([A-Za-z0-9]+)$/);
- const v=h==='#sce'?'sce':h==='#national'?'nat':h==='#screen'?'scr':h==='#re300'?'re':gm?'gen':'home';
- $('#home').hidden=v!=='home';$('#sce').hidden=v!=='sce';$('#gen').hidden=v!=='gen';$('#nat').hidden=v!=='nat';$('#scr').hidden=v!=='scr';$('#re').hidden=v!=='re';$('#homebtn').hidden=v==='home';
- $('#crumb').textContent=v==='sce'?'California › Southern California Edison':v==='gen'?'':v==='nat'?'United States › Grid pressure and data centers':v==='scr'?'United States › Screening table':v==='re'?'United States › 300 MW renewable share':'United States';
+ const v=h==='#sce'?'sce':h==='#national'?'nat':h==='#screen'?'scr':h==='#re300'?'re':(h==='#datacenters'||h.startsWith('#datacenters-'))?'dcv':gm?'gen':'home';
+ $('#home').hidden=v!=='home';$('#sce').hidden=v!=='sce';$('#gen').hidden=v!=='gen';$('#nat').hidden=v!=='nat';$('#scr').hidden=v!=='scr';$('#re').hidden=v!=='re';$('#dcv').hidden=v!=='dcv';$('#homebtn').hidden=v==='home';
+ $('#crumb').textContent=v==='sce'?'California › Southern California Edison':v==='gen'?'':v==='nat'?'United States › Grid pressure and data centers':v==='scr'?'United States › Screening table':v==='re'?'United States › 300 MW renewable share':v==='dcv'?'United States › Data centers':'United States';
  document.title=v==='sce'?'Grid Atlas: Southern California Edison':'Grid Atlas';
  if(v==='home'&&!usDrawn){drawUS(await get('data/us_states.json'));pickState(curSt)}
  if(v==='sce'&&!sceReady){sceReady=true;await buildSCE()}
  if(v==='nat'&&!natReady){natReady=true;await buildNat()}
  if(v==='scr'&&!scrReady){scrReady=true;await buildScr()}
  if(v==='re'&&!reReady){reReady=true;await buildRe()}
+ if(v==='dcv'){if(!dcReady){dcReady=true;await buildDC()}await dcShow(h.startsWith('#datacenters-')?h.slice(13).toUpperCase():'')}
  if(v==='gen'&&genKey!==h){genKey=h;await buildGen(gm[1].toUpperCase(),gm[2])}
  scrollTo(0,0);
 }
 const openable=(r,st)=>LIVE[r[0]]||PACKS.has(st);
 const hrefFor=(r,st)=>LIVE[r[0]]?'#'+LIVE[r[0]]:'#'+st.toLowerCase()+'-'+r[0];
 addEventListener('hashchange',route);
-Promise.all([get('data/utilities.json'),get('data/packs/index.json').catch(()=>[]),get('data/reviews/index.json').catch(()=>null)]).then(([d,pk,ri])=>{U=d;PACKS=new Set(pk);if(ri){REVIEWED=[...new Set(['CA',...ri.states])];for(const st in ri.utilities)for(const id of ri.utilities[st])RVU[id]=1}$('#q').placeholder=`Search ${fmt(U.length)} utilities or a state`;route()}).catch(()=>{route()});
+Promise.all([get('data/utilities.json'),get('data/packs/index.json').catch(()=>[]),get('data/reviews/index.json').catch(()=>null)]).then(([d,pk,ri])=>{U=d;PACKS=new Set(pk);if(ri){REVIEWED=[...new Set(['CA',...ri.states])];for(const st in ri.utilities){RVC[st]=ri.utilities[st].length;for(const id of ri.utilities[st])RVU[id]=1}}$('#q').placeholder=`Search ${fmt(U.length)} utilities or a state`;route()}).catch(()=>{route()});
 
 
 // ======================= NATIONAL VIEW =======================
@@ -558,6 +598,78 @@ async function buildRe(){
  $('#reVint').innerHTML=`<b>How it is figured (screening only).</b> Load ${R.load_mw} MW flat, every hour. Solar and wind use the same shapes as the review firming calculator: each month's average day from the state's or utility's review (solar from monthly sunlight, wind from the review's capacity factor; where a review says there is little usable wind, wind is left out). Batteries are 4-hour, ${Math.round(R.rte*100)}% round trip, cycling daily. The model tries every mix in steps (solar up to 5× load, wind up to 3×, batteries up to 24 MWh per MW) and keeps the cheapest. Surplus power is curtailed with no value.<br>
 <b>Costs, per year:</b> solar $${C.solar}/kWac and wind $${C.wind}/kW, without tax credits, since most projects for a 2028+ load miss the Dec. 31, 2027 in-service deadline (OBBBA, July 2025); batteries $${C.batt_kwh}/kWh plus $${C.batt_kw}/kW after the 30% storage credit, which runs into the 2030s. Depending on sunlight and wind, these work out to roughly $50–85/MWh for solar and $50–90/MWh for wind, inside <a href="https://utilitydive.com/news/renewables-remain-cheapest-lcoe-rising-lazard/825443/" target="_blank" rel="noopener">Lazard 2026</a> ranges ($40–98 and $37–99); battery costs follow <a href="https://docs.nrel.gov/docs/fy25osti/93281.pdf" target="_blank" rel="noopener">NREL 2025</a>. Lazard puts a new gas combined-cycle plant at about $90/MWh in 2026, the default backup price.<br>
 <b>What it leaves out:</b> cloudy weeks and wind lulls (average days overstate wind-heavy shares), local cost differences, land and interconnection limits, transmission to remote wind, and the value of surplus power. Utilities without their own review use their state's first review for sunlight and wind. Built ${esc(R.built)}.`;
+}
+// ---------- data centers: existing and proposed ----------
+let DCD=null,DCN=null;const DCK={O:'o',E:'o',A:'a',P:'p',R:'p'},DCL={O:'Operating',E:'Operating, expanding',A:'Approved or under construction',P:'Proposed',R:'Pre-proposal'};
+async function buildDC(){
+ [DCD,DCN]=await Promise.all([get('data/dcmap.json'),get('data/natmap.json')]);
+ const sts=[...new Set(DCD.rows.map(r=>r[1]))].sort();
+ $('#dcSt').innerHTML='<option value="">United States</option>'+Object.keys(NAME).filter(a=>a.length===2).sort((a,b)=>NAME[a].localeCompare(NAME[b])).map(a=>`<option value="${a}">${esc(NAME[a])}${sts.includes(a)?'':' (none listed)'}</option>`).join('');
+ $('#dcSt').onchange=e=>{location.hash=e.target.value?'#datacenters-'+e.target.value.toLowerCase():'#datacenters'};
+ $('#dcBack').onclick=()=>{location.hash='#datacenters'};
+ for(const k of ['#dcO','#dcA','#dcP'])$(k).onchange=dcFilter;
+ $('#dcLg').innerHTML='<span><span class="dot o"></span>Existing (operating or expanding)</span><span><span class="dot a"></span>Approved or under construction</span><span><span class="dot p"></span>Proposed or pre-proposal</span><span class="dim">Dot area: planned MW where known; small dots have no MW listed.</span>';
+ $('#dcVint').innerHTML=`<b>Source.</b> <a href="https://www.fractracker.org/?p=75937" target="_blank" rel="noopener">FracTracker Alliance, U.S. Data Center Tracker</a> (public map service, retrieved Dec 19, 2026; latest record update Oct 27, 2026). ${fmt(DCD.rows.length)} sites shown; suspended and cancelled projects are left out. FracTracker focuses on proposed and under-construction sites and is still adding smaller operating ones, so existing sites are undercounted outside major hubs. Locations are FracTracker\u2019s, rounded to about 1 km; dots at the same spot are fanned out. Service territories: HIFLD (ORNL) retail service territories. FracTracker data are for non-commercial use.`;
+}
+const dcR=mw=>mw?Math.min(16,2.6+Math.sqrt(mw)/4.2):2.6;
+function dcFilter(){const on={o:$('#dcO').checked,a:$('#dcA').checked,p:$('#dcP').checked};for(const c of document.querySelectorAll('#dcmap circle'))c.style.display=on[c.getAttribute('class')]?'':'none';dcSummary()}
+let DCcur=[];
+function dcSummary(){const on={o:$('#dcO').checked,a:$('#dcA').checked,p:$('#dcP').checked};const L=DCcur.filter(r=>on[DCK[r[4]]]);
+ const c=k=>L.filter(r=>DCK[r[4]]===k),mw=a=>a.reduce((t,r)=>t+(r[5]||0),0),u=a=>a.filter(r=>!r[5]).length;
+ $('#dcSum').textContent=['o','a','p'].filter(k=>on[k]).map(k=>{const a=c(k);return `${{o:'Existing',a:'Under construction',p:'Proposed'}[k]}: ${fmt(a.length)} sites, ${fmt(mw(a)/1000)} GW listed (${u(a)} without MW)`}).join(' \u00b7 ')}
+function dcDots(svg,rows,P){const g=el('g',{},svg);const seen={};
+ for(const r of [...rows].sort((a,b)=>(b[5]||0)-(a[5]||0))){let[x,y]=P(r[3],r[2],r);const key=Math.round(x)+','+Math.round(y),n=seen[key]=(seen[key]||0)+1;if(n>1){const a=n*2.4,d=1.6*Math.sqrt(n);x+=d*Math.cos(a);y+=d*Math.sin(a)}
+  const c=el('circle',{cx:x.toFixed(1),cy:y.toFixed(1),r:dcR(r[5]).toFixed(1),class:DCK[r[4]],tabindex:0,'data-st':r[1]},g);
+  hover(c,()=>`<b>${esc(r[0]||'Unnamed site')}</b><span>${esc(DCL[r[4]])} \u00b7 ${esc(NAME[r[1]]||r[1])}</span><span>${r[5]?fmt(r[5])+' MW listed':'No MW listed'}${r[6]?' \u00b7 online '+r[6]:''}</span>${r.ut?`<span>Utility territory: ${esc(r.ut)}</span>`:''}`)}
+}
+async function dcShow(st){
+ if(!DCD)return;$('#dcSt').value=st;$('#dcBack').hidden=!st;const svg=$('#dcmap');svg.innerHTML='';
+ if(!st){ // national
+  $('#dcTitle').textContent='Data centers, existing and proposed';$('#dcLead').textContent='Every data center in FracTracker\u2019s national tracker, by status. Click a state to see its utility service territories with the sites on top.';
+  const S=await get('data/us_states.json');const gS=el('g',{},svg);
+  for(const t of S){const a=ABBR[t.n];if(!a)continue;const n=DCD.rows.filter(r=>r[1]===a).length;
+   const p=el('path',{d:t.d,class:'st',tabindex:0,role:'button','aria-label':`${t.n}: ${n} tracked data centers`},gS);
+   hover(p,()=>`<b>${esc(t.n)}</b><span>${n} tracked data centers \u00b7 click for territories</span>`);
+   p.addEventListener('click',()=>{location.hash='#datacenters-'+a.toLowerCase()});p.addEventListener('keydown',e=>{if(e.key==='Enter')location.hash='#datacenters-'+a.toLowerCase()})}
+  DCcur=DCD.rows;dcDots(svg,DCcur.filter(r=>r[7]!=null),(lo,la,r)=>[r[7],r[8]]);
+  svg.onclick=e=>{const c=e.target.closest('circle');if(c&&c.dataset.st)location.hash='#datacenters-'+c.dataset.st.toLowerCase()};
+  const by={};for(const r of DCcur){const o=by[r[1]]||(by[r[1]]={o:0,a:0,p:0,mw:0});o[DCK[r[4]]]++;o.mw+=r[5]||0}
+  $('#dcTblT').textContent='States by number of sites';$('#dcTblN').textContent='Build = approved or under construction. GW = sum of listed MW; many sites list none.';
+  $('#dcTbl thead').innerHTML='<tr><th>State</th><th class="n">Exist.</th><th class="n">Build</th><th class="n">Prop.</th><th class="n">GW</th></tr>';
+  $('#dcTbl tbody').innerHTML=Object.entries(by).sort((a,b)=>(b[1].o+b[1].a+b[1].p)-(a[1].o+a[1].a+a[1].p)).map(([a,o])=>`<tr><td><a href="#datacenters-${a.toLowerCase()}">${esc(NAME[a]||a)}</a></td><td class="n">${o.o}</td><td class="n">${o.a}</td><td class="n">${o.p}</td><td class="n">${(o.mw/1000).toFixed(1)}</td></tr>`).join('');
+  dcFilter();return}
+ // state view
+ $('#dcTitle').textContent=`Data centers in ${NAME[st]||st}`;$('#dcLead').textContent='Utility service territories (outlined) with every tracked data center on top. Hover a territory to name it; click it to open the utility\u2019s page.';
+ svg.onclick=null;svg.innerHTML='<text x="480" y="300" text-anchor="middle" fill="currentColor">Loading territories\u2026</text>';
+ let pk=null;try{pk=await get('data/packs/'+st+'.json')}catch(e){}
+ svg.innerHTML='';
+ const rows=DCD.rows.filter(r=>r[1]===st);DCcur=rows;
+ const bb=pk?pk.bbox:[Math.min(...rows.map(r=>r[3]))-1,Math.min(...rows.map(r=>r[2]))-1,Math.max(...rows.map(r=>r[3]))+1,Math.max(...rows.map(r=>r[2]))+1];
+ const cl=Math.cos((bb[1]+bb[3])/2*Math.PI/180),W=960,H=600,pad=16,kx=(W-2*pad)/((bb[2]-bb[0])*cl),ky=(H-2*pad)/(bb[3]-bb[1]),k=Math.min(kx,ky);
+ const ox=(W-k*(bb[2]-bb[0])*cl)/2,oy=(H-k*(bb[3]-bb[1]))/2;const P=(lo,la)=>[ox+(lo-bb[0])*cl*k,H-oy-(la-bb[1])*k];
+ const pth=rg=>'M'+rg.map(([lo,la])=>P(lo,la).map(v=>v.toFixed(1)).join(',')).join('L')+'Z';
+ const inside=(lo,la,rings)=>{let c=false;for(const rg of rings)for(let i=0,j=rg.length-1;i<rg.length;j=i++){const[xi,yi]=rg[i],[xj,yj]=rg[j];if((yi>la)!==(yj>la)&&lo<(xj-xi)*(la-yi)/(yj-yi)+xi)c=!c}return c};
+ const cnt={};
+ if(pk){for(const rg of pk.state_rings||[])el('path',{d:pth(rg),fill:'light-dark(#f6f4ee,#1c272b)',stroke:'none'},svg);
+  {const df=el('defs',{},svg),cp=el('clipPath',{id:'dcclip'},df);for(const rg of pk.state_rings||[])el('path',{d:pth(rg)},cp)}
+  const gU=el('g',{'clip-path':'url(#dcclip)'},svg);
+  const us=[...pk.utilities].filter(u=>u.rings&&u.rings.length&&String(u.serves)!=='False').sort((a,b)=>(+b.cust||0)-(+a.cust||0));
+  for(const u of us){const p=el('path',{d:u.rings.map(pth).join(''),class:'ut','fill-rule':'evenodd'},gU);
+   hover(p,()=>`<b>${esc(tidy(u.name))}</b><span>${esc(u.type||'')} \u00b7 ${fmt(+u.cust||0)} customers</span><span>${cnt[u.id]?cnt[u.id].n+' tracked sites in territory':'No tracked sites in territory'}${RVU[u.id]?' \u00b7 reviewed':''}</span>`);
+   p.addEventListener('click',()=>{const r=U.find(x=>x[0]===u.id);if(r&&openable(r,st))location.hash=hrefFor(r,st)});u._p=p}
+  for(const rg of pk.state_rings||[])el('path',{d:pth(rg),class:'so'},svg);
+  for(const r of rows){const hits=us.filter(u=>inside(r[3],r[2],u.rings));
+   // attribute to the most specific (smallest) serving territory
+   hits.sort((a,b)=>(+a.cust||0)-(+b.cust||0));r.ut=hits.length?tidy(hits[0].name)+(hits.length>1?` (+${hits.length-1} overlapping)`:''):null;
+   for(const u of hits){const o=cnt[u.id]||(cnt[u.id]={n:0,o:0,a:0,p:0,mw:0,u});o.n++;o[DCK[r[4]]]++;o.mw+=r[5]||0}}
+ }
+ dcDots(svg,rows,P);
+ const L=Object.values(cnt).sort((a,b)=>b.n-a.n);
+ $('#dcTblT').textContent=pk?'Utilities whose territory holds tracked sites':'No territory data for this state';$('#dcTblN').textContent=pk?'Build = approved or under construction. Mapped territories overlap, so a site inside two territories counts for both.':'';
+ $('#dcTbl thead').innerHTML='<tr><th>Utility</th><th class="n">Exist.</th><th class="n">Build</th><th class="n">Prop.</th><th class="n">GW</th></tr>';
+ $('#dcTbl tbody').innerHTML=L.length?L.map(o=>{const r=U.find(x=>x[0]===o.u.id);const href=r&&openable(r,st)?hrefFor(r,st):'';return `<tr data-u="${esc(o.u.id)}"><td>${href?`<a href="${href}">${esc(tidy(o.u.name))}</a>`:esc(tidy(o.u.name))}${RVU[o.u.id]?' <span class="rk" style="border:1px solid #e0b84b">reviewed</span>':''}</td><td class="n">${o.o}</td><td class="n">${o.a}</td><td class="n">${o.p}</td><td class="n">${(o.mw/1000).toFixed(1)}</td></tr>`}).join(''):`<tr><td colspan="5">${rows.length?'Sites fall outside mapped territories.':'FracTracker lists no data centers in this state.'}</td></tr>`;
+ for(const tr of document.querySelectorAll('#dcTbl tbody tr[data-u]')){const o=cnt[tr.dataset.u];tr.onmouseenter=()=>o.u._p&&o.u._p.classList.add('on');tr.onmouseleave=()=>o.u._p&&o.u._p.classList.remove('on')}
+ dcFilter();
 }
 async function buildScr(){
  const SC=await get('data/screen.json').catch(()=>({states:{},rev:{}}));
