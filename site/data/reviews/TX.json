@@ -157,6 +157,461 @@
 ]
 ]
 }
+},
+"8901": {
+"headline": "CenterPoint Houston submitted 17 GW of large loads to ERCOT\u2019s Batch Zero against a 21 GW system peak; it expects 8 GW of data centers energized by 2029.",
+"nerc": [
+"ERCOT",
+"High from 2029"
+],
+"load": "ERCO:COAS",
+"kpi": {
+"cust": 2900000,
+"ba": "ERCO",
+"cust_label": "Metered customers (company, 2026)"
+},
+"dc": [
+[
+"Batch Zero submissions",
+"17+ GW; ~14 GW expected eligible",
+"Q3 2026",
+"Utility Dive",
+"https://utilitydive.com/news/centerpoint-energy-14-gw-texas-batch-zero-large-load-earnings/826329"
+],
+[
+"Data center load to be energized",
+"8 GW by 2029 (3.5 GW under construction), 4.2 GW more after",
+"Apr 2026",
+"Utility Dive",
+"https://www.utilitydive.com/news/centerpoint-energy-data-center-load-earnings/818293/"
+],
+[
+"Current system peak (for scale)",
+"~21 GW",
+"2026",
+"Utility Dive",
+"https://utilitydive.com/news/centerpoint-energy-14-gw-texas-batch-zero-large-load-earnings/826329"
+],
+[
+"Peak load growth expected",
+"+50% by 2029",
+"Feb 2026",
+"Utility Dive",
+"https://www.utilitydive.com/news/centerpoint-peak-load-to-jump-50-by-2029-2-years-early/812542/"
+]
+],
+"policy": [
+"Wires-only utility: large loads interconnect through ERCOT\u2019s SB 6 / Batch Zero process (75 MW+).",
+"10-year capital plan raised to $66.7B, largely for Houston load growth."
+],
+"neighbors": [
+[
+"Oncor",
+"ERCO:NCEN",
+"North and Central Texas"
+],
+[
+"Entergy Texas",
+"MISO",
+"East of Houston, outside ERCOT"
+],
+[
+"AEP Texas",
+"ERCO:SOUT",
+"South Texas"
+]
+],
+"ghi": [
+3.0,
+3.7,
+4.5,
+5.2,
+5.8,
+6.3,
+6.3,
+5.9,
+5.2,
+4.5,
+3.4,
+2.8
+],
+"ghi_label": "Houston",
+"lat": 29.8,
+"wind_cf": 0.35,
+"wind_note": "Gulf Coast wind, about 35% (approximate).",
+"notes": [
+"Load shape is ERCOT\u2019s Coast weather zone (greater Houston)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "City of Houston (Lake Houston, Lake Livingston via Trinity River, Lake Conroe); subsidence districts restrict groundwater.",
+"notes": [
+"Harris-Galveston Subsidence District limits groundwater pumping."
+],
+"stress": [
+"Not among WRI\u2019s highest-stress states, but about 74% of Texas was in drought in 2026",
+"Industrial Info",
+"https://www.industrialinfo.com/iirenergy/industry-news/article/data-centers-bring-critical-water-challenges-to-drought-ridden-texas--353616"
+],
+"rights": "Surface water: prior appropriation (TCEQ). Groundwater: rule of capture, managed by local groundwater conservation districts."
+},
+"land": {
+"sites": [
+[
+"Greater Houston large-load pipeline",
+"~14 GW eligible in Batch Zero",
+"Third 765 kV import path planned",
+"S&P Global",
+"https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/102726-centerpoint-energy-boosts-capital-spending-plan-to-accommodate-large-load-growth"
+]
+],
+"rules": [
+[
+"ERCOT Data Center State and Community Impact Report (Dec 2026)",
+"https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf"
+]
+],
+"value": [
+"Texas 2026",
+2790,
+2420
+]
+}
+},
+"16604": {
+"headline": "CPS Energy (San Antonio) has up to 17 GW of large load in its pipeline against a ~6 GW peak; it is weighing a separate large-load rate class.",
+"nerc": [
+"ERCOT",
+"High from 2029"
+],
+"load": "ERCO:SCEN",
+"dc": [
+[
+"Large-load pipeline",
+"Up to 17 GW",
+"Jul 2026",
+"KSAT",
+"https://www.ksat.com/news/local/2026/07/23/cps-energy-says-no-rate-hike-is-planned-as-texas-braces-for-massive-energy-demand-surge/"
+],
+[
+"Data center customers today",
+"~21, ~$110M non-fuel revenue a year",
+"Mar 2026",
+"CPS Energy",
+"https://www.cpsenergy.com/content/dam/corporate/en/Documents/CAC-Meetings/CIC_LargeLoadPresentation_3626_ADA.pdf"
+],
+[
+"Large load share of sales",
+"9% today, 19% by FY2031",
+"Mar 2026",
+"CPS Energy",
+"https://dr.cpsenergy.com/content/dam/corporate/en/Documents/BSession_CCRDistrict6_Presentation_ada_031726.pdf"
+],
+[
+"Summer system peak (for scale)",
+"~6,000 MW",
+"Nov 2025",
+"KSAT",
+"https://www.ksat.com/news/local/2025/11/14/cps-energy-and-saws-plan-and-brace-for-growth-from-data-centers"
+]
+],
+"policy": [
+"Long-term agreements require full recovery of infrastructure costs; study fees charged for large loads.",
+"Cost of service study considering a separate large-load rate class."
+],
+"neighbors": [
+[
+"Austin Energy",
+"ERCO:SCEN",
+"North on I-35"
+],
+[
+"AEP Texas",
+"ERCO:SOUT",
+"South and west"
+],
+[
+"Pedernales / Guadalupe Valley co-ops",
+"ERCOT",
+"Surrounding counties"
+]
+],
+"ghi": [
+3.3,
+4.0,
+5.0,
+5.6,
+6.0,
+6.7,
+6.9,
+6.5,
+5.6,
+4.6,
+3.6,
+3.1
+],
+"ghi_label": "San Antonio",
+"lat": 29.4,
+"wind_cf": 0.35,
+"wind_note": "West Texas and Panhandle wind, about 35% capacity factor (approximate).",
+"notes": [
+"Load shape is ERCOT\u2019s South Central weather zone (San Antonio and Austin)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "San Antonio Water System: Edwards Aquifer (pumping limits under the Edwards Aquifer Authority) plus Vista Ridge pipeline.",
+"notes": [
+"SAWS and CPS are planning jointly for data center water and power."
+],
+"stress": [
+"Not among WRI\u2019s highest-stress states, but about 74% of Texas was in drought in 2026",
+"Industrial Info",
+"https://www.industrialinfo.com/iirenergy/industry-news/article/data-centers-bring-critical-water-challenges-to-drought-ridden-texas--353616"
+],
+"rights": "Surface water: prior appropriation (TCEQ). Groundwater: rule of capture, managed by local groundwater conservation districts."
+},
+"land": {
+"sites": [
+[
+"Stream Data Centers, west San Antonio",
+"200 MW hyperscale campus",
+"Broke ground 2025",
+"DCD",
+"https://datacenterdynamics.com/en/news/cps-energy-to-invest-upwards-of-13bn-in-transmission-and-generation-to-meet-rapid-data-center-growth-in-texas"
+]
+],
+"rules": [
+[
+"Edwards Aquifer Authority withdrawal permits",
+"https://www.edwardsaquifer.org/"
+]
+],
+"value": [
+"Texas 2026",
+2790,
+2420
+]
+}
+},
+"3278": {
+"headline": "AEP Texas has 36 GW of large loads under letters of agreement, nearly all data centers, including about 9.5 GW in the Rio Grande Valley and a 27 GW Panhandle cluster planned on 765 kV.",
+"nerc": [
+"ERCOT",
+"High from 2029"
+],
+"load": "ERCO:SOUT",
+"kpi": {
+"cust": 1122118,
+"ba": "ERCO",
+"cust_label": "Connected customers, AEP Texas total (2024)"
+},
+"dc": [
+[
+"Large load under letters of agreement (AEP Texas)",
+"36 GW",
+"Feb 2026",
+"Utility Dive",
+"https://www.utilitydive.com/news/aep-large-load-data-center-earnings/812181/"
+],
+[
+"Rio Grande Valley signed agreements",
+"~9.5 GW vs ~2.6 GW existing load",
+"Jul 2026",
+"AEP to ERCOT RPG",
+"https://www.ercot.com/files/docs/2026/07/20/14.-AEPSC-RGV-System-Improvements-26RPG009-OVERVIEW.pdf"
+],
+[
+"Panhandle load additions (AEPSC study)",
+"~27 GW at 345 kV stations",
+"Jul 2026",
+"AEP to ERCOT RPG",
+"https://www.ercot.com/files/docs/2026/07/20/11.-Panhandle-RPG-overview_v1.pdf"
+]
+],
+"policy": [
+"Signed ERCOT load agreements require land, studies, load forecasts and full funding of related construction.",
+"Up to $3.26B federal loan for AEP Texas grid upgrades."
+],
+"neighbors": [
+[
+"CenterPoint Houston",
+"ERCO:COAS",
+"Houston"
+],
+[
+"CPS Energy",
+"ERCO:SCEN",
+"San Antonio"
+],
+[
+"Sharyland / Magic Valley co-op",
+"ERCOT",
+"Rio Grande Valley"
+]
+],
+"ghi": [
+3.4,
+4.1,
+5.0,
+5.6,
+6.0,
+6.6,
+6.8,
+6.4,
+5.6,
+4.7,
+3.7,
+3.2
+],
+"ghi_label": "Corpus Christi / Rio Grande Valley",
+"lat": 27.5,
+"wind_cf": 0.38,
+"wind_note": "South Texas coastal wind, about 35\u201340% (approximate).",
+"notes": [
+"Load shape is ERCOT\u2019s Southern weather zone; AEP Texas North (Abilene/West) is in the West zone. Customer count is the combined AEP Texas total."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Rio Grande (treaty-limited, 1944 U.S.\u2013Mexico treaty) and Nueces basin reservoirs; Corpus Christi has faced emergency water restrictions.",
+"notes": [
+"South Texas water supply is a binding constraint for evaporative cooling."
+],
+"stress": [
+"Not among WRI\u2019s highest-stress states, but about 74% of Texas was in drought in 2026",
+"Industrial Info",
+"https://www.industrialinfo.com/iirenergy/industry-news/article/data-centers-bring-critical-water-challenges-to-drought-ridden-texas--353616"
+],
+"rights": "Surface water: prior appropriation (TCEQ). Groundwater: rule of capture, managed by local groundwater conservation districts."
+},
+"land": {
+"sites": [
+[
+"Rio Grande Valley load cluster",
+"~9.5 GW signed",
+"New 765 kV upgrades proposed",
+"AEP to ERCOT RPG",
+"https://www.ercot.com/files/docs/2026/07/20/14.-AEPSC-RGV-System-Improvements-26RPG009-OVERVIEW.pdf"
+]
+],
+"rules": [],
+"value": [
+"Texas 2026",
+2790,
+2420
+]
+}
+},
+"1015": {
+"headline": "Austin Energy serves 10 small data centers (1\u201320 MW) and is writing city rules for large data centers; it won\u2019t offer incentives, and inquiries now run 20\u2013300 MW and up.",
+"nerc": [
+"ERCOT",
+"High from 2029"
+],
+"load": "ERCO:SCEN",
+"dc": [
+[
+"Data centers served",
+"10, each 1\u201320 MW",
+"Aug 2026",
+"KUT",
+"https://www.kut.org/text/austin/2026-08-24/austin-races-to-regulate-ai-data-centers-before-they-strain-citys-water-and-power"
+],
+[
+"System peak (for scale)",
+"Just over 3 GW, ~570,000 customers",
+"Dec 2025",
+"Spectrum News",
+"https://spectrumlocalnews.com/tx/austin/news/2025/12/31/austin-to-prepare-for-increased-power-usage-for-data-centers"
+],
+[
+"Inquiries below the 75 MW state threshold",
+"20\u201374 MW projects",
+"2026",
+"CBS Austin",
+"https://cbsaustin.com/news/local/austin-considers-stricter-rules-for-data-centers-amid-water-energy-concerns"
+]
+],
+"policy": [
+"Below 75 MW: local studies, 100% of line-extension costs paid by the customer, curtailment obligations.",
+"City Council adopting data center rules in phases (Title 4 changes Dec 2026); no economic incentives."
+],
+"neighbors": [
+[
+"CPS Energy",
+"ERCO:SCEN",
+"San Antonio"
+],
+[
+"Pedernales Electric Co-op",
+"ERCOT",
+"Hill Country"
+],
+[
+"Bluebonnet Electric Co-op",
+"ERCOT",
+"East and south (Lockhart megasite)"
+]
+],
+"ghi": [
+3.2,
+3.9,
+4.9,
+5.5,
+5.9,
+6.6,
+6.9,
+6.5,
+5.5,
+4.5,
+3.5,
+3.0
+],
+"ghi_label": "Austin",
+"lat": 30.3,
+"wind_cf": 0.35,
+"wind_note": "West Texas and Panhandle wind, about 35% capacity factor (approximate).",
+"notes": [
+"Load shape is ERCOT\u2019s South Central weather zone (Austin and San Antonio)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Austin Water draws from the Colorado River via Lakes Travis and Austin (LCRA water rights).",
+"notes": [
+"Council resolution 20260827-061 directs water, noise, heat and lighting rules for large data centers."
+],
+"stress": [
+"Not among WRI\u2019s highest-stress states, but about 74% of Texas was in drought in 2026",
+"Industrial Info",
+"https://www.industrialinfo.com/iirenergy/industry-news/article/data-centers-bring-critical-water-challenges-to-drought-ridden-texas--353616"
+],
+"rights": "Surface water: prior appropriation (TCEQ). Groundwater: rule of capture, managed by local groundwater conservation districts."
+},
+"land": {
+"sites": [
+[
+"Lockhart megasite (Tract), Bluebonnet territory",
+"360 MW initial from 2028",
+"Outside Austin Energy, for comparison",
+"KUT",
+"https://www.kut.org/energy-environment/2025-05-16/data-center-megasite-is-coming-to-lockhart-as-similar-facilities-strain-texas-water-energy-supply"
+]
+],
+"rules": [
+[
+"Austin Energy and Austin Water 60-day update on data center rules (Oct 2026)",
+"https://services.austintexas.gov/edims/document.cfm?id=484252"
+]
+],
+"value": [
+"Texas 2026",
+2790,
+2420
+]
+}
 }
 }
 }

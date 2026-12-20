@@ -139,6 +139,252 @@
 ]
 ]
 }
+},
+"13640": {
+"headline": "NOVEC, the largest U.S. distribution co-op by sales, serves 60+ data centers in the Dominion zone and asks PJM each year to add its data center forecast to the regional load forecast.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"load": "PJM:DOM",
+"dc": [
+[
+"Annual sales",
+"14.6 TWh (2025)",
+"2025",
+"NOVEC to PJM Load Analysis Subcommittee",
+"https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2026/20260929/20260929-item-5b---novec.pdf"
+],
+[
+"Data centers served",
+"60+",
+"Sep 2025",
+"NOVEC to PJM",
+"https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2025/20250916/20250916-item-04b---novec-large-load-request.pdf"
+],
+[
+"Data center coincident July peak forecast (2023 vintage)",
+"808 MW (2023) to ~5,960 MW (2029)",
+"Aug 2023",
+"NOVEC documentation to PJM",
+"https://ftp.pjm.com/-/media/planning/res-adeq/load-forecast/novec-documentation.ashx"
+],
+[
+"Large-load adjustment request",
+"Filed again for the 2027 PJM forecast",
+"Sep 2026",
+"NOVEC to PJM",
+"https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2026/20260929/20260929-item-5b---novec.pdf"
+]
+],
+"policy": [
+"Data center rate class since 1999; NOVEC filed updated terms and conditions in 2026 to modernize it.",
+"Transmission comes through Dominion; NOVEC builds distribution and buys power for its members."
+],
+"neighbors": [
+[
+"Dominion Energy Virginia",
+"PJM:DOM",
+"Transmission owner and neighboring service area"
+],
+[
+"Rappahannock Electric Cooperative",
+"PJM:DOM",
+"South and west"
+],
+[
+"Pepco / Potomac Edison",
+"PJM",
+"Maryland side"
+]
+],
+"ghi": [
+2.3,
+3.1,
+4.2,
+5.2,
+5.8,
+6.2,
+6.0,
+5.4,
+4.5,
+3.4,
+2.4,
+2.0
+],
+"ghi_label": "Northern Virginia",
+"lat": 38.9,
+"wind_cf": 0,
+"wind_note": "Onshore wind is weak; Dominion's 2.6 GW offshore project (CVOW) serves the system, not single sites.",
+"notes": [
+"Load shape is PJM\u2019s Dominion (DOM) zone; NOVEC is a sub-zone (DOM-NVEC)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Prince William Water and Fairfax Water (Potomac River and Occoquan Reservoir).",
+"notes": [
+"Prince William and Fauquier counties are where much of NOVEC\u2019s data center growth sits."
+],
+"stress": [
+"Not among WRI\u2019s high-stress states, but 10 of 11 Virginia drought zones have been under drought warning since May 2026",
+"VPM",
+"https://www.vpm.org/generalassembly/2026-06-25/virginia-data-centers-water-usage-srinivasan-yob-wortzel"
+],
+"rights": "Riparian; DEQ permits large withdrawals, with a groundwater management area east of I-95."
+},
+"land": {
+"sites": [
+[
+"Prince William Digital Gateway (Gainesville)",
+"Up to ~2,100 ac proposed",
+"Rezoning overturned in court, under appeal",
+"Prince William County",
+"https://www.pwcva.gov/assets/2026-10/Virginia%20Data%20Center%20Accountability%20Framework.pdf"
+]
+],
+"rules": [
+[
+"Virginia Data Center Accountability Framework (Sep 2026)",
+"https://www.pwcva.gov/assets/2026-10/Virginia%20Data%20Center%20Accountability%20Framework.pdf"
+]
+],
+"value": [
+"Virginia 2026",
+6400,
+5430
+]
+}
+},
+"40228": {
+"headline": "Rappahannock Electric has about 20 GW of data center requests against a 1,150 MW system peak, and set up separate affiliates to serve hyperscale loads so costs don\u2019t land on members.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"load": "PJM:DOM",
+"dc": [
+[
+"Data center load requests",
+"~20,000 MW",
+"Sep 2025",
+"Fredericksburg Free Press",
+"https://www.fredericksburgfreepress.com/?p=152522"
+],
+[
+"All-time system peak (for scale)",
+"1,150 MW (183,000 accounts)",
+"Jan 2025",
+"same",
+"https://www.fredericksburgfreepress.com/2025/09/26/recs-ceo-one-data-center-requires-as-much-power-as-entire-current-customer-base/"
+],
+[
+"Construction development agreements (DOM zone)",
+"4.5 GW across 33 sites",
+"2025",
+"REC to PJM",
+"https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2025/20250916/20250916-item-04c---rec-large-load-request.pdf"
+],
+[
+"EdgeCore, Louisa County",
+"1.1 GW campus",
+"Jun 2025",
+"DCD",
+"https://www.datacenterdynamics.com/en/tags/rappahannock-electric-cooperative/"
+]
+],
+"policy": [
+"Hyperscale Energy Services affiliates buy wholesale power in PJM for data centers, separate from members\u2019 ODEC supply.",
+"Data centers pay up front for REC infrastructure."
+],
+"neighbors": [
+[
+"NOVEC",
+"PJM:DOM",
+"Northern Virginia"
+],
+[
+"Dominion Energy Virginia",
+"PJM:DOM",
+"Transmission and Culpeper Tech Zone substations"
+],
+[
+"Potomac Edison (APS zone)",
+"PJM:AP",
+"Northwest of REC"
+]
+],
+"ghi": [
+2.3,
+3.1,
+4.2,
+5.2,
+5.8,
+6.2,
+6.0,
+5.4,
+4.5,
+3.4,
+2.4,
+2.0
+],
+"ghi_label": "Northern Virginia",
+"lat": 38.9,
+"wind_cf": 0,
+"wind_note": "Onshore wind is weak; Dominion's 2.6 GW offshore project (CVOW) serves the system, not single sites.",
+"notes": [
+"Load shape is PJM\u2019s Dominion zone; REC also has load in the APS zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "County systems along I-95 and the Rappahannock River; Spotsylvania and Culpeper limit potable supply to data centers.",
+"notes": [
+"Water use was a lead concern at Spotsylvania\u2019s 2025 hearings with AWS."
+],
+"stress": [
+"Not among WRI\u2019s high-stress states, but 10 of 11 Virginia drought zones have been under drought warning since May 2026",
+"VPM",
+"https://www.vpm.org/generalassembly/2026-06-25/virginia-data-centers-water-usage-srinivasan-yob-wortzel"
+],
+"rights": "Riparian; DEQ permits large withdrawals, with a groundwater management area east of I-95."
+},
+"land": {
+"sites": [
+[
+"Culpeper Tech Zone",
+"~1.8 GW planned",
+"Dominion building four 230 kV substations",
+"Dominion Energy",
+"https://www.dominionenergy.com/About/Delivering-Energy/Electric-Projects/Power-Line-Projects/Culpeper-Tech-Zone"
+],
+[
+"AWS, Spotsylvania",
+"Up to 6.6M sq ft",
+"Approved; REC territory",
+"Fredericksburg Free Press",
+"https://www.fredericksburgfreepress.com/?p=152522"
+],
+[
+"EdgeCore, Louisa",
+"1.1 GW",
+"Announced 2025",
+"DCD",
+"https://www.datacenterdynamics.com/en/tags/rappahannock-electric-cooperative/"
+]
+],
+"rules": [
+[
+"CoBank case study: co-op data center service obligations",
+"https://www.cobank.com/knowledge-exchange/defining-co-op-data-center-service-obligations"
+]
+],
+"value": [
+"Virginia 2026",
+6400,
+5430
+]
+}
 }
 }
 }
