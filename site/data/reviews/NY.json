@@ -133,6 +133,560 @@
 ]
 ]
 }
+},
+"13573": {
+"headline": "National Grid\u2019s New York large-load requests over five years tripled to about 10 GW; upstate sites (Tonawanda, Niagara) dominate, but the 2026 moratorium pauses new hyperscale permits.",
+"nerc": [
+"NPCC-New York",
+"Elevated"
+],
+"load": "NYIS:ZONC",
+"dc": [
+[
+"National Grid NY large-load requests (5 yr)",
+"~10 GW (tripled in a year)",
+"Dec 2025",
+"Bloomberg Law",
+"https://news.bloomberglaw.com/health-law-and-business/new-york-utility-says-queue-for-large-power-users-has-tripled"
+],
+[
+"Statewide large-load queue",
+"11.9 GW (Feb 2026)",
+"2026",
+"NY PSC Case 26-E-0045",
+"https://www.rtoinsider.com/wp-content/uploads/2026/02/Interconnection-Reforms-for-Large-Loads-NY-PSC-26-E-0045-2-12-26.pdf"
+]
+],
+"policy": [
+"New York Executive Order (Jul 14, 2026): one-year statewide moratorium on state environmental permits for new hyperscale data centers while the PSC sets large-load interconnection and cost rules (Case 26-E-0045)."
+],
+"neighbors": [
+[
+"NYPA",
+"NYIS",
+"State power authority"
+],
+[
+"Con Edison",
+"NYIS:ZONJ",
+"New York City"
+],
+[
+"NYISO",
+"NYIS",
+"Market"
+]
+],
+"ghi": [
+2.0,
+2.9,
+4.0,
+5.0,
+5.7,
+6.0,
+6.0,
+5.3,
+4.3,
+3.1,
+2.0,
+1.7
+],
+"ghi_label": "Syracuse / Buffalo",
+"lat": 43.0,
+"wind_cf": 0,
+"wind_note": "No onshore wind in the city; offshore wind serves the system, not single sites.",
+"notes": [
+"Load shape is NYISO Central zone (National Grid spans Zones A\u2013F)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Lake Erie, Lake Ontario and Finger Lakes supplies.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; DEC permits large withdrawals."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"New York moratorium coverage",
+"https://news.bloomberglaw.com/esg/new-york-leads-nation-in-moratorium-on-new-large-data-centers"
+]
+],
+"value": [
+"New York 2026",
+4150,
+2040
+]
+}
+},
+"11171": {
+"headline": "LIPA (PSEG Long Island) set performance requirements for large loads in 2026; a 100\u2013250 MW logistics/data site is proposed in Brookhaven, now under the state moratorium.",
+"nerc": [
+"NPCC-New York",
+"Elevated"
+],
+"load": "NYIS:ZONK",
+"dc": [
+[
+"Brookhaven Logistics Center",
+"100\u2013250 MW proposed",
+"2026",
+"Interconnection.fyi",
+"https://interconnection.fyi/data-center/state/NY"
+],
+[
+"Large-load performance rules",
+"Published for LIPA system",
+"May 2026",
+"PSEG Long Island",
+"https://www.ercot.com/files/docs/2026/05/20/PSEGLI-Large-Loads-Performance-Requirements-for-ERCOT.pdf"
+],
+[
+"Statewide large-load queue",
+"11.9 GW (Feb 2026)",
+"2026",
+"NY PSC Case 26-E-0045",
+"https://www.rtoinsider.com/wp-content/uploads/2026/02/Interconnection-Reforms-for-Large-Loads-NY-PSC-26-E-0045-2-12-26.pdf"
+]
+],
+"policy": [
+"New York Executive Order (Jul 14, 2026): one-year statewide moratorium on state environmental permits for new hyperscale data centers while the PSC sets large-load interconnection and cost rules (Case 26-E-0045)."
+],
+"neighbors": [
+[
+"NYPA",
+"NYIS",
+"State power authority"
+],
+[
+"Con Edison",
+"NYIS:ZONJ",
+"New York City"
+],
+[
+"NYISO",
+"NYIS",
+"Market"
+]
+],
+"ghi": [
+2.0,
+2.9,
+4.0,
+5.0,
+5.7,
+6.0,
+6.0,
+5.3,
+4.3,
+3.1,
+2.0,
+1.7
+],
+"ghi_label": "Long Island",
+"lat": 40.8,
+"wind_cf": 0,
+"wind_note": "No onshore wind in the city; offshore wind serves the system, not single sites.",
+"notes": [
+"Load shape is NYISO Long Island zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Long Island sole-source aquifer system.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; DEC permits large withdrawals."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"New York moratorium coverage",
+"https://news.bloomberglaw.com/esg/new-york-leads-nation-in-moratorium-on-new-large-data-centers"
+]
+],
+"value": [
+"New York 2026",
+4150,
+2040
+]
+}
+},
+"13511": {
+"headline": "NYSEG (upstate) has no announced hyperscale customer; large upstate proposals such as Broome County Tech Park (250 MW+) sit under the 2026 moratorium.",
+"nerc": [
+"NPCC-New York",
+"Elevated"
+],
+"load": "NYIS:ZONC",
+"dc": [
+[
+"Broome County Tech Park",
+"250 MW+ proposed",
+"2026",
+"Interconnection.fyi",
+"https://interconnection.fyi/data-center/state/NY"
+],
+[
+"Statewide large-load queue",
+"11.9 GW (Feb 2026)",
+"2026",
+"NY PSC Case 26-E-0045",
+"https://www.rtoinsider.com/wp-content/uploads/2026/02/Interconnection-Reforms-for-Large-Loads-NY-PSC-26-E-0045-2-12-26.pdf"
+]
+],
+"policy": [
+"New York Executive Order (Jul 14, 2026): one-year statewide moratorium on state environmental permits for new hyperscale data centers while the PSC sets large-load interconnection and cost rules (Case 26-E-0045)."
+],
+"neighbors": [
+[
+"NYPA",
+"NYIS",
+"State power authority"
+],
+[
+"Con Edison",
+"NYIS:ZONJ",
+"New York City"
+],
+[
+"NYISO",
+"NYIS",
+"Market"
+]
+],
+"ghi": [
+2.0,
+2.9,
+4.0,
+5.0,
+5.7,
+6.0,
+6.0,
+5.3,
+4.3,
+3.1,
+2.0,
+1.7
+],
+"ghi_label": "Binghamton / Ithaca",
+"lat": 42.3,
+"wind_cf": 0,
+"wind_note": "No onshore wind in the city; offshore wind serves the system, not single sites.",
+"notes": [
+"Load shape is NYISO Central zone (NYSEG spans several zones)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Susquehanna basin and Finger Lakes.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; DEC permits large withdrawals."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"New York moratorium coverage",
+"https://news.bloomberglaw.com/esg/new-york-leads-nation-in-moratorium-on-new-large-data-centers"
+]
+],
+"value": [
+"New York 2026",
+4150,
+2040
+]
+}
+},
+"16183": {
+"headline": "RG&E serves the STAMP park in Genesee County, where a data center\u2019s substation is funded by the county development agency; RG&E says it can\u2019t yet estimate ratepayer impact.",
+"nerc": [
+"NPCC-New York",
+"Elevated"
+],
+"load": "NYIS:ZONB",
+"dc": [
+[
+"STAMP data center (Genesee County)",
+"Substation funded by GCEDC/FAST NY",
+"2026",
+"Blue Water Healthy Living",
+"https://bluewaterhealthyliving.com/news/national-news/new-york/rge-cant-determine-impact-of-data-center-on-ratepayers/"
+],
+[
+"Statewide large-load queue",
+"11.9 GW (Feb 2026)",
+"2026",
+"NY PSC Case 26-E-0045",
+"https://www.rtoinsider.com/wp-content/uploads/2026/02/Interconnection-Reforms-for-Large-Loads-NY-PSC-26-E-0045-2-12-26.pdf"
+]
+],
+"policy": [
+"New York Executive Order (Jul 14, 2026): one-year statewide moratorium on state environmental permits for new hyperscale data centers while the PSC sets large-load interconnection and cost rules (Case 26-E-0045)."
+],
+"neighbors": [
+[
+"NYPA",
+"NYIS",
+"State power authority"
+],
+[
+"Con Edison",
+"NYIS:ZONJ",
+"New York City"
+],
+[
+"NYISO",
+"NYIS",
+"Market"
+]
+],
+"ghi": [
+2.0,
+2.9,
+4.0,
+5.0,
+5.7,
+6.0,
+6.0,
+5.3,
+4.3,
+3.1,
+2.0,
+1.7
+],
+"ghi_label": "Rochester",
+"lat": 43.2,
+"wind_cf": 0,
+"wind_note": "No onshore wind in the city; offshore wind serves the system, not single sites.",
+"notes": [
+"Load shape is NYISO Genesee zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Lake Ontario and Hemlock/Canadice lakes.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; DEC permits large withdrawals."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"New York moratorium coverage",
+"https://news.bloomberglaw.com/esg/new-york-leads-nation-in-moratorium-on-new-large-data-centers"
+]
+],
+"value": [
+"New York 2026",
+4150,
+2040
+]
+}
+},
+"3249": {
+"headline": "Central Hudson serves Hudson Valley sites marketed at just under the moratorium threshold (e.g., a 49 MW powered shell); a hyperscale proposal in East Fishkill drew the governor\u2019s attention.",
+"nerc": [
+"NPCC-New York",
+"Elevated"
+],
+"load": "NYIS:ZONG",
+"dc": [
+[
+"Hudson Valley powered shell",
+"49 MW, sized under the moratorium threshold",
+"2026",
+"Baxtel listing",
+"https://baxtel.com/listings/hudson-valley-40-mw-shell"
+],
+[
+"East Fishkill hyperscale proposal",
+"Under moratorium",
+"Oct 2026",
+"NY Governor",
+"https://governor.ny.gov/news/b-roll-video-audio-photos-rush-transcript-governor-hochul-and-representatives-ocasio-cortez"
+],
+[
+"Statewide large-load queue",
+"11.9 GW (Feb 2026)",
+"2026",
+"NY PSC Case 26-E-0045",
+"https://www.rtoinsider.com/wp-content/uploads/2026/02/Interconnection-Reforms-for-Large-Loads-NY-PSC-26-E-0045-2-12-26.pdf"
+]
+],
+"policy": [
+"New York Executive Order (Jul 14, 2026): one-year statewide moratorium on state environmental permits for new hyperscale data centers while the PSC sets large-load interconnection and cost rules (Case 26-E-0045)."
+],
+"neighbors": [
+[
+"NYPA",
+"NYIS",
+"State power authority"
+],
+[
+"Con Edison",
+"NYIS:ZONJ",
+"New York City"
+],
+[
+"NYISO",
+"NYIS",
+"Market"
+]
+],
+"ghi": [
+2.0,
+2.9,
+4.0,
+5.0,
+5.7,
+6.0,
+6.0,
+5.3,
+4.3,
+3.1,
+2.0,
+1.7
+],
+"ghi_label": "Poughkeepsie",
+"lat": 41.7,
+"wind_cf": 0,
+"wind_note": "No onshore wind in the city; offshore wind serves the system, not single sites.",
+"notes": [
+"Load shape is NYISO Hudson Valley zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Hudson River and local reservoirs.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; DEC permits large withdrawals."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"New York moratorium coverage",
+"https://news.bloomberglaw.com/esg/new-york-leads-nation-in-moratorium-on-new-large-data-centers"
+]
+],
+"value": [
+"New York 2026",
+4150,
+2040
+]
+}
+},
+"14154": {
+"headline": "Orange & Rockland hosts existing enterprise data centers (JPMorgan Chase 25\u201350 MW in Rockland) and a proposed Bloomberg site; no hyperscale project is moving under the moratorium.",
+"nerc": [
+"NPCC-New York",
+"Elevated"
+],
+"load": "NYIS:ZONG",
+"dc": [
+[
+"Existing enterprise data centers",
+"JPMorgan Chase, Rockland (25\u201350 MW)",
+"2026",
+"Interconnection.fyi",
+"https://interconnection.fyi/data-center/state/NY"
+],
+[
+"Statewide large-load queue",
+"11.9 GW (Feb 2026)",
+"2026",
+"NY PSC Case 26-E-0045",
+"https://www.rtoinsider.com/wp-content/uploads/2026/02/Interconnection-Reforms-for-Large-Loads-NY-PSC-26-E-0045-2-12-26.pdf"
+]
+],
+"policy": [
+"New York Executive Order (Jul 14, 2026): one-year statewide moratorium on state environmental permits for new hyperscale data centers while the PSC sets large-load interconnection and cost rules (Case 26-E-0045)."
+],
+"neighbors": [
+[
+"NYPA",
+"NYIS",
+"State power authority"
+],
+[
+"Con Edison",
+"NYIS:ZONJ",
+"New York City"
+],
+[
+"NYISO",
+"NYIS",
+"Market"
+]
+],
+"ghi": [
+2.0,
+2.9,
+4.0,
+5.0,
+5.7,
+6.0,
+6.0,
+5.3,
+4.3,
+3.1,
+2.0,
+1.7
+],
+"ghi_label": "Rockland / Orange counties",
+"lat": 41.2,
+"wind_cf": 0,
+"wind_note": "No onshore wind in the city; offshore wind serves the system, not single sites.",
+"notes": [
+"Load shape is NYISO Hudson Valley zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Lake DeForest (Veolia) and wells.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; DEC permits large withdrawals."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"New York moratorium coverage",
+"https://news.bloomberglaw.com/esg/new-york-leads-nation-in-moratorium-on-new-large-data-centers"
+]
+],
+"value": [
+"New York 2026",
+4150,
+2040
+]
+}
 }
 }
 }

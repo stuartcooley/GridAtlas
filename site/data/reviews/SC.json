@@ -137,6 +137,181 @@
 ]
 ]
 }
+},
+"17543": {
+"headline": "Santee Cooper (state-owned) made its large-load rate permanent as a High Impact Load Rate with 15-year contracts; it serves Google\u2019s Berkeley County campus (380 MW+) through the co-ops.",
+"nerc": [
+"SERC-East",
+"Elevated"
+],
+"load": "SC",
+"dc": [
+[
+"Google Berkeley County data center",
+"Uses upwards of 380 MW",
+"2025",
+"SC Daily Gazette",
+"https://scdailygazette.com/2025/05/23/santee-cooper-cooperatives-squabble-over-data-center-power-bill-and-whose-customers-should-pay/"
+],
+[
+"High Impact Load Rate",
+"Permanent; 15-year minimum contracts",
+"2026",
+"APPA",
+"https://www.publicpower.org/node/31655"
+]
+],
+"policy": [
+"Central Electric (co-op G&T) approved a data center rate for loads of 20 MW+."
+],
+"neighbors": [
+[
+"Dominion Energy SC",
+"SCEG",
+"Midlands/Lowcountry"
+],
+[
+"Duke Energy Carolinas",
+"DUK",
+"Upstate"
+],
+[
+"Central Electric Power Co-op",
+"SC",
+"Co-op G&T"
+]
+],
+"ghi": [
+2.9,
+3.7,
+4.8,
+5.9,
+6.2,
+6.3,
+6.1,
+5.6,
+4.9,
+4.0,
+3.1,
+2.6
+],
+"ghi_label": "Moncks Corner",
+"lat": 33.2,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind; offshore wind is not planned for this system.",
+"notes": [
+"Load shape is the Santee Cooper (SC) balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Lake Moultrie/Marion (Santee Cooper Regional Water).",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "SCDES permits surface withdrawals; groundwater in Capacity Use Areas needs permits."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"Santee Cooper industrial rates",
+"https://www.santeecooper.com/rates/rate-study/industrial/"
+]
+],
+"value": [
+"South Carolina 2026",
+4100,
+4500
+]
+}
+},
+"1613": {
+"headline": "Berkeley Electric Cooperative delivers power to Google\u2019s Berkeley County data center, which Google is expanding as part of a $9B South Carolina investment.",
+"nerc": [
+"SERC-East",
+"Elevated"
+],
+"load": "SC",
+"dc": [
+[
+"Google Berkeley County expansion",
+"Part of $9B SC investment",
+"Oct 2025",
+"DCD",
+"https://www.datacenterdynamics.com/en/tags/berkeley-county/"
+],
+[
+"DC BLOX Camp Hall",
+"45 MW under construction",
+"2026",
+"More Than Just Parks tracker",
+"https://morethanjustparks.com/data-center-tracker/berkeley-county-cloud-center-sc--efaa1999-db25-4cd8-a0c5-1de4c154e17f"
+]
+],
+"policy": [
+"Wholesale supply via Central Electric and Santee Cooper; Central\u2019s 20 MW+ data center rate applies to new large loads."
+],
+"neighbors": [
+[
+"Dominion Energy SC",
+"SCEG",
+"Midlands/Lowcountry"
+],
+[
+"Duke Energy Carolinas",
+"DUK",
+"Upstate"
+],
+[
+"Central Electric Power Co-op",
+"SC",
+"Co-op G&T"
+]
+],
+"ghi": [
+2.9,
+3.7,
+4.8,
+5.9,
+6.2,
+6.3,
+6.1,
+5.6,
+4.9,
+4.0,
+3.1,
+2.6
+],
+"ghi_label": "Berkeley County",
+"lat": 33.1,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind; offshore wind is not planned for this system.",
+"notes": [
+"Load shape is the Santee Cooper balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Rainwater and groundwater (Google); Lake Moultrie.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "SCDES permits surface withdrawals; groundwater in Capacity Use Areas needs permits."
+},
+"land": {
+"sites": [],
+"rules": [],
+"value": [
+"South Carolina 2026",
+4100,
+4500
+]
+}
 }
 }
 }

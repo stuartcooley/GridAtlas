@@ -119,7 +119,7 @@
 }
 },
 "1179": {
-"headline": "Versant Power (northern and eastern Maine) has a will-serve agreement for a 24 MW LiquidCool data center at Loring; Maine lawmakers passed a large data center ban through November 2027.",
+"headline": "Versant Power (northern and eastern Maine) has a will-serve agreement for a 24 MW LiquidCool data center at Loring; Maine\u2019s legislature passed a large data center ban in 2026, but Gov. Mills vetoed it.",
 "nerc": [
 "NPCC-New England",
 "Unconfirmed \u2014 check the 2025 LTRA map"
@@ -135,10 +135,10 @@
 ],
 [
 "Maine large data center ban",
-"Enacted by legislature to Nov 2027",
-"Apr 2026",
-"Route Fifty",
-"https://www.route-fifty.com/artificial-intelligence/2026/04/maine-set-ban-data-centers-becoming-first-state-nation-do-so/412853/"
+"Passed by legislature; vetoed by governor",
+"2026",
+"Fortune",
+"https://www.fortune.com/2026/07/14/new-york-data-center-moratorium-hochul/"
 ]
 ],
 "policy": [

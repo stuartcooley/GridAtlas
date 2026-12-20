@@ -129,6 +129,179 @@
 ]
 ]
 }
+},
+"9726": {
+"headline": "JCP&L (FirstEnergy, central and northern NJ) has no announced hyperscale project; New Jersey\u2019s 2026 Fair Share Act requires data centers to carry their full costs and to show projects aren\u2019t duplicates.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"load": "PJM:JC",
+"dc": [
+[
+"Large data centers announced",
+"None found",
+"Dec 2026",
+"NJ BPU RFI",
+"https://www.nj.gov/bpu/pdf/publicnotice/Webposting-Notice-EO26080463-%20Data%20Center%20Fair%20Share%20Act%20RFI.pdf"
+],
+[
+"PSE&G data centers (for context)",
+"40 sites, 297 MW summer peak",
+"Sep 2026",
+"PJM",
+"https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2026/20260929/20260929-item-5l---pseg.pdf"
+]
+],
+"policy": [
+"New Jersey Data Center Fair Share Act (P.L. 2026, c.32, signed Jul 7, 2026): BPU must set large data center rules so other customers don\u2019t subsidize them."
+],
+"neighbors": [
+[
+"PSE&G",
+"PJM:PS",
+"North/central NJ"
+],
+[
+"PECO",
+"PJM:PE",
+"Philadelphia"
+],
+[
+"PJM",
+"PJM",
+"Market"
+]
+],
+"ghi": [
+2.0,
+2.9,
+4.0,
+5.0,
+5.7,
+6.0,
+6.0,
+5.3,
+4.3,
+3.1,
+2.0,
+1.7
+],
+"ghi_label": "Morristown / Toms River",
+"lat": 40.3,
+"wind_cf": 0,
+"wind_note": "Little onshore wind; offshore wind serves the system.",
+"notes": [
+"Load shape is PJM\u2019s JCP&L zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "NJ Water Supply Authority reservoirs and coastal plain aquifers.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; NJ DEP water allocation permits; Delaware River Basin Commission in its basin."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"Data Center Fair Share Act",
+"https://pub.njleg.gov/Bills/2026/PL26/32_.HTM"
+]
+],
+"value": [
+"New Jersey 2026",
+17100,
+15600
+]
+}
+},
+"963": {
+"headline": "Atlantic City Electric (southern NJ) has no announced hyperscale project; the state\u2019s 2026 Fair Share Act and BPU rulemaking govern any that come.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"load": "PJM:AE",
+"dc": [
+[
+"Large data centers announced",
+"None found",
+"Dec 2026",
+"NJ BPU RFI",
+"https://www.nj.gov/bpu/pdf/publicnotice/Webposting-Notice-EO26080463-%20Data%20Center%20Fair%20Share%20Act%20RFI.pdf"
+]
+],
+"policy": [
+"New Jersey Data Center Fair Share Act (P.L. 2026, c.32, signed Jul 7, 2026): BPU must set large data center rules so other customers don\u2019t subsidize them."
+],
+"neighbors": [
+[
+"PSE&G",
+"PJM:PS",
+"North/central NJ"
+],
+[
+"PECO",
+"PJM:PE",
+"Philadelphia"
+],
+[
+"PJM",
+"PJM",
+"Market"
+]
+],
+"ghi": [
+2.0,
+2.9,
+4.0,
+5.0,
+5.7,
+6.0,
+6.0,
+5.3,
+4.3,
+3.1,
+2.0,
+1.7
+],
+"ghi_label": "Atlantic City",
+"lat": 39.4,
+"wind_cf": 0,
+"wind_note": "Little onshore wind; offshore wind serves the system.",
+"notes": [
+"Load shape is PJM\u2019s Atlantic Electric zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Kirkwood-Cohansey aquifer.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; NJ DEP water allocation permits; Delaware River Basin Commission in its basin."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"Data Center Fair Share Act",
+"https://pub.njleg.gov/Bills/2026/PL26/32_.HTM"
+]
+],
+"value": [
+"New Jersey 2026",
+17100,
+15600
+]
+}
 }
 }
 }

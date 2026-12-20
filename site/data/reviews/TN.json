@@ -139,6 +139,554 @@
 ]
 ]
 }
+},
+"13216": {
+"headline": "Nashville Electric Service is fielding more large data center requests and adopted the Ratepayer Protection Pledge; Metro Council passed Nashville\u2019s first data center zoning rules after a fight over a DC BLOX site by the zoo.",
+"nerc": [
+"SERC-Central",
+"High (2026-2030)"
+],
+"load": "TVA",
+"dc": [
+[
+"DC BLOX Nashville",
+"15 MW signed (of 50 MW planned)",
+"Jun 2026",
+"WPLN",
+"https://wpln.org/post/what-dc-bloxs-murky-plans-in-nashville-signal-for-electricity-costs-environmental-impacts/"
+],
+[
+"TVA data center share of industrial load",
+"~18% in 2025; expected to double by 2030",
+"2026",
+"Axios Nashville",
+"https://www.axios.com/local/nashville/2026/02/09/tva-pledges-to-tackle-electric-rate-fairness-as-data-center-demand-surges"
+]
+],
+"policy": [
+"TVA\u2019s new data center rate took effect Oct 1, 2026 (about 10% higher on average); loads over 100 MW need TVA board approval; TVA signed the Ratepayer Protection Pledge.",
+"NES plans a retail data center rate and data-center-specific construction charges."
+],
+"neighbors": [
+[
+"TVA",
+"TVA",
+"Wholesale supplier"
+],
+[
+"Neighboring TVA distributors",
+"TVA",
+"Adjacent"
+],
+[
+"Duke / Georgia Power",
+"DUK",
+"East/south"
+]
+],
+"ghi": [
+2.6,
+3.4,
+4.5,
+5.6,
+6.2,
+6.6,
+6.5,
+6.0,
+5.0,
+3.9,
+2.8,
+2.4
+],
+"ghi_label": "Nashville",
+"lat": 36.2,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind in the Valley.",
+"notes": [
+"Load shape is the TVA balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Cumberland River (Metro Water).",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; TDEC."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"TVA data center rate",
+"https://fox17.com/news/local/tva-proposes-new-data-center-power-rate-starting-in-october-with-10-average-increase-tennessee-valley-authority"
+]
+],
+"value": [
+"Tennessee 2026",
+6400,
+5910
+]
+}
+},
+"12470": {
+"headline": "Middle Tennessee Electric (largest TVA co-op) expects more data center interest and is adding 110 MW of solar with Silicon Ranch; no hyperscale project is announced on its lines.",
+"nerc": [
+"SERC-Central",
+"High (2026-2030)"
+],
+"load": "TVA",
+"dc": [
+[
+"Large data centers announced",
+"None found",
+"Dec 2026",
+"MTE / Capital Analytics",
+"https://capitalanalyticsassociates.com/?p=75313"
+],
+[
+"TVA data center share of industrial load",
+"~18% in 2025; expected to double by 2030",
+"2026",
+"Axios Nashville",
+"https://www.axios.com/local/nashville/2026/02/09/tva-pledges-to-tackle-electric-rate-fairness-as-data-center-demand-surges"
+]
+],
+"policy": [
+"TVA\u2019s new data center rate took effect Oct 1, 2026 (about 10% higher on average); loads over 100 MW need TVA board approval; TVA signed the Ratepayer Protection Pledge."
+],
+"neighbors": [
+[
+"TVA",
+"TVA",
+"Wholesale supplier"
+],
+[
+"Neighboring TVA distributors",
+"TVA",
+"Adjacent"
+],
+[
+"Duke / Georgia Power",
+"DUK",
+"East/south"
+]
+],
+"ghi": [
+2.6,
+3.4,
+4.5,
+5.6,
+6.2,
+6.6,
+6.5,
+6.0,
+5.0,
+3.9,
+2.8,
+2.4
+],
+"ghi_label": "Murfreesboro",
+"lat": 35.8,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind in the Valley.",
+"notes": [
+"Load shape is the TVA balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Cumberland and Duck rivers; J. Percy Priest Lake.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; TDEC."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"TVA data center rate",
+"https://fox17.com/news/local/tva-proposes-new-data-center-power-rate-starting-in-october-with-10-average-increase-tennessee-valley-authority"
+]
+],
+"value": [
+"Tennessee 2026",
+6400,
+5910
+]
+}
+},
+"10421": {
+"headline": "Knoxville Utilities Board serves two data centers under TVA\u2019s new rate class, has had no recent hyperscale requests, and doesn\u2019t recruit data centers; Knoxville\u2019s mayor sought a one-year moratorium on large ones.",
+"nerc": [
+"SERC-Central",
+"High (2026-2030)"
+],
+"load": "TVA",
+"dc": [
+[
+"Data centers on TVA data center rate",
+"2",
+"2026",
+"KUB",
+"https://www.kub.org/data-centers-public-utilities"
+],
+[
+"Knoxville moratorium request",
+"One year on large data centers proposed",
+"Jun 2026",
+"City of Knoxville",
+"https://www.knoxvilletn.gov/news/2026/mayor_seeks_unified_approach_on_data_centers"
+],
+[
+"TVA data center share of industrial load",
+"~18% in 2025; expected to double by 2030",
+"2026",
+"Axios Nashville",
+"https://www.axios.com/local/nashville/2026/02/09/tva-pledges-to-tackle-electric-rate-fairness-as-data-center-demand-surges"
+]
+],
+"policy": [
+"TVA\u2019s new data center rate took effect Oct 1, 2026 (about 10% higher on average); loads over 100 MW need TVA board approval; TVA signed the Ratepayer Protection Pledge."
+],
+"neighbors": [
+[
+"TVA",
+"TVA",
+"Wholesale supplier"
+],
+[
+"Neighboring TVA distributors",
+"TVA",
+"Adjacent"
+],
+[
+"Duke / Georgia Power",
+"DUK",
+"East/south"
+]
+],
+"ghi": [
+2.6,
+3.4,
+4.5,
+5.6,
+6.2,
+6.6,
+6.5,
+6.0,
+5.0,
+3.9,
+2.8,
+2.4
+],
+"ghi_label": "Knoxville",
+"lat": 35.96,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind in the Valley.",
+"notes": [
+"Load shape is the TVA balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Tennessee River (KUB water).",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; TDEC."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"TVA data center rate",
+"https://fox17.com/news/local/tva-proposes-new-data-center-power-rate-starting-in-october-with-10-average-increase-tennessee-valley-authority"
+]
+],
+"value": [
+"Tennessee 2026",
+6400,
+5910
+]
+}
+},
+"3408": {
+"headline": "EPB (Chattanooga) has several smaller data centers in its region, including its quantum network data center; no hyperscale project is announced on EPB lines.",
+"nerc": [
+"SERC-Central",
+"High (2026-2030)"
+],
+"load": "TVA",
+"dc": [
+[
+"Data centers in Chattanooga region",
+"12 operating or in development (varied sizes)",
+"Aug 2026",
+"Chattanooga Times Free Press",
+"https://www.timesfreepress.com/news/2026/aug/23/where-are-data-centers-in-chattanooga-region/"
+],
+[
+"TVA data center share of industrial load",
+"~18% in 2025; expected to double by 2030",
+"2026",
+"Axios Nashville",
+"https://www.axios.com/local/nashville/2026/02/09/tva-pledges-to-tackle-electric-rate-fairness-as-data-center-demand-surges"
+]
+],
+"policy": [
+"TVA\u2019s new data center rate took effect Oct 1, 2026 (about 10% higher on average); loads over 100 MW need TVA board approval; TVA signed the Ratepayer Protection Pledge."
+],
+"neighbors": [
+[
+"TVA",
+"TVA",
+"Wholesale supplier"
+],
+[
+"Neighboring TVA distributors",
+"TVA",
+"Adjacent"
+],
+[
+"Duke / Georgia Power",
+"DUK",
+"East/south"
+]
+],
+"ghi": [
+2.6,
+3.4,
+4.5,
+5.6,
+6.2,
+6.6,
+6.5,
+6.0,
+5.0,
+3.9,
+2.8,
+2.4
+],
+"ghi_label": "Chattanooga",
+"lat": 35.05,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind in the Valley.",
+"notes": [
+"Load shape is the TVA balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Tennessee River (Tennessee American Water).",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; TDEC."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"TVA data center rate",
+"https://fox17.com/news/local/tva-proposes-new-data-center-power-rate-starting-in-october-with-10-average-increase-tennessee-valley-authority"
+]
+],
+"value": [
+"Tennessee 2026",
+6400,
+5910
+]
+}
+},
+"19898": {
+"headline": "Volunteer Energy Cooperative has no announced hyperscale data center on its lines; TVA\u2019s data center rate and board approvals govern any large request.",
+"nerc": [
+"SERC-Central",
+"High (2026-2030)"
+],
+"load": "TVA",
+"dc": [
+[
+"Large data centers announced",
+"None found",
+"Dec 2026",
+"ThinkTennessee",
+"https://www.thinktennessee.org/wp-content/uploads/2026/07/poweringtheboom-part1_report_thinktn_july2026.pdf"
+],
+[
+"TVA data center share of industrial load",
+"~18% in 2025; expected to double by 2030",
+"2026",
+"Axios Nashville",
+"https://www.axios.com/local/nashville/2026/02/09/tva-pledges-to-tackle-electric-rate-fairness-as-data-center-demand-surges"
+]
+],
+"policy": [
+"TVA\u2019s new data center rate took effect Oct 1, 2026 (about 10% higher on average); loads over 100 MW need TVA board approval; TVA signed the Ratepayer Protection Pledge."
+],
+"neighbors": [
+[
+"TVA",
+"TVA",
+"Wholesale supplier"
+],
+[
+"Neighboring TVA distributors",
+"TVA",
+"Adjacent"
+],
+[
+"Duke / Georgia Power",
+"DUK",
+"East/south"
+]
+],
+"ghi": [
+2.6,
+3.4,
+4.5,
+5.6,
+6.2,
+6.6,
+6.5,
+6.0,
+5.0,
+3.9,
+2.8,
+2.4
+],
+"ghi_label": "Decatur / East Tennessee",
+"lat": 35.5,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind in the Valley.",
+"notes": [
+"Load shape is the TVA balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Tennessee and Cumberland river systems.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; TDEC."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"TVA data center rate",
+"https://fox17.com/news/local/tva-proposes-new-data-center-power-rate-starting-in-october-with-10-average-increase-tennessee-valley-authority"
+]
+],
+"value": [
+"Tennessee 2026",
+6400,
+5910
+]
+}
+},
+"4624": {
+"headline": "Cumberland Electric Membership Corp has no announced hyperscale data center on its lines; TVA\u2019s data center rate and board approvals govern any large request.",
+"nerc": [
+"SERC-Central",
+"High (2026-2030)"
+],
+"load": "TVA",
+"dc": [
+[
+"Large data centers announced",
+"None found",
+"Dec 2026",
+"ThinkTennessee",
+"https://www.thinktennessee.org/wp-content/uploads/2026/07/poweringtheboom-part1_report_thinktn_july2026.pdf"
+],
+[
+"TVA data center share of industrial load",
+"~18% in 2025; expected to double by 2030",
+"2026",
+"Axios Nashville",
+"https://www.axios.com/local/nashville/2026/02/09/tva-pledges-to-tackle-electric-rate-fairness-as-data-center-demand-surges"
+]
+],
+"policy": [
+"TVA\u2019s new data center rate took effect Oct 1, 2026 (about 10% higher on average); loads over 100 MW need TVA board approval; TVA signed the Ratepayer Protection Pledge."
+],
+"neighbors": [
+[
+"TVA",
+"TVA",
+"Wholesale supplier"
+],
+[
+"Neighboring TVA distributors",
+"TVA",
+"Adjacent"
+],
+[
+"Duke / Georgia Power",
+"DUK",
+"East/south"
+]
+],
+"ghi": [
+2.6,
+3.4,
+4.5,
+5.6,
+6.2,
+6.6,
+6.5,
+6.0,
+5.0,
+3.9,
+2.8,
+2.4
+],
+"ghi_label": "Clarksville",
+"lat": 36.5,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind in the Valley.",
+"notes": [
+"Load shape is the TVA balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Tennessee and Cumberland river systems.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; TDEC."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"TVA data center rate",
+"https://fox17.com/news/local/tva-proposes-new-data-center-power-rate-starting-in-october-with-10-average-increase-tennessee-valley-authority"
+]
+],
+"value": [
+"Tennessee 2026",
+6400,
+5910
+]
+}
 }
 }
 }

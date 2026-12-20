@@ -23,8 +23,10 @@ const rev=st=>{if(!(st in cache)){try{cache[st]=D('reviews/'+st+'.json')}catch(e
 const custOf=u=>SC.cust&&SC.cust[u[0]]?SC.cust[u[0]][0]:u[6];
 const big=U.filter(u=>(custOf(u)||0)>=100000);console.log('100k+:',big.length);
 const out=[];
-for(const u of big){const st=u[2],R=rev(st);if(!R){console.log('skip',u[1],st);continue}const ids=ix.utilities[st]||[],own=ids.includes(u[0]);
- const rv=own?R.utilities[u[0]]:R.utilities[ids[0]];if(!rv||!rv.ghi)continue;
+for(const u of big){const st=u[2],R=rev(st);if(!R){console.log('skip',u[1],st);continue}const ids=ix.utilities[st]||[];
+ let own=ids.includes(u[0]),rv=own?R.utilities[u[0]]:null;
+ if(!own){for(const[s2,l2]of Object.entries(ix.utilities))if(l2.includes(u[0])){const R2=rev(s2);if(R2&&R2.utilities[u[0]]&&R2.utilities[u[0]].ghi){rv=R2.utilities[u[0]];own=true;break}}}
+ if(!rv)rv=R.utilities[ids[0]];if(!rv||!rv.ghi)continue;
  const sh=shapes(rv),cf=rv.wind_cf||0;
  out.push({id:u[0],n:u[1],st,cust:custOf(u),own,res_from:own?'utility review':'state review ('+R.utilities[ids[0]].ghi_label+')',
   ghi:+(rv.ghi.reduce((a,b)=>a+b,0)/12).toFixed(2),wind_cf:cf,

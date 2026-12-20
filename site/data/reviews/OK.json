@@ -163,6 +163,97 @@
 ],
 "flood": "river bottoms along the Verdigris and Arkansas near Inola and the Port of Catoosa need a parcel check."
 }
+},
+"14063": {
+"headline": "OG&E signed contracts to serve three Google data centers (Stillwater and two in Muskogee County) with Google paying all connection costs; its 75 MW+ large-load tariff goes to the OCC on Jan 12, 2027.",
+"nerc": [
+"SPP",
+"Not rated high"
+],
+"load": "SWPP:OKGE",
+"dc": [
+[
+"Google data centers",
+"3 sites: Stillwater, Muskogee County (2)",
+"Apr 2026",
+"News 9",
+"https://www.news9.com/data-centers-in-oklahoma/og-e-says-data-centers-could-help-lower-oklahoma-electric-bills"
+],
+[
+"\"Customer X\" contract",
+"~1 GW being finalized",
+"2026",
+"Industrial Info",
+"https://www.industrialinfo.com/iirenergy/industry-news/article/oge-energy-not-slowing-its-generation-td-development--353625"
+]
+],
+"policy": [
+"Oklahoma Data Center Customer Ratepayer Protection Act (effective Jul 1, 2026) requires separate large-load tariffs for new 75 MW+ data centers.",
+"OCC takes up OG&E\u2019s large-load tariff Jan 12, 2027."
+],
+"neighbors": [
+[
+"PSO (AEP)",
+"SWPP:CSWS",
+"Tulsa"
+],
+[
+"GRDA",
+"SWPP:GRDA",
+"Northeast OK"
+],
+[
+"Oklahoma co-ops (WFEC)",
+"SWPP:WFEC",
+"Rural"
+]
+],
+"ghi": [
+2.8,
+3.6,
+4.7,
+5.7,
+6.1,
+6.7,
+6.9,
+6.1,
+5.0,
+3.9,
+2.9,
+2.5
+],
+"ghi_label": "Oklahoma City",
+"lat": 35.5,
+"wind_cf": 0.4,
+"wind_note": "Oklahoma wind, about 40% capacity factor (approximate).",
+"notes": [
+"Load shape is SPP\u2019s OG&E zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Oklahoma City reservoirs (Hefner, Draper, Atoka pipeline).",
+"stress": [
+"Not among WRI\u2019s high-stress states; the Panhandle (Ogallala) is far drier than PSO\u2019s northeast",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Hybrid: surface water is permitted by the Oklahoma Water Resources Board (OWRB) on prior appropriation; groundwater belongs to the landowner but needs an OWRB permit for non-domestic use."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"OCC Data Center Ratepayer Protection Act",
+"https://oklahoma.gov/occ/divisions/public-utility/energy/electric-utility/data-center-customer-ratepayer-protection-act.html"
+]
+],
+"value": [
+"Oklahoma 2026",
+2560,
+2200
+]
+}
 }
 }
 }
