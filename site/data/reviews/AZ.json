@@ -146,6 +146,303 @@
 ]
 ]
 }
+},
+"16572": {
+"headline": "SRP narrowed 7.2 GW of large-load requests to three viable projects of about 1 GW using scoping agreements and letters of credit; its board is now weighing a pause on new data center deals.",
+"nerc": [
+"WECC-SW",
+"Normal"
+],
+"load": "SRP",
+"dc": [
+[
+"Large-load requests screened",
+"~7.2 GW narrowed to 3 projects, ~1 GW",
+"FY2026",
+"SRP Annual Report",
+"https://www.srpnet.com/assets/srpnet/pdf/about/FY26AnnualReport.pdf"
+],
+[
+"Data center customers under construction",
+"10",
+"2026",
+"The Cool Down",
+"https://www.thecooldown.com/?p=817905"
+],
+[
+"Board discussion",
+"Options to curtail new data center interconnection agreements",
+"Nov 2026",
+"KJZZ",
+"https://www.kjzz.org/text/business/2026-11-02/srp-board-members-weighing-benefits-of-data-center-moratorium"
+]
+],
+"policy": [
+"E-67 extra-high-load-factor price plan for substation-served large customers.",
+"SRP is a public power district; its elected board, not the ACC, sets rates."
+],
+"neighbors": [
+[
+"APS",
+"AZPS",
+"Rest of metro Phoenix"
+],
+[
+"Tucson Electric Power",
+"TEPC",
+"Southern Arizona"
+],
+[
+"WAPA Desert Southwest",
+"WALC",
+"Federal transmission"
+]
+],
+"ghi": [
+3.4,
+4.4,
+5.7,
+7.0,
+7.8,
+8.2,
+7.4,
+7.0,
+6.3,
+5.1,
+3.9,
+3.2
+],
+"ghi_label": "Phoenix (East Valley)",
+"lat": 33.4,
+"wind_cf": 0.25,
+"wind_note": "Modest wind in northern Arizona, about 25% (approximate).",
+"notes": [
+"Load shape is the SRP balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "SRP itself manages Salt and Verde river reservoirs; CAP Colorado River water to cities.",
+"notes": [
+"Phoenix data centers use little water on site but much in power generation, per KJZZ."
+],
+"stress": [
+"High to extremely high: WRI ranked Arizona the most water-stressed U.S. state (2023)",
+"WRI via Phys.org",
+"https://phys.org/news/2023-08-colorado-river-basin-world-water-stressed.pdf"
+],
+"rights": "Surface water: prior appropriation. Groundwater: Active Management Areas and Assured Water Supply rules (ADWR)."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"ACC large load workshop highlights (Apr 2026)",
+"https://www.azcc.gov/nick-myers/news/2026/04/17/chairman-myers--highlights-from-large-load-users-development-workshop"
+]
+],
+"value": [
+"Arizona 2026",
+8300,
+980
+]
+}
+},
+"24211": {
+"headline": "TEP\u2019s deal to serve the first phase of Beale\u2019s Project Blue (286 MW by 2028, its largest customer) is under challenge by Arizona\u2019s attorney general; a second phase would likely need a new gas plant.",
+"nerc": [
+"WECC-SW",
+"Normal"
+],
+"load": "TEPC",
+"dc": [
+[
+"Project Blue phase 1",
+"286 MW by 2028",
+"Dec 2025",
+"ACC",
+"https://www.azcc.gov/news/home/2025/12/09/vice-chair-myers-confirms-tep-customers-protected-from-data-center-cost-shift"
+],
+[
+"Both Project Blue complexes",
+"900\u20131,300 MW generating capacity",
+"2026",
+"Arizona Daily Star",
+"https://tucson.com/news/local/subscriber/article_8e28d512-75bb-4dcc-bdc3-d4c33c37b285.html"
+],
+[
+"AG challenge",
+"Contests ACC\u2019s 4\u20131 approval",
+"Jan 2026",
+"AZ Attorney General",
+"https://www.azag.gov/press-release/attorney-general-kris-mayes-contests-utility-regulators-hasty-approval-tucson"
+]
+],
+"policy": [
+"Project Blue pays TEP\u2019s standard large high-voltage rate; any power beyond 286 MW must be fully paid by the data center.",
+"Arizona Corporation Commission\u2019s hybrid approach: utility extra-high-load-factor tariffs plus energy service agreements so large loads pay the costs they cause."
+],
+"neighbors": [
+[
+"UNS Electric",
+"TEPC",
+"Santa Cruz and Mohave counties"
+],
+[
+"SRP / APS",
+"SRP",
+"Phoenix"
+],
+[
+"Trico Electric Co-op",
+"TEPC",
+"Marana area"
+]
+],
+"ghi": [
+3.7,
+4.7,
+6.0,
+7.2,
+7.9,
+8.1,
+7.1,
+6.8,
+6.3,
+5.3,
+4.1,
+3.5
+],
+"ghi_label": "Tucson",
+"lat": 32.2,
+"wind_cf": 0.25,
+"wind_note": "Modest wind in northern Arizona, about 25% (approximate).",
+"notes": [
+"Load shape is the Tucson Electric Power balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Tucson Water: CAP Colorado River water recharged into aquifers, plus groundwater.",
+"notes": [
+"Project Blue shifted to air cooling to cut water use."
+],
+"stress": [
+"High to extremely high: WRI ranked Arizona the most water-stressed U.S. state (2023)",
+"WRI via Phys.org",
+"https://phys.org/news/2023-08-colorado-river-basin-world-water-stressed.pdf"
+],
+"rights": "Surface water: prior appropriation. Groundwater: Active Management Areas and Assured Water Supply rules (ADWR)."
+},
+"land": {
+"sites": [
+[
+"Project Blue, Pima County",
+"290 ac",
+"Under ACC/AG dispute",
+"GCN",
+"https://gcn.com/?p=20387"
+],
+[
+"Marana data center (Beale)",
+"Rezoned Jan 2026",
+"$5B pitched",
+"KOLD",
+"https://www.kold.com/2026/01/09/two-southern-arizona-data-centers-move-forward-so-do-fights-over-power-water-growth/"
+]
+],
+"rules": [],
+"value": [
+"Arizona 2026",
+8300,
+980
+]
+}
+},
+"19728": {
+"headline": "UNS Electric (TEP\u2019s sister utility in Santa Cruz and Mohave counties) has no announced large data center; it shares TEP\u2019s balancing area and the ACC\u2019s large-load framework.",
+"nerc": [
+"WECC-SW",
+"Normal"
+],
+"load": "TEPC",
+"dc": [
+[
+"Large data centers announced",
+"None found",
+"Dec 2026",
+"Grid Atlas review",
+"https://www.azcc.gov/nick-myers/news/2026/04/17/chairman-myers--highlights-from-large-load-users-development-workshop"
+],
+[
+"Arizona data center load share (APS, for context)",
+"~7% of APS peak in 2026",
+"Oct 2026",
+"KJZZ",
+"https://www.kjzz.org/text/business/2026-10-26/arizona-utilities-scramble-to-keep-up-as-data-center-boom-drives-rapid-expansion-of-the-power-grid"
+]
+],
+"policy": [
+"Arizona Corporation Commission\u2019s hybrid approach: utility extra-high-load-factor tariffs plus energy service agreements so large loads pay the costs they cause."
+],
+"neighbors": [
+[
+"Tucson Electric Power",
+"TEPC",
+"Sister utility"
+],
+[
+"Mohave Electric Co-op",
+"WALC",
+"Kingman area"
+],
+[
+"NV Energy",
+"NEVP",
+"Across the Colorado River"
+]
+],
+"ghi": [
+3.6,
+4.6,
+5.9,
+7.2,
+7.9,
+8.1,
+7.2,
+6.9,
+6.3,
+5.2,
+4.0,
+3.4
+],
+"ghi_label": "Kingman / Nogales",
+"lat": 34.0,
+"wind_cf": 0.25,
+"wind_note": "Modest wind in northern Arizona, about 25% (approximate).",
+"notes": [
+"Load shape is the Tucson Electric Power balancing area."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Mohave County: Colorado River allocations and Hualapai basin groundwater; Santa Cruz County: Santa Cruz River aquifer.",
+"stress": [
+"High to extremely high: WRI ranked Arizona the most water-stressed U.S. state (2023)",
+"WRI via Phys.org",
+"https://phys.org/news/2023-08-colorado-river-basin-world-water-stressed.pdf"
+],
+"rights": "Surface water: prior appropriation. Groundwater: Active Management Areas and Assured Water Supply rules (ADWR)."
+},
+"land": {
+"sites": [],
+"rules": [],
+"value": [
+"Arizona 2026",
+8300,
+980
+]
+}
 }
 }
 }

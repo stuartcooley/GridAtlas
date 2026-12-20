@@ -143,6 +143,598 @@
 ]
 ]
 }
+},
+"14940": {
+"headline": "PECO requires data centers to sign take-or-pay transmission security agreements; it has signed at least two (East Whiteland and Falls Township) and Exelon counts ~2 GW of PECO data center requests.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"load": "PJM:PE",
+"dc": [
+[
+"Included data center requests (Exelon forecast)",
+"~2 GW; ~1.7 GW by 2040",
+"2026",
+"PA PUC filing",
+"https://www.puc.pa.gov/pcdocs/1922542.pdf"
+],
+[
+"Transmission security agreements signed",
+"At least 2",
+"2026",
+"WHYY",
+"https://whyy.org/articles/peco-data-centers-agreement/"
+],
+[
+"230 kV service to a data center at Ford Mill",
+"Construction from Q2 2026",
+"2026",
+"PA PUC",
+"https://www.puc.pa.gov/pcdocs/1923346.pdf"
+]
+],
+"policy": [
+"Distribution upgrades are paid up front by the data center (CIAC); data centers buy energy from the competitive market.",
+"Pennsylvania PUC issued a model large-load tariff: utilities charge large loads for upgrades that wouldn\u2019t be needed but for them."
+],
+"neighbors": [
+[
+"PPL Electric",
+"PJM",
+"North and west"
+],
+[
+"Atlantic City Electric / PSE&G",
+"PJM",
+"New Jersey"
+],
+[
+"Delmarva",
+"PJM:DPL",
+"Delaware"
+]
+],
+"ghi": [
+1.9,
+2.8,
+3.9,
+4.9,
+5.6,
+6.0,
+6.0,
+5.3,
+4.4,
+3.2,
+2.1,
+1.7
+],
+"ghi_label": "Philadelphia",
+"lat": 40.0,
+"wind_cf": 0,
+"wind_note": "Little onshore wind.",
+"notes": [
+"Load shape is PJM\u2019s PECO (PE) zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Delaware and Schuylkill rivers (Philadelphia Water, Aqua PA); Delaware River Basin Commission permits large withdrawals.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; the Susquehanna and Delaware River Basin Commissions approve large withdrawals and consumptive use."
+},
+"land": {
+"sites": [
+[
+"Falls Township (Amazon, Keystone Trade Center)",
+"Transmission security agreement",
+"Bucks County",
+"PA DEP / WHYY",
+"https://files.dep.state.pa.us/RegionalResources/SERO/SEROPortalFiles/Community%20Info/AmazonDCFallsTwp/PECO%20Presentation.pdf"
+],
+[
+"East Whiteland",
+"Transmission security agreement",
+"Chester County",
+"WHYY",
+"https://whyy.org/articles/peco-data-centers-agreement/"
+]
+],
+"rules": [
+[
+"PA PUC model large-load tariff",
+"https://www.puc.pa.gov/pcdocs/1931065.pdf"
+]
+],
+"value": [
+"Pennsylvania 2026",
+9800,
+4350
+]
+}
+},
+"20387": {
+"headline": "West Penn Power is a FirstEnergy Pennsylvania rate district; FirstEnergy reports 7.9 GW of contracted data center demand and a 26 GW pipeline to 2036 across its utilities.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"load": "PJM:AP",
+"dc": [
+[
+"APS zone contract and pipeline (FirstEnergy, PA/WV/MD)",
+"~10 GW through 2035",
+"Sep 2026",
+"FirstEnergy to PJM",
+"https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2026/20260929/20260929-item-5h---firstenergy.pdf"
+],
+[
+"FirstEnergy contracted data center demand (all utilities)",
+"7.9 GW",
+"Q3 2026",
+"mGrid",
+"https://mgrid.org/2026/10/29/firstenergy-sees-26-gw-of-data-center-demand-by-2036-with-7-9-gw-contracted-and-a-2-7-billion-plant-awaiting-an-order/"
+]
+],
+"policy": [
+"FirstEnergy\u2019s 2027 PJM forecast filing: ~22 GW contract and pipeline through 2035, largest in ATSI (~8 GW) and APS (~10 GW).",
+"Pennsylvania PUC issued a model large-load tariff: utilities charge large loads for upgrades that wouldn\u2019t be needed but for them."
+],
+"neighbors": [
+[
+"PECO / PPL",
+"PJM",
+"Eastern Pennsylvania"
+],
+[
+"Duquesne Light",
+"PJM:DUQ",
+"Pittsburgh"
+],
+[
+"Other FirstEnergy PA rate districts",
+"PJM",
+"Same company (FE PA)"
+]
+],
+"ghi": [
+1.7,
+2.6,
+3.7,
+4.7,
+5.5,
+5.9,
+5.9,
+5.2,
+4.3,
+3.0,
+1.8,
+1.4
+],
+"ghi_label": "Greensburg / SW Pennsylvania",
+"lat": 40.3,
+"wind_cf": 0.28,
+"wind_note": "Allegheny ridge wind, about 28% (approximate).",
+"notes": [
+"Load shape is PJM\u2019s AP zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Youghiogheny and Monongahela rivers; municipal authorities.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; the Susquehanna and Delaware River Basin Commissions approve large withdrawals and consumptive use."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"PA PUC model large-load tariff",
+"https://www.puc.pa.gov/pcdocs/1931065.pdf"
+]
+],
+"value": [
+"Pennsylvania 2026",
+9800,
+4350
+]
+}
+},
+"14711": {
+"headline": "Penelec is a FirstEnergy Pennsylvania rate district; FirstEnergy reports 7.9 GW of contracted data center demand and a 26 GW pipeline to 2036 across its utilities.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"load": "PJM:PN",
+"dc": [
+[
+"Penelec project in 2027 forecast",
+"1 project, 1,100 MW, multiple phases",
+"Sep 2026",
+"FirstEnergy to PJM",
+"https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2026/20260929/20260929-item-5h---firstenergy.pdf"
+],
+[
+"FirstEnergy contracted data center demand (all utilities)",
+"7.9 GW",
+"Q3 2026",
+"mGrid",
+"https://mgrid.org/2026/10/29/firstenergy-sees-26-gw-of-data-center-demand-by-2036-with-7-9-gw-contracted-and-a-2-7-billion-plant-awaiting-an-order/"
+]
+],
+"policy": [
+"FirstEnergy\u2019s 2027 PJM forecast filing: ~22 GW contract and pipeline through 2035, largest in ATSI (~8 GW) and APS (~10 GW).",
+"Pennsylvania PUC issued a model large-load tariff: utilities charge large loads for upgrades that wouldn\u2019t be needed but for them."
+],
+"neighbors": [
+[
+"PECO / PPL",
+"PJM",
+"Eastern Pennsylvania"
+],
+[
+"Duquesne Light",
+"PJM:DUQ",
+"Pittsburgh"
+],
+[
+"Other FirstEnergy PA rate districts",
+"PJM",
+"Same company (FE PA)"
+]
+],
+"ghi": [
+1.7,
+2.6,
+3.7,
+4.7,
+5.5,
+5.9,
+5.9,
+5.2,
+4.3,
+3.0,
+1.8,
+1.4
+],
+"ghi_label": "Johnstown / Erie",
+"lat": 41.0,
+"wind_cf": 0.28,
+"wind_note": "Allegheny ridge wind, about 28% (approximate).",
+"notes": [
+"Load shape is PJM\u2019s PN zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Susquehanna and Allegheny headwaters; Lake Erie at Erie.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; the Susquehanna and Delaware River Basin Commissions approve large withdrawals and consumptive use."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"PA PUC model large-load tariff",
+"https://www.puc.pa.gov/pcdocs/1931065.pdf"
+]
+],
+"value": [
+"Pennsylvania 2026",
+9800,
+4350
+]
+}
+},
+"12390": {
+"headline": "Met-Ed is a FirstEnergy Pennsylvania rate district; FirstEnergy reports 7.9 GW of contracted data center demand and a 26 GW pipeline to 2036 across its utilities.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"load": "PJM:ME",
+"dc": [
+[
+"Met-Ed zone projects",
+"Listed in FirstEnergy 2027 forecast submittal",
+"Sep 2026",
+"FirstEnergy to PJM",
+"https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2026/20260929/20260929-item-5h---firstenergy.pdf"
+],
+[
+"FirstEnergy contracted data center demand (all utilities)",
+"7.9 GW",
+"Q3 2026",
+"mGrid",
+"https://mgrid.org/2026/10/29/firstenergy-sees-26-gw-of-data-center-demand-by-2036-with-7-9-gw-contracted-and-a-2-7-billion-plant-awaiting-an-order/"
+]
+],
+"policy": [
+"FirstEnergy\u2019s 2027 PJM forecast filing: ~22 GW contract and pipeline through 2035, largest in ATSI (~8 GW) and APS (~10 GW).",
+"Pennsylvania PUC issued a model large-load tariff: utilities charge large loads for upgrades that wouldn\u2019t be needed but for them."
+],
+"neighbors": [
+[
+"PECO / PPL",
+"PJM",
+"Eastern Pennsylvania"
+],
+[
+"Duquesne Light",
+"PJM:DUQ",
+"Pittsburgh"
+],
+[
+"Other FirstEnergy PA rate districts",
+"PJM",
+"Same company (FE PA)"
+]
+],
+"ghi": [
+1.7,
+2.6,
+3.7,
+4.7,
+5.5,
+5.9,
+5.9,
+5.2,
+4.3,
+3.0,
+1.8,
+1.4
+],
+"ghi_label": "Reading / York",
+"lat": 40.3,
+"wind_cf": 0.28,
+"wind_note": "Allegheny ridge wind, about 28% (approximate).",
+"notes": [
+"Load shape is PJM\u2019s ME zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Susquehanna and Schuylkill basins (SRBC permits large withdrawals).",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; the Susquehanna and Delaware River Basin Commissions approve large withdrawals and consumptive use."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"PA PUC model large-load tariff",
+"https://www.puc.pa.gov/pcdocs/1931065.pdf"
+]
+],
+"value": [
+"Pennsylvania 2026",
+9800,
+4350
+]
+}
+},
+"14716": {
+"headline": "Penn Power is a FirstEnergy Pennsylvania rate district; FirstEnergy reports 7.9 GW of contracted data center demand and a 26 GW pipeline to 2036 across its utilities.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"load": "PJM:ATSI",
+"dc": [
+[
+"ATSI zone contract and pipeline (FirstEnergy, OH/PA)",
+"~8 GW through 2035",
+"Sep 2026",
+"FirstEnergy to PJM",
+"https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2026/20260929/20260929-item-5h---firstenergy.pdf"
+],
+[
+"FirstEnergy contracted data center demand (all utilities)",
+"7.9 GW",
+"Q3 2026",
+"mGrid",
+"https://mgrid.org/2026/10/29/firstenergy-sees-26-gw-of-data-center-demand-by-2036-with-7-9-gw-contracted-and-a-2-7-billion-plant-awaiting-an-order/"
+]
+],
+"policy": [
+"FirstEnergy\u2019s 2027 PJM forecast filing: ~22 GW contract and pipeline through 2035, largest in ATSI (~8 GW) and APS (~10 GW).",
+"Pennsylvania PUC issued a model large-load tariff: utilities charge large loads for upgrades that wouldn\u2019t be needed but for them."
+],
+"neighbors": [
+[
+"PECO / PPL",
+"PJM",
+"Eastern Pennsylvania"
+],
+[
+"Duquesne Light",
+"PJM:DUQ",
+"Pittsburgh"
+],
+[
+"Other FirstEnergy PA rate districts",
+"PJM",
+"Same company (FE PA)"
+]
+],
+"ghi": [
+1.7,
+2.6,
+3.7,
+4.7,
+5.5,
+5.9,
+5.9,
+5.2,
+4.3,
+3.0,
+1.8,
+1.4
+],
+"ghi_label": "New Castle",
+"lat": 41.0,
+"wind_cf": 0.28,
+"wind_note": "Allegheny ridge wind, about 28% (approximate).",
+"notes": [
+"Load shape is PJM\u2019s ATSI zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Shenango and Beaver rivers.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; the Susquehanna and Delaware River Basin Commissions approve large withdrawals and consumptive use."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"PA PUC model large-load tariff",
+"https://www.puc.pa.gov/pcdocs/1931065.pdf"
+]
+],
+"value": [
+"Pennsylvania 2026",
+9800,
+4350
+]
+}
+},
+"5487": {
+"headline": "Duquesne Light has no sizable data centers yet but has requests for 500 MW in Midland and 300 MW in Rochester; its 2025 peak was 2,695 MW, so one hyperscale site could add a third.",
+"nerc": [
+"PJM",
+"High from 2029"
+],
+"load": "PJM:DUQ",
+"dc": [
+[
+"Midland data center request",
+"Up to 500 MW",
+"Aug 2026",
+"Duquesne to PJM",
+"https://www.pjm.com/-/media/DotCom/committees-groups/committees/srrtep-w/2026/20260814/20260814-item-05---dlco-supplemental-project.pdf"
+],
+[
+"Rochester data center request",
+"Up to 300 MW",
+"Aug 2026",
+"same",
+"https://www.pjm.com/-/media/DotCom/committees-groups/committees/srrtep-w/2026/20260814/20260814-item-05---dlco-supplemental-project.pdf"
+],
+[
+"2027 forecast adjustment",
+"3 data centers under study",
+"Sep 2026",
+"Duquesne to PJM",
+"https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2026/20260929/20260929-item-5g---duquesne.pdf"
+],
+[
+"System peak (for scale)",
+"2,695 MW (Jun 2025)",
+"2025",
+"PA PUC",
+"https://www.puc.pa.gov/pcdocs/1933189.pdf"
+]
+],
+"policy": [
+"Tariff rules require large loads to fund transmission/network upgrades.",
+"Pennsylvania PUC issued a model large-load tariff: utilities charge large loads for upgrades that wouldn\u2019t be needed but for them."
+],
+"neighbors": [
+[
+"West Penn Power",
+"PJM:AP",
+"Surrounding"
+],
+[
+"Penn Power",
+"PJM:ATSI",
+"North"
+],
+[
+"AEP Ohio",
+"PJM:AEP",
+"West"
+]
+],
+"ghi": [
+1.7,
+2.6,
+3.7,
+4.7,
+5.5,
+5.9,
+5.9,
+5.2,
+4.3,
+3.0,
+1.8,
+1.4
+],
+"ghi_label": "Pittsburgh",
+"lat": 40.4,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape is PJM\u2019s Duquesne (DUQ) zone."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Allegheny, Monongahela and Ohio rivers (Pittsburgh Water, West View, PA American).",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; the Susquehanna and Delaware River Basin Commissions approve large withdrawals and consumptive use."
+},
+"land": {
+"sites": [
+[
+"Midland (Beaver County)",
+"Up to 500 MW",
+"Former industrial river sites",
+"Duquesne to PJM",
+"https://www.pjm.com/-/media/DotCom/committees-groups/committees/srrtep-w/2026/20260814/20260814-item-05---dlco-supplemental-project.pdf"
+],
+[
+"Rochester (Beaver County)",
+"Up to 300 MW",
+"Requested",
+"same",
+"https://www.pjm.com/-/media/DotCom/committees-groups/committees/srrtep-w/2026/20260814/20260814-item-05---dlco-supplemental-project.pdf"
+]
+],
+"rules": [],
+"value": [
+"Pennsylvania 2026",
+9800,
+4350
+]
+}
 }
 }
 }

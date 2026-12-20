@@ -136,6 +136,384 @@
 ]
 ]
 }
+},
+"15470": {
+"headline": "Duke Energy Indiana sits in Duke\u2019s 7.8 GW of signed data center agreements company-wide; its new rate case says prospective data centers could carry a large share of fixed costs.",
+"nerc": [
+"MISO",
+"High"
+],
+"load": "MISO:0006",
+"dc": [
+[
+"Duke data center agreements (all states)",
+"7.8 GW signed; 15.4 GW targeted by mid-2027",
+"Aug 2026",
+"Utility Dive",
+"https://utilitydive.com/news/duke-energy-to-issue-10b-in-equity-to-capture-once-in-a-generation-gro/827039"
+],
+[
+"Indiana rate case",
+"$431M over 3 years",
+"Nov 2026",
+"Indiana Capital Chronicle",
+"https://indianacapitalchronicle.com/2026/11/30/duke-files-for-3-year-431m-electricity-rate-increase-on-indiana-customers/"
+]
+],
+"policy": [
+"Indiana HEA 1007 (2025) requires large loads to cover most costs they add (80% per critics).",
+"Duke says its data center deals require hyperscalers to pay for their own infrastructure."
+],
+"neighbors": [
+[
+"AES Indiana",
+"MISO:0006",
+"Indianapolis"
+],
+[
+"NIPSCO",
+"MISO:0006",
+"Northern Indiana"
+],
+[
+"Indiana Michigan Power",
+"PJM:AEP",
+"Northeast"
+]
+],
+"ghi": [
+1.9,
+2.8,
+3.9,
+5.0,
+5.8,
+6.3,
+6.2,
+5.6,
+4.7,
+3.4,
+2.1,
+1.7
+],
+"ghi_label": "Central Indiana",
+"lat": 39.8,
+"wind_cf": 0.33,
+"wind_note": "Benton County wind belt, about 33% (approximate).",
+"notes": [
+"Load shape is MISO Local Resource Zone 6 (Indiana)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Wabash and White rivers and glacial aquifers; Indiana requires registration of significant withdrawals.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; Indiana DNR registers significant withdrawals; Lake Michigan basin falls under the Great Lakes Compact."
+},
+"land": {
+"sites": [],
+"rules": [],
+"value": [
+"Indiana 2026",
+8600,
+2850
+]
+}
+},
+"9273": {
+"headline": "AES Indiana won approval in October 2026 to build $737M of solar, storage and transmission for Google\u2019s 390 MW Monrovia data center, the first case under Indiana\u2019s large-load law.",
+"nerc": [
+"MISO",
+"High"
+],
+"load": "MISO:0006",
+"dc": [
+[
+"Google, Monrovia",
+"390 MW; $737M supply plan approved",
+"Oct 2026",
+"Utility Dive",
+"https://www.utilitydive.com/news/are-data-centers-really-paying-their-share-aes-indianas-google-deal-highlights-a-thor/873040/"
+],
+[
+"IRP data center scenarios",
+"0 to 2,500 MW by 2035",
+"Mar 2026",
+"IURC comments",
+"https://secure.in.gov/iurc/files/AES-2025-IRP_Final-CGA-Comments.pdf"
+],
+[
+"Other proposals (Franklin Township etc.)",
+"303 MW for two proposals",
+"2026",
+"Mirror Indy",
+"https://mirrorindy.org/indianapolis-data-centers-raise-electric-bills-aes-duke"
+]
+],
+"policy": [
+"Indiana HEA 1007 (2025) requires large loads to cover most costs they add (80% per critics).",
+"AES Indiana says Google pays for 100% of its energy use under its HEA 1007 filing."
+],
+"neighbors": [
+[
+"Duke Energy Indiana",
+"MISO:0006",
+"Surrounding"
+],
+[
+"Hendricks Power Co-op",
+"MISO",
+"West"
+],
+[
+"Indianapolis municipal suppliers",
+"MISO",
+"\u2014"
+]
+],
+"ghi": [
+1.9,
+2.8,
+3.9,
+5.0,
+5.8,
+6.3,
+6.2,
+5.6,
+4.7,
+3.4,
+2.1,
+1.7
+],
+"ghi_label": "Indianapolis",
+"lat": 39.8,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind near Indianapolis.",
+"notes": [
+"Load shape is MISO Local Resource Zone 6 (Indiana)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Citizens Energy Group (White River, Eagle Creek and Geist reservoirs, wells).",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; Indiana DNR registers significant withdrawals; Lake Michigan basin falls under the Great Lakes Compact."
+},
+"land": {
+"sites": [
+[
+"Google, Monrovia (Hendricks/Morgan County)",
+"390 MW",
+"Approved supply plan",
+"Utility Dive",
+"https://www.utilitydive.com/news/are-data-centers-really-paying-their-share-aes-indianas-google-deal-highlights-a-thor/873040/"
+]
+],
+"rules": [],
+"value": [
+"Indiana 2026",
+8600,
+2850
+]
+}
+},
+"13756": {
+"headline": "NIPSCO\u2019s ring-fenced GenCo will build two 1.3 GW gas plants and 400 MW of batteries for Amazon, with deliveries starting 2027 and reaching 2.4 GW by 2032, about equal to NIPSCO\u2019s other load.",
+"nerc": [
+"MISO",
+"High"
+],
+"load": "MISO:0006",
+"dc": [
+[
+"Amazon contract",
+"Up to 2.4 GW by end of 2032",
+"Nov 2025",
+"Utility Dive",
+"https://www.utilitydive.com/news/nisource-nipsco-amazon-data-centers-indiana/806396/"
+],
+[
+"GenCo build for Amazon",
+"~3 GW: two 1.3 GW CCGTs + 400 MW/4-h battery",
+"Jun 2026",
+"IURC approval (Construction Review)",
+"https://constructionreviewonline.com/indiana-approves-nisource-amazon-data-center-agreements-as-state-positions-for-large-scale-growth/2/"
+],
+[
+"NIPSCO non-data-center load (for scale)",
+"~2.3 GW in 2028",
+"Nov 2025",
+"Utility Dive",
+"https://www.utilitydive.com/news/nisource-nipsco-amazon-data-centers-indiana/806396/"
+]
+],
+"policy": [
+"GenCo isolates data center generation costs from existing NIPSCO customers; IURC approved Jun 17, 2026.",
+"Indiana HEA 1007 (2025) requires large loads to cover most costs they add (80% per critics)."
+],
+"neighbors": [
+[
+"ComEd",
+"PJM:CE",
+"Chicago"
+],
+[
+"Indiana Michigan Power",
+"PJM:AEP",
+"East"
+],
+[
+"Duke Energy Indiana",
+"MISO:0006",
+"South"
+]
+],
+"ghi": [
+1.7,
+2.6,
+3.7,
+4.8,
+5.7,
+6.2,
+6.1,
+5.4,
+4.4,
+3.0,
+1.8,
+1.4
+],
+"ghi_label": "Northwest Indiana",
+"lat": 41.5,
+"wind_cf": 0.33,
+"wind_note": "Northern Indiana wind, about 33% (approximate).",
+"notes": [
+"Load shape is MISO Local Resource Zone 6 (Indiana)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Lake Michigan (Great Lakes Compact) and Kankakee basin aquifers.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; Indiana DNR registers significant withdrawals; Lake Michigan basin falls under the Great Lakes Compact."
+},
+"land": {
+"sites": [
+[
+"La Porte (Microsoft, for context)",
+"$1B data center",
+"NIPSCO territory",
+"Inside Indiana Business",
+"https://insideindianabusiness.com/?p=173819"
+]
+],
+"rules": [
+[
+"NIPSCO GenCo explainer",
+"https://www.nisource.com/news/article/powering-indiana-s-future-how-nipsco-genco-and-amazon-keep-energy-reliable-and-affordable-20251124"
+]
+],
+"value": [
+"Indiana 2026",
+8600,
+2850
+]
+}
+},
+"17633": {
+"headline": "CenterPoint Energy Indiana (Evansville) is raising capital plans partly for data center-related investment in southwestern Indiana, though no large project is named publicly.",
+"nerc": [
+"MISO",
+"High"
+],
+"load": "MISO:0006",
+"dc": [
+[
+"Data center-related investment, Indiana",
+"Included in 2026 capex increase",
+"Oct 2026",
+"Industrial Info",
+"https://industrialinfo.com/news/article/large-load-customer-growth-drive-up-centerpoint-energy-capex-plans--364303"
+],
+[
+"Named large data centers",
+"None public",
+"Dec 2026",
+"Grid Atlas review",
+"https://www.centerpointenergy.com/en-us/corporate/about-us/news/2132"
+]
+],
+"policy": [
+"Indiana HEA 1007 (2025) requires large loads to cover most costs they add (80% per critics)."
+],
+"neighbors": [
+[
+"Duke Energy Indiana",
+"MISO:0006",
+"North"
+],
+[
+"LG&E/KU",
+"LGEE",
+"Kentucky"
+],
+[
+"Hoosier / Southern Indiana co-ops",
+"MISO",
+"Rural"
+]
+],
+"ghi": [
+2.0,
+2.9,
+4.0,
+5.1,
+5.9,
+6.4,
+6.3,
+5.7,
+4.8,
+3.6,
+2.3,
+1.8
+],
+"ghi_label": "Evansville",
+"lat": 38.0,
+"wind_cf": 0,
+"wind_note": "Little usable onshore wind.",
+"notes": [
+"Load shape is MISO Local Resource Zone 6 (Indiana)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Ohio River (Evansville Water and Sewer) and alluvial wells.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; Indiana DNR registers significant withdrawals; Lake Michigan basin falls under the Great Lakes Compact."
+},
+"land": {
+"sites": [],
+"rules": [],
+"value": [
+"Indiana 2026",
+8600,
+2850
+]
+}
 }
 }
 }

@@ -141,6 +141,382 @@
 ]
 ]
 }
+},
+"20856": {
+"headline": "Wisconsin Power & Light (Alliant) serves Meta\u2019s Beaver Dam campus; Alliant has 3.4 GW of contracted data center demand across Iowa and Wisconsin, over 60% of its current peak.",
+"nerc": [
+"MISO",
+"High"
+],
+"load": "MISO:0027",
+"dc": [
+[
+"Alliant contracted data center demand (IA+WI)",
+"3.4 GW, 5 agreements",
+"Q1 2026",
+"Alliant Q1 call",
+"https://www.fool.com/earnings/call-transcripts/2026/05/01/alliant-energy-lnt-q1-2026-earnings-transcript/"
+],
+[
+"Meta, Beaver Dam",
+"Under construction; individual contract rate approved Apr 2026",
+"2026",
+"WPR",
+"https://www.wpr.org/news/xcel-energy-rate-proposal-data-centers"
+],
+[
+"QTS (moved from Wisconsin to Iowa)",
+"Relocated contract",
+"Feb 2026",
+"Alliant Q4 call",
+"https://www.aol.com/articles/alliant-energy-lnt-q4-2025-162433501.html"
+]
+],
+"policy": [
+"WPL uses Individual Contract Rate agreements for data centers.",
+"PSC of Wisconsin set a strict baseline in Apr 2026 (We Energies case): large loads fund 100% of resources built for them, 15-year minimum terms, 100 MW threshold."
+],
+"neighbors": [
+[
+"We Energies",
+"MISO:0027",
+"Southeast Wisconsin"
+],
+[
+"American Transmission Co.",
+"MISO",
+"Transmission owner"
+],
+[
+"Other Wisconsin IOUs",
+"MISO",
+"Adjacent"
+]
+],
+"ghi": [
+1.7,
+2.7,
+3.8,
+4.8,
+5.7,
+6.2,
+6.2,
+5.4,
+4.3,
+2.9,
+1.7,
+1.4
+],
+"ghi_label": "South-central Wisconsin",
+"lat": 43.4,
+"wind_cf": 0.3,
+"wind_note": "Wisconsin wind, about 30% (approximate).",
+"notes": [
+"Load shape is MISO Local Resource Zone 2 (Wisconsin/Upper Michigan)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Groundwater (sandstone aquifer) and Rock River basin; Great Lakes Compact applies east of the subcontinental divide.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; DNR permits; Great Lakes Compact limits diversions outside the basin."
+},
+"land": {
+"sites": [
+[
+"Meta, Beaver Dam",
+"Hyperscale campus",
+"Under construction",
+"Industrial Info",
+"https://www.industrialinfo.com/iirenergy/industry-news/article/data-centers-drive-up-capital-spending-plans-at-alliant--364574"
+]
+],
+"rules": [
+[
+"PSC We Energies decision (baseline)",
+"https://www.datacenterknowledge.com/regulations/psc-tightens-data-center-tariff-rules-in-wisconsin"
+]
+],
+"value": [
+"Wisconsin 2026",
+7600,
+3500
+]
+}
+},
+"20860": {
+"headline": "Wisconsin Public Service (WEC, Green Bay) has no large data center of its own announced; it will receive a share of power from WEC\u2019s $5.4B build-out driven by Microsoft and Oracle in southeast Wisconsin.",
+"nerc": [
+"MISO",
+"High"
+],
+"load": "MISO:0027",
+"dc": [
+[
+"WEC planned demand increase (5 years)",
+"3.9 GW, driven by Microsoft Mt. Pleasant and Port Washington",
+"2026",
+"WPR",
+"https://www.wpr.org/news/wisconsin-utility-company-executive-says-more-data-centers-could-be-on-horizon"
+],
+[
+"WPS share of new WEC projects",
+"Portion of output to WPS customers",
+"2026",
+"BizTimes",
+"https://biztimes.com/we-energies-seeks-approval-for-5-4-billion-in-new-energy-projects-for-data-centers/"
+]
+],
+"policy": [
+"PSC of Wisconsin set a strict baseline in Apr 2026 (We Energies case): large loads fund 100% of resources built for them, 15-year minimum terms, 100 MW threshold."
+],
+"neighbors": [
+[
+"We Energies",
+"MISO:0027",
+"Southeast Wisconsin"
+],
+[
+"American Transmission Co.",
+"MISO",
+"Transmission owner"
+],
+[
+"Other Wisconsin IOUs",
+"MISO",
+"Adjacent"
+]
+],
+"ghi": [
+1.6,
+2.6,
+3.8,
+4.8,
+5.6,
+6.1,
+6.1,
+5.3,
+4.1,
+2.7,
+1.6,
+1.3
+],
+"ghi_label": "Green Bay",
+"lat": 44.5,
+"wind_cf": 0.3,
+"wind_note": "Wisconsin wind, about 30% (approximate).",
+"notes": [
+"Load shape is MISO Local Resource Zone 2."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Lake Michigan (Green Bay) and Fox River; Great Lakes Compact.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; DNR permits; Great Lakes Compact limits diversions outside the basin."
+},
+"land": {
+"sites": [],
+"rules": [],
+"value": [
+"Wisconsin 2026",
+7600,
+3500
+]
+}
+},
+"13780": {
+"headline": "Xcel\u2019s Northern States Power-Wisconsin filed a large-load tariff in June 2026 (mandatory over 100 MW, 100% of costs on the customer), citing 2.9 GW of demand requests.",
+"nerc": [
+"MISO",
+"High"
+],
+"load": "MISO:0001",
+"dc": [
+[
+"Large-load demand requests",
+"2.9 GW",
+"Jun 2026",
+"New Project Media",
+"https://newprojectmedia.com/policy-northern-states-power-seeks-regulatory-approval-of-large-load-tariff-citing-2-9-gw-of-demand-requests/"
+],
+[
+"Tariff threshold",
+"100 MW+ mandatory; approval sought by Feb 1, 2027",
+"Jun 2026",
+"same",
+"https://newprojectmedia.com/?p=19912"
+]
+],
+"policy": [
+"Very Large General Time of Day Service tariff: 100% of transmission and network upgrades paid before energization.",
+"PSC of Wisconsin set a strict baseline in Apr 2026 (We Energies case): large loads fund 100% of resources built for them, 15-year minimum terms, 100 MW threshold."
+],
+"neighbors": [
+[
+"NSP-Minnesota",
+"MISO:0001",
+"Same Xcel system"
+],
+[
+"Dairyland Power Co-op",
+"MISO",
+"Western Wisconsin"
+],
+[
+"WPL / WPS",
+"MISO:0027",
+"East"
+]
+],
+"ghi": [
+1.6,
+2.6,
+3.8,
+4.8,
+5.6,
+6.1,
+6.2,
+5.3,
+4.1,
+2.7,
+1.6,
+1.3
+],
+"ghi_label": "Eau Claire",
+"lat": 44.8,
+"wind_cf": 0.3,
+"wind_note": "Western Wisconsin wind, about 30% (approximate).",
+"notes": [
+"Load shape is MISO Local Resource Zone 1 (shared with NSP-Minnesota)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Chippewa and St. Croix rivers; sandstone aquifers.",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; DNR permits; Great Lakes Compact limits diversions outside the basin."
+},
+"land": {
+"sites": [],
+"rules": [
+[
+"Xcel Wisconsin large load tariff filing",
+"https://www.wpr.org/wp-content/uploads/2026/06/0626tarifffiling__FINAL.pdf"
+]
+],
+"value": [
+"Wisconsin 2026",
+7600,
+3500
+]
+}
+},
+"11479": {
+"headline": "Madison Gas & Electric filed a very-large-customer tariff in July 2026 before any hyperscale load arrived; Madison and Middleton have data center moratoriums, and a land developer intervened.",
+"nerc": [
+"MISO",
+"High"
+],
+"load": "MISO:0027",
+"dc": [
+[
+"Very large customer tariff",
+"Filed Jul 15, 2026",
+"2026",
+"Isthmus",
+"https://isthmus.com/news/news/data-center-prospecting-company-sets-sights-on-dane-county/"
+],
+[
+"Hyperscale data centers on MGE lines",
+"None yet",
+"2026",
+"same",
+"https://isthmus.com/news/news/data-center-prospecting-company-sets-sights-on-dane-county/"
+]
+],
+"policy": [
+"City of Madison and City of Middleton data center moratoriums.",
+"PSC of Wisconsin set a strict baseline in Apr 2026 (We Energies case): large loads fund 100% of resources built for them, 15-year minimum terms, 100 MW threshold."
+],
+"neighbors": [
+[
+"We Energies",
+"MISO:0027",
+"Southeast Wisconsin"
+],
+[
+"American Transmission Co.",
+"MISO",
+"Transmission owner"
+],
+[
+"Other Wisconsin IOUs",
+"MISO",
+"Adjacent"
+]
+],
+"ghi": [
+1.8,
+2.7,
+3.8,
+4.8,
+5.7,
+6.2,
+6.2,
+5.4,
+4.3,
+2.9,
+1.7,
+1.4
+],
+"ghi_label": "Madison",
+"lat": 43.1,
+"wind_cf": 0,
+"wind_note": "Little local wind.",
+"notes": [
+"Load shape is MISO Local Resource Zone 2."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Madison Water Utility groundwater (Mount Simon aquifer).",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; DNR permits; Great Lakes Compact limits diversions outside the basin."
+},
+"land": {
+"sites": [
+[
+"Madison east side (Cloverleaf interest)",
+"Site search",
+"Moratorium in effect",
+"Isthmus",
+"https://isthmus.com/news/news/data-center-prospecting-company-sets-sights-on-dane-county/"
+]
+],
+"rules": [],
+"value": [
+"Wisconsin 2026",
+7600,
+3500
+]
+}
 }
 }
 }

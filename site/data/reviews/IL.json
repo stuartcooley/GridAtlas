@@ -146,6 +146,95 @@
 ]
 ]
 }
+},
+"56697": {
+"headline": "Ameren Illinois (MISO, downstate) has construction agreements with data center developers for ~2.3 GW, ramping from late 2026; the state is debating hourly clean-energy matching for data centers.",
+"nerc": [
+"MISO",
+"High"
+],
+"load": "MISO:0004",
+"dc": [
+[
+"Construction agreements with data center developers",
+"~2.3 GW, ramping from late 2026",
+"2025",
+"Ameren Illinois Q2 2025 call",
+"https://www.roic.ai/quote/AILIN/transcripts/2025-year/2-quarter"
+],
+[
+"Data Center Energy Accountability Act (proposed)",
+"Hourly clean matching; est. $77M/yr savings",
+"Dec 2026",
+"St. Louis Public Radio",
+"https://www.stlpr.org/text/health-science-environment/2026-12-15/illinois-law-save-ameren-users-77m-year-making-data-centers-provide-clean-energy"
+]
+],
+"policy": [
+"Ameren requires large customers to pay for new or upgraded infrastructure they need.",
+"Illinois data centers buy supply competitively; Ameren Illinois is a delivery utility."
+],
+"neighbors": [
+[
+"ComEd",
+"PJM:CE",
+"Northern Illinois"
+],
+[
+"Ameren Missouri",
+"MISO",
+"St. Louis"
+],
+[
+"Illinois co-ops / munis",
+"MISO",
+"Rural"
+]
+],
+"ghi": [
+2.0,
+2.9,
+4.0,
+5.1,
+5.9,
+6.4,
+6.3,
+5.7,
+4.8,
+3.5,
+2.2,
+1.8
+],
+"ghi_label": "Central Illinois",
+"lat": 40.0,
+"wind_cf": 0.35,
+"wind_note": "Central Illinois wind, about 35% (approximate).",
+"notes": [
+"Load shape is MISO Local Resource Zone 4 (Illinois)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Mahomet aquifer (sole source for central Illinois), Illinois River and reservoirs.",
+"notes": [
+"Mahomet aquifer protection is a recurring siting issue."
+],
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Riparian; Lake Michigan allocations by IDNR; little state groundwater control."
+},
+"land": {
+"sites": [],
+"rules": [],
+"value": [
+"Illinois 2026",
+10200,
+4300
+]
+}
 }
 }
 }

@@ -143,6 +143,106 @@
 ],
 "flood": "Council Bluffs sites sit on the Missouri River floodplain."
 }
+},
+"9417": {
+"headline": "Interstate Power & Light (Alliant) has Google and QTS data centers under construction in Cedar Rapids; Alliant has 3.4 GW contracted and is adding a 720 MW gas turbine and 1 GW of wind in Iowa.",
+"nerc": [
+"MISO",
+"High"
+],
+"load": "MISO:0035",
+"dc": [
+[
+"QTS, Cedar Rapids (Big Cedar Industrial Center)",
+"612 ac campus; first buildings commissioning",
+"2026",
+"Alliant / DCD",
+"https://www.alliantenergy.com/our-energy/data-centers"
+],
+[
+"Google, Cedar Rapids",
+"Taking transmission service",
+"Q3 2026",
+"DCD",
+"https://datacenterdynamics.com/en/news/wisconsin-utility-alliant-energy-expects-to-sign-1gw-of-data-center-supply-contracts-in-next-six-months"
+],
+[
+"New Iowa hyperscale agreement",
+"370 MW, full ramp by 2030",
+"Apr 2026",
+"Alliant Q1 call",
+"https://www.fool.com/earnings/call-transcripts/2026/05/01/alliant-energy-lnt-q1-2026-earnings-transcript/"
+]
+],
+"policy": [
+"Iowa base rates held flat for existing customers through decade-end; large users fund infrastructure through individual rates."
+],
+"neighbors": [
+[
+"MidAmerican Energy",
+"MISO:0035",
+"Des Moines and west"
+],
+[
+"Central Iowa Power Co-op",
+"MISO",
+"Rural"
+],
+[
+"WPL (Alliant)",
+"MISO:0027",
+"Wisconsin"
+]
+],
+"ghi": [
+1.9,
+2.8,
+3.9,
+5.0,
+5.9,
+6.4,
+6.4,
+5.6,
+4.6,
+3.3,
+2.0,
+1.6
+],
+"ghi_label": "Cedar Rapids",
+"lat": 42.0,
+"wind_cf": 0.4,
+"wind_note": "Iowa wind, about 40% (approximate).",
+"notes": [
+"Load shape is MISO Local Resource Zone 3 (Iowa)."
+],
+"reviewed": "2026-12-19",
+"ghi_note": "Approximate typical-year values for this area (kWh/m\u00b2/day); NREL site data still to be pulled.",
+"water": {
+"supply": "Cedar River alluvial wells (Cedar Rapids Water).",
+"stress": [
+"Not among WRI\u2019s high-stress states",
+"Check the site watershed in WRI Aqueduct",
+"https://www.wri.org/aqueduct"
+],
+"rights": "Regulated riparian; Iowa DNR water-use permits."
+},
+"land": {
+"sites": [
+[
+"Big Cedar Industrial Center (QTS)",
+"612 ac",
+"Under construction",
+"Alliant",
+"https://www.alliantenergy.com/our-energy/data-centers"
+]
+],
+"rules": [],
+"value": [
+"Iowa 2026",
+10700,
+3800
+]
+}
 }
 }
 }
