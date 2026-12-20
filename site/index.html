@@ -540,10 +540,14 @@ async function buildScr(){
  $('#stab thead').addEventListener('keydown',e=>{const th=e.target.closest('th');if(th&&(e.key==='Enter'||e.key===' ')){e.preventDefault();sortBy(th.dataset.k)}});
  for(const id of ['#sfMin','#sfSt','#sfGr','#sfTy','#sfRv'])$(id).addEventListener('change',draw);
  $('#sfQ').addEventListener('input',draw);
- $('#sfCsv').addEventListener('click',()=>{const q=v=>`"${String(v??'').replace(/"/g,'""')}"`;
+ $('#sfCsv').hidden=true;
+ (async()=>{let dl=null;try{dl=window.claude&&window.claude.use?await window.claude.use('downloads'):null}catch(e){}
+  if(!dl)return;$('#sfCsv').hidden=false;
+  $('#sfCsv').addEventListener('click',async()=>{const q=v=>`"${String(v??'').replace(/"/g,'""')}"`;
   const csv=[['Utility','EIA id','State','Ownership','Grid','Customers','Summer peak MW','Reviewed','Data center measure','Data center demand','NERC area','NERC risk','Water stress (state)','Cropland $/ac (state)','Large-load terms'].map(q).join(',')]
    .concat(cur.map(x=>[x.name,x.id,x.st,x.ty,x.grid,x.cust,x.peak,x.date,x.dcm,x.dc,x.narea,x.nerc,x.water,x.crop,x.pol].map(q).join(','))).join('\n');
-  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='grid-atlas-screening.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)});
+  try{await dl.save({filename:'grid-atlas-screening.csv',data:csv})}catch(e){const c=e&&e.code;if(c==='unavailable'||c==='host_unavailable'||c==='not_granted'||c==='capability_disabled'||c==='capability_removed')$('#sfCsv').hidden=true}});
+ })();
  $('#sfVint').innerHTML=`<b>Sources.</b> Customers: EIA-861 2024; * marks Texas wires companies, which EIA lists without customers, filled from company filings (hover for source). Summer peak: EIA via HIFLD (2020; blank where not reported). Grid: the utility's balancing authority or RTO (HIFLD). Water stress: WRI, from each state's review. Cropland: USDA NASS Land Values 2026. Reviewed columns: hand-checked reviews, dated per row; the first data center measure in each review is shown (hover for what it measures). Data built ${esc(SC.built||'')}.`;
  draw();
 }
