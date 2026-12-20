@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Grid Atlas</title>
-<meta name="claude:search" content="Grid Atlas is a utility capacity and siting tool. It opens on a map of the United States with a search box for any electric utility, then shows a detailed utility view (currently Southern California Edison) with a zoomable map of territories, highways, cities and transmission interties, seasonal load curves, monthly peaks, sales by customer class, data center load requests and a solar, wind and battery firming calculator. Resembles a GIS planning dashboard.">
+<title>Load Atlas</title>
+<meta name="claude:search" content="Load Atlas is a utility capacity and siting tool. It opens on a map of the United States with a search box for any electric utility, then shows a detailed utility view (currently Southern California Edison) with a zoomable map of territories, highways, cities and transmission interties, seasonal load curves, monthly peaks, sales by customer class, data center load requests and a solar, wind and battery firming calculator. Resembles a GIS planning dashboard.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -53,7 +53,7 @@ button,select,input{font:inherit}
 .soon{font-size:12px;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:0 8px}
 </style>
 <div class="bar"><div class="wrap">
- <a class="logo" href="#"><i></i>Grid Atlas</a><span class="crumb" id="crumb">United States</span>
+ <a class="logo" href="#"><i></i>Load Atlas</a><span class="crumb" id="crumb">United States</span>
  <a class="homebtn" id="homebtn" href="#" hidden>&larr; US map</a>
  <div class="find"><input id="q" type="search" placeholder="Search 2,949 utilities or a state" autocomplete="off" aria-label="Search utilities"><div class="hits" id="hits" role="listbox"></div></div>
 </div></div>
@@ -81,7 +81,7 @@ button,select,input{font:inherit}
   <a class="natlink" href="#re300">300 MW data center: cheapest renewable share →</a>
   <a class="natlink" href="#datacenters">Data centers: existing and proposed →</a>
   </div>
-  <p class="lead">Grid Atlas maps service territories, interties, load and data center demand for U.S. electric utilities from public data. Every utility opens an automated page built from public data. Hand-checked reviews add interties, data center requests and firming; they go state by state, ordered by data center pressure rather than a fixed list.</p>
+  <p class="lead">Load Atlas maps service territories, interties, load and data center demand for U.S. electric utilities from public data. Every utility opens an automated page built from public data. Hand-checked reviews add interties, data center requests and firming; they go state by state, ordered by data center pressure rather than a fixed list.</p>
   <div class="hgrid">
    <div class="card" style="padding:10px"><svg id="us" viewBox="0 0 960 600" role="img" aria-label="Map of U.S. states"></svg>
     <div class="lg" id="homeLg" style="margin:4px 8px"></div></div>
@@ -204,7 +204,7 @@ button,select,input{font:inherit}
   <h1 style="font-size:clamp(28px,4vw,42px)">Where big data center loads meet a tight grid</h1>
   <p class="lead">Shading shows how tight each region's power supply is over 2026–2030. Dots are announced data center campuses and dedicated power plants of 500 MW or more. Dark dots have documented gas (or coal-to-gas) supply; open dots have none on record.</p>
   <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:10px">
-   <span class="seg" role="group" aria-label="Color regions by"><button id="nm-risk" aria-pressed="true">NERC risk rating</button><button id="nm-score" aria-pressed="false">Grid Atlas pressure score</button></span>
+   <span class="seg" role="group" aria-label="Color regions by"><button id="nm-risk" aria-pressed="true">NERC risk rating</button><button id="nm-score" aria-pressed="false">Load Atlas pressure score</button></span>
    <label style="display:flex;gap:6px;align-items:center;font-size:15px"><input type="checkbox" id="nm-fos"> Documented fossil supply only</label>
   </div>
   <div class="ngrid">
@@ -553,7 +553,7 @@ async function route(){
  const v=h==='#sce'?'sce':h==='#national'?'nat':h==='#screen'?'scr':h==='#re300'?'re':(h==='#datacenters'||h.startsWith('#datacenters-'))?'dcv':gm?'gen':'home';
  $('#home').hidden=v!=='home';$('#sce').hidden=v!=='sce';$('#gen').hidden=v!=='gen';$('#nat').hidden=v!=='nat';$('#scr').hidden=v!=='scr';$('#re').hidden=v!=='re';$('#dcv').hidden=v!=='dcv';$('#homebtn').hidden=v==='home';
  $('#crumb').textContent=v==='sce'?'California › Southern California Edison':v==='gen'?'':v==='nat'?'United States › Grid pressure and data centers':v==='scr'?'United States › Screening table':v==='re'?'United States › 300 MW renewable share':v==='dcv'?'United States › Data centers':'United States';
- document.title=v==='sce'?'Grid Atlas: Southern California Edison':'Grid Atlas';
+ document.title=v==='sce'?'Load Atlas: Southern California Edison':'Load Atlas';
  if(v==='home'&&!usDrawn){drawUS(await get('data/us_states.json'));pickState(curSt)}
  if(v==='sce'&&!sceReady){sceReady=true;await buildSCE()}
  if(v==='nat'&&!natReady){natReady=true;await buildNat()}
@@ -856,7 +856,7 @@ async function buildGen(st,id){
  const pk=await get(`data/packs/${st}.json`);PK_CUR=pk;
  const me=pk.utilities.find(u=>u.id===id);
  if(!me){$('#gTitle').textContent='Utility not found in this state pack';return}
- const nm=tidy(me.name);$('#crumb').textContent=`${NAME[st]||st} › ${nm}`;document.title='Grid Atlas: '+nm;
+ const nm=tidy(me.name);$('#crumb').textContent=`${NAME[st]||st} › ${nm}`;document.title='Load Atlas: '+nm;
  $('#gTitle').textContent=nm;
  const RV=await get(`data/reviews/${st}.json`).catch(()=>null),rv=RV&&RV.utilities[id];
  if(rv&&rv.load&&pk.loads[rv.load])me.load=rv.load;
