@@ -76,6 +76,7 @@ button,select,input{font:inherit}
  <section><div class="wrap">
   <h1 style="font-size:clamp(30px,4.5vw,46px)">Pick a state, then a utility</h1>
   <a class="natlink" href="#national">National view: constrained grid and large data center sites →</a>
+  <a class="natlink" href="#screen" style="margin-left:18px">Screening table: every utility, sortable →</a>
   <p class="lead">Grid Atlas maps service territories, interties, load and data center demand for U.S. electric utilities from public data. Every utility opens an automated page built from public data. Hand-checked reviews add interties, data center requests and firming; they go state by state, ordered by data center pressure rather than a fixed list.</p>
   <div class="hgrid">
    <div class="card" style="padding:10px"><svg id="us" viewBox="0 0 960 600" role="img" aria-label="Map of U.S. states"></svg>
@@ -85,6 +86,43 @@ button,select,input{font:inherit}
  </div></section>
 </main>
 
+
+<!-- ================= SCREENING TABLE ================= -->
+<style>
+.scr{background:light-dark(#eaf0ec,#0f191b)}
+.sfil{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end;margin:12px 0}
+.sfil label{display:flex;flex-direction:column;font-size:13px;color:var(--mut);gap:3px}
+.sfil select{max-width:240px}.sfil select,.sfil input[type=search]{min-height:38px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);padding:0 8px;font:inherit}
+.sfil .ck{flex-direction:row;align-items:center;gap:6px;min-height:38px;color:var(--ink)}
+.stab{width:100%;border-collapse:collapse;font-size:14px}
+.stab th{position:sticky;top:0;background:var(--panel);text-align:left;font-size:12.5px;color:var(--mut);border-bottom:2px solid var(--line);padding:8px 6px;cursor:pointer;white-space:nowrap;user-select:none}
+.stab th[aria-sort=ascending]::after{content:" ▲"}.stab th[aria-sort=descending]::after{content:" ▼"}
+.stab{min-width:1500px}.stab td{border-bottom:1px solid var(--line);padding:7px 6px;vertical-align:top}.stab td:nth-child(1){min-width:180px}.stab td:nth-child(7){white-space:nowrap}.stab td:nth-child(8){min-width:200px}.stab td:nth-child(12){min-width:300px}
+.stab td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.stab tr.rv td:first-child{box-shadow:inset 3px 0 0 #e0b84b}
+.stwrap{max-height:70vh;overflow:auto;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+.rk{display:inline-block;border-radius:999px;padding:0 7px;font-size:12px;white-space:nowrap}
+.rk.h{background:#d9531e33;border:1px solid #d9531e}.rk.e{background:#f0a04b33;border:1px solid #f0a04b}.rk.o{background:#5f9e4833;border:1px solid #5f9e48}
+.dim{color:var(--mut)}
+</style>
+<main id="scr" class="scr" hidden>
+ <section><div class="wrap">
+  <h1 style="font-size:clamp(28px,4vw,40px)">Screening table: every utility</h1>
+  <p class="lead">Every U.S. electric utility in the atlas on one sortable table. Size, grid and state land and water facts fill for all; data center demand, grid risk and tariff notes come from hand-checked reviews and read <span class="dim">not reviewed</span> elsewhere. Rows with a gold edge are reviewed. Click a column to sort; click a name to open its page.</p>
+  <div class="sfil">
+   <label>Size<select id="sfMin"><option value="0">All sizes</option><option value="10000">10,000+ customers</option><option value="100000" selected>100,000+ customers</option><option value="500000">500,000+ customers</option><option value="1000000">1 million+ customers</option></select></label>
+   <label>State<select id="sfSt"><option value="">All states</option></select></label>
+   <label>Grid<select id="sfGr"><option value="">All grids</option></select></label>
+   <label>Ownership<select id="sfTy"><option value="">All types</option></select></label>
+   <label>Search<input type="search" id="sfQ" placeholder="Utility name"></label>
+   <label class="ck"><input type="checkbox" id="sfRv"> Reviewed only</label>
+   <button class="homebtn" id="sfCsv" type="button" style="background:var(--panel);color:var(--ink);border:1px solid var(--line)">Download CSV</button>
+  </div>
+  <p class="note" id="sfCount" style="margin:0 0 8px"></p>
+  <div class="stwrap"><table class="stab" id="stab"><thead><tr></tr></thead><tbody></tbody></table></div>
+  <p class="vint" id="sfVint"></p>
+ </div></section>
+</main>
 
 <!-- ================= NATIONAL ================= -->
 <style>
@@ -448,17 +486,18 @@ function pickState(a,hl){
 $('#ulist').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const r=U.find(x=>x[0]===b.dataset.u);if(r&&openable(r,curSt))location.hash=hrefFor(r,curSt)});
 
 // ---------- routing ----------
-let sceReady=false,natReady=false,PACKS=new Set(),genKey='';
+let sceReady=false,natReady=false,scrReady=false,PACKS=new Set(),genKey='';
 async function route(){
  hideTip();
  const h=location.hash,gm=h.match(/^#([a-z]{2})-([A-Za-z0-9]+)$/);
- const v=h==='#sce'?'sce':h==='#national'?'nat':gm?'gen':'home';
- $('#home').hidden=v!=='home';$('#sce').hidden=v!=='sce';$('#gen').hidden=v!=='gen';$('#nat').hidden=v!=='nat';$('#homebtn').hidden=v==='home';
- $('#crumb').textContent=v==='sce'?'California › Southern California Edison':v==='gen'?'':v==='nat'?'United States › Grid pressure and data centers':'United States';
+ const v=h==='#sce'?'sce':h==='#national'?'nat':h==='#screen'?'scr':gm?'gen':'home';
+ $('#home').hidden=v!=='home';$('#sce').hidden=v!=='sce';$('#gen').hidden=v!=='gen';$('#nat').hidden=v!=='nat';$('#scr').hidden=v!=='scr';$('#homebtn').hidden=v==='home';
+ $('#crumb').textContent=v==='sce'?'California › Southern California Edison':v==='gen'?'':v==='nat'?'United States › Grid pressure and data centers':v==='scr'?'United States › Screening table':'United States';
  document.title=v==='sce'?'Grid Atlas: Southern California Edison':'Grid Atlas';
  if(v==='home'&&!usDrawn){drawUS(await get('data/us_states.json'));pickState(curSt)}
  if(v==='sce'&&!sceReady){sceReady=true;await buildSCE()}
  if(v==='nat'&&!natReady){natReady=true;await buildNat()}
+ if(v==='scr'&&!scrReady){scrReady=true;await buildScr()}
  if(v==='gen'&&genKey!==h){genKey=h;await buildGen(gm[1].toUpperCase(),gm[2])}
  scrollTo(0,0);
 }
@@ -469,6 +508,45 @@ Promise.all([get('data/utilities.json'),get('data/packs/index.json').catch(()=>[
 
 
 // ======================= NATIONAL VIEW =======================
+// ---------- screening table ----------
+const GRID=t=>{t=String(t||'');return /MIDCONTINENT/.test(t)?'MISO':/^PJM/.test(t)?'PJM':/SOUTHWEST POWER POOL/.test(t)?'SPP':/ELECTRIC RELIABILITY COUNCIL/.test(t)?'ERCOT':/CALIFORNIA INDEPENDENT/.test(t)?'CAISO':/NEW YORK INDEPENDENT/.test(t)?'NYISO':/ISO NEW ENGLAND/.test(t)?'ISO-NE':/NOT AVAILABLE/.test(t)||!t?'—':tidy(t).replace(/,? (Inc|Llc|Corp)\.?.*$/i,'').replace(/ - Trans$/i,'')};
+async function buildScr(){
+ const SC=await get('data/screen.json').catch(()=>({states:{},rev:{}}));
+ const rows=U.map(r=>{const rv=SC.rev[r[0]],S=SC.states[r[2]]||{};const co=(SC.cust||{})[r[0]];return {id:r[0],name:tidy(r[1]),st:r[2],ty:tidy(r[4]||''),grid:(SC.grid||{})[r[0]]||GRID(r[5]),cust:co&&co[0]?co[0]:r[6]||0,cnote:co?co[1]:'',peak:r[7]||null,
+  rv:!!rv||!!LIVE[r[0]],date:rv?rv.date:LIVE[r[0]]?'full page':'',dc:rv&&rv.dc[1]?rv.dc[1]:'',dcm:rv&&rv.dc[0]?rv.dc[0]:'',nerc:rv?rv.nerc:'',narea:rv?rv.nerc_area:'',pol:rv?rv.policy:'',
+  water:S.water||'',wcat:S.water?(/^extremely high/i.test(S.water)?'Extremely high':/^high/i.test(S.water)?'High':'Not high'):'',crop:S.farm?S.farm[0]:null,r}});
+ const fill=(sel,vals)=>{$(sel).insertAdjacentHTML('beforeend',vals.map(v=>`<option>${esc(v)}</option>`).join(''))};
+ fill('#sfSt',[...new Set(rows.map(x=>x.st))].sort());
+ const gc={};rows.forEach(x=>gc[x.grid]=(gc[x.grid]||0)+1);fill('#sfGr',Object.keys(gc).filter(g=>g!=='—').sort((a,b)=>gc[b]-gc[a]));
+ fill('#sfTy',[...new Set(rows.map(x=>x.ty))].filter(Boolean).sort());
+ const COLS=[['name','Utility'],['st','State'],['ty','Ownership'],['grid','Grid'],['cust','Customers',1],['peak','Summer peak MW',1],['date','Reviewed'],['dc','Data center demand (reviewed)'],['nerc','NERC risk'],['wcat','Water stress (state)'],['crop','Cropland $/ac (state)',1],['pol','Large-load terms (reviewed)']];
+ let sk='cust',sd=-1;
+ $('#stab thead tr').innerHTML=COLS.map(([k,t])=>`<th data-k="${k}" tabindex="0">${t}</th>`).join('');
+ const rk=t=>{t=String(t);return !t?'':/^Unconfirmed/i.test(t)?`<span class="rk" style="border:1px solid var(--line)" title="${esc(t)}">Unconfirmed</span>`:/^(High|Extremely)/i.test(t)?`<span class="rk h">${esc(t)}</span>`:/Elevated/i.test(t)?`<span class="rk e">${esc(t)}</span>`:`<span class="rk o">${esc(t)}</span>`};
+ const NR='<span class="dim">not reviewed</span>';
+ let cur=[];
+ const draw=()=>{
+  const mn=+$('#sfMin').value,st=$('#sfSt').value,gr=$('#sfGr').value,ty=$('#sfTy').value,q=$('#sfQ').value.trim().toLowerCase(),ro=$('#sfRv').checked;
+  cur=rows.filter(x=>x.cust>=mn&&(!st||x.st===st||(x.r[8]||[]).includes(st))&&(!gr||x.grid===gr)&&(!ty||x.ty===ty)&&(!ro||x.rv)&&(!q||x.name.toLowerCase().includes(q)));
+  const num=COLS.find(c=>c[0]===sk)[2];
+  cur.sort((a,b)=>{let A=a[sk],B=b[sk];if(num){A=A??-1;B=B??-1;return (A-B)*sd}A=String(A||'');B=String(B||'');if(!A&&B)return 1;if(A&&!B)return -1;return A.localeCompare(B)*sd});
+  for(const th of document.querySelectorAll('#stab th'))th.setAttribute('aria-sort',th.dataset.k===sk?(sd>0?'ascending':'descending'):'none');
+  const nrv=cur.filter(x=>x.rv).length;
+  $('#sfCount').textContent=`Showing ${fmt(cur.length)} of ${fmt(rows.length)} utilities · ${fmt(nrv)} reviewed, ${fmt(cur.length-nrv)} not yet.`;
+  $('#stab tbody').innerHTML=cur.slice(0,1500).map(x=>{const op=openable(x.r,x.st);return `<tr class="${x.rv?'rv':''}"><td>${op?`<a href="${hrefFor(x.r,x.st)}">${esc(x.name)}</a>`:esc(x.name)}</td><td>${esc(x.st)}</td><td>${esc(x.ty)}</td><td>${esc(x.grid)}</td><td class="n"${x.cnote?` title="${esc(x.cnote)}"`:''}>${x.cust?fmt(x.cust)+(x.cnote?'*':''):x.cnote?'<span class="dim" title="'+esc(x.cnote)+'">see AEP Texas Central</span>':'—'}</td><td class="n">${x.peak?fmt(x.peak):'—'}</td><td>${x.date?esc(x.date):NR}</td><td>${x.dc?`<span title="${esc(x.dcm)}">${esc(x.dc)}</span>`:x.rv?'—':NR}</td><td>${x.nerc?rk(x.nerc)+(x.narea?`<br><small class="dim">${esc(x.narea)}</small>`:''):x.rv?'—':NR}</td><td title="${esc(x.water)}">${x.wcat?rk(x.wcat==='Not high'?'Not high':x.wcat):'—'}</td><td class="n">${x.crop?'$'+fmt(x.crop):'—'}</td><td>${x.pol?`<small>${esc(x.pol)}</small>`:x.rv?'—':NR}</td></tr>`}).join('')+(cur.length>1500?`<tr><td colspan="12" class="dim">First 1,500 rows shown; narrow the filters or download the CSV for all.</td></tr>`:'');
+ };
+ const sortBy=k=>{if(sk===k)sd=-sd;else{sk=k;sd=COLS.find(c=>c[0]===k)[2]?-1:1}draw()};
+ $('#stab thead').addEventListener('click',e=>{const th=e.target.closest('th');th&&sortBy(th.dataset.k)});
+ $('#stab thead').addEventListener('keydown',e=>{const th=e.target.closest('th');if(th&&(e.key==='Enter'||e.key===' ')){e.preventDefault();sortBy(th.dataset.k)}});
+ for(const id of ['#sfMin','#sfSt','#sfGr','#sfTy','#sfRv'])$(id).addEventListener('change',draw);
+ $('#sfQ').addEventListener('input',draw);
+ $('#sfCsv').addEventListener('click',()=>{const q=v=>`"${String(v??'').replace(/"/g,'""')}"`;
+  const csv=[['Utility','EIA id','State','Ownership','Grid','Customers','Summer peak MW','Reviewed','Data center measure','Data center demand','NERC area','NERC risk','Water stress (state)','Cropland $/ac (state)','Large-load terms'].map(q).join(',')]
+   .concat(cur.map(x=>[x.name,x.id,x.st,x.ty,x.grid,x.cust,x.peak,x.date,x.dcm,x.dc,x.narea,x.nerc,x.water,x.crop,x.pol].map(q).join(','))).join('\n');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='grid-atlas-screening.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)});
+ $('#sfVint').innerHTML=`<b>Sources.</b> Customers: EIA-861 2024; * marks Texas wires companies, which EIA lists without customers, filled from company filings (hover for source). Summer peak: EIA via HIFLD (2020; blank where not reported). Grid: the utility's balancing authority or RTO (HIFLD). Water stress: WRI, from each state's review. Cropland: USDA NASS Land Values 2026. Reviewed columns: hand-checked reviews, dated per row; the first data center measure in each review is shown (hover for what it measures). Data built ${esc(SC.built||'')}.`;
+ draw();
+}
 async function buildNat(){
  const D=await get('data/natmap.json');
  const Rd=Math.PI/180,p1=29.5*Rd,p2=45.5*Rd,p0=37.5*Rd,l0=-96*Rd,n=(Math.sin(p1)+Math.sin(p2))/2,C=Math.cos(p1)**2+2*n*Math.sin(p1),r0=Math.sqrt(C-2*n*Math.sin(p0))/n;
